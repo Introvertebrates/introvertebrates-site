@@ -1,0 +1,107 @@
+name: Publish African tarantula research
+
+on:
+  schedule:
+    # 08:00 Europe/Oslo with retry windows (UTC).
+    - cron: '0,17,37 7 * * 5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  pages: write
+
+concurrency:
+  group: publish-research-2026-12-04
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPOSITORY: Introvertebrates/introvertebrates-site
+      PR_NUMBER: "15"
+      EXPECTED_HEAD: 5f9e1edf45b22794d8dba2d7edea828197cb1ff6
+      LIVE_URL: https://introvertebrates.com/research/african-tarantula-taxonomy-revision/
+    steps:
+      - name: Check release window
+        id: window
+        run: |
+          if [[ "$(TZ=Europe/Oslo date +%F)" == '2026-12-04' && "$(date -u +%H)" -ge 7 ]]; then
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify queued research pull request
+        if: steps.window.outputs.publish == 'true'
+        id: check
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh pr view "$PR_NUMBER" --repo "$REPOSITORY"             --json state,isDraft,mergeable,headRefOid,baseRefName,files > pr.json
+          python - <<'PY'
+          import json, os, sys
+          data = json.load(open("pr.json", encoding="utf-8"))
+          expected_files = {
+              "_research/african-tarantula-taxonomy-revision.md",
+              "assets/data/research-fallback.json",
+          }
+          actual_files = {item["path"] for item in data["files"]}
+          if data["state"] == "MERGED" and data["baseRefName"] == "main" and data["headRefOid"] == os.environ["EXPECTED_HEAD"] and actual_files == expected_files:
+              raise SystemExit(0)
+          checks = {
+              "state is OPEN": data["state"] == "OPEN",
+              "not a draft": not data["isDraft"],
+              "mergeable": data["mergeable"] == "MERGEABLE",
+              "base is main": data["baseRefName"] == "main",
+              "head SHA matches": data["headRefOid"] == os.environ["EXPECTED_HEAD"],
+              "changed files match": actual_files == expected_files,
+          }
+          failed = [label for label, passed in checks.items() if not passed]
+          if failed:
+              print("Publication stopped: " + "; ".join(failed), file=sys.stderr)
+              print(json.dumps(data, indent=2), file=sys.stderr)
+              raise SystemExit(1)
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write("merge=true\n")
+          print("Queued research PR verified.")
+          PY
+
+      - name: Publish research feature
+        if: steps.check.outputs.merge == 'true'
+        run: |
+          gh pr merge "$PR_NUMBER" --repo "$REPOSITORY" --squash --match-head-commit "$EXPECTED_HEAD" --subject "Publish African tarantula taxonomy research feature"
+
+      - name: Rebuild GitHub Pages and verify the three public pages
+        if: steps.window.outputs.publish == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          marker='/research/african-tarantula-taxonomy-revision/'
+          title='A major revision redraws the taxonomy of African tarantulas'
+          verify() {
+            local nonce
+            nonce="$(date +%s)"
+            curl -fsSL --max-time 20 "$LIVE_URL?publication=$nonce" -o article.html &&
+            curl -fsSL --max-time 20 "https://introvertebrates.com/research.html?publication=$nonce" -o journal.html &&
+            curl -fsSL --max-time 20 "https://introvertebrates.com/?publication=$nonce" -o homepage.html &&
+            grep -Fq "$title" article.html &&
+            grep -Fq "$marker" journal.html &&
+            grep -Fq "$marker" homepage.html
+          }
+          if ! verify; then
+            if ! gh api --method POST "repos/$REPOSITORY/pages/builds" --silent; then
+              echo "::warning::Pages rebuild request failed. Checking for an automatic deployment."
+            fi
+            for attempt in {1..20}; do
+              sleep 25
+              if verify; then
+                break
+              fi
+              if [[ "$attempt" == 20 ]]; then
+                echo "::error::Article, research journal, or homepage did not verify after publication."
+                exit 1
+              fi
+            done
+          fi
+          echo "Verified article, research journal, and homepage: $LIVE_URL" >> "$GITHUB_STEP_SUMMARY"

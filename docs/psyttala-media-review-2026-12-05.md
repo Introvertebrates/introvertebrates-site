@@ -1,0 +1,21 @@
+# Psyttala horrida — article media draft, 5 December 2026
+
+The owner requested an updated article and preview, explicitly without publication. Changes are held on a separate draft branch; main, the active publishing queue, published articles and publishing workflows are unchanged.
+
+## Selected photographs
+
+The owner supplied edited files named 1.JPG to 7.JPG in the P. horrida folder. Selected files are 3.JPG (adult hero), 4.JPG (moult), 1.JPG (young nymph), 2.JPG (late nymph) and 6.JPG (nymph feeding on a cricket). Files 5.JPG and 7.JPG remain alternatives rather than additional article images.
+
+Website copies in assets/kryp/psyttala-2026 are resized JPEG exports with the supplied framing and colour retained. The local source photographs were read only. Captions describe visible anatomy and behaviour. The photographs are not assigned exact numbered nymphal instars, and the red moulting insect is not labelled a hatchling. The existing colouring sheet is retained.
+
+## Developmental illustration
+
+livssyklus.jpg is a new, simplified AI-generated illustration, with a visible disclosure in its article caption. It shows egg, nymphs 1–5 and adult, without a pupal stage. Stages are not on a common scale. It is intended as an explanatory overview rather than an identification key.
+
+Anatomical reference: Bugaj-Nawrocka, Danielczyk, Sułkowska and Chłond (2022), Psyttala horrida (Stål, 1865) (Hemiptera: Reduviidae: Reduviinae)—A Morphological Study of Eggs and Nymphs, Insects 13(11), 1014, doi:10.3390/insects13111014, https://pmc.ncbi.nlm.nih.gov/articles/PMC9696875/. Reference figures 1, 3, 7, 9, 11 and 13 are available under CC BY 4.0. They were used as references, not inserted into the article as photographs. The owner's young, late-nymph and adult photographs were additional references.
+
+Checks included seven ordered stages, a dark egg with a white lid, six legs and two antennae per insect, reduced first-instar armature, conspicuous fifth-instar wing pads and adult wings. A targeted second generation reduced the excessive head/thorax spines on the initial first-instar drawing. Fine details remain simplified and the illustration is a review draft.
+
+## Preview and validation
+
+A self-contained local HTML preview uses the existing weekly article template and styles, with a clear unpublished-draft banner. All article images load at desktop and mobile widths; the preview has no horizontal overflow, and its enlarged illustration opens correctly. The existing queue-media preflight and article-specific file/dimension checks are run before the draft is saved. A complete Jekyll build is unavailable in this Windows session because Ruby/Bundler are not installed; the local HTML is a static rendering for review, not a deployment.

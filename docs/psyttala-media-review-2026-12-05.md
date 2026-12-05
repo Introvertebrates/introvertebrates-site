@@ -1,6 +1,6 @@
 # Psyttala horrida — article media draft, 5 December 2026
 
-The owner requested an updated article and preview, explicitly without publication. Changes are held on a separate draft branch; main, the active publishing queue, published articles and publishing workflows are unchanged.
+The owner initially requested an updated article and preview without publication. The article and Norwegian species profile were reviewed on a separate draft branch. On 5 December 2026, the owner explicitly authorised publication of the Norwegian profile. The expanded weekly article remains a separate unpublished draft.
 
 ## Selected photographs
 
@@ -26,4 +26,10 @@ At the owner's request, the same draft now includes a Norwegian species profile 
 
 The profile covers visible identification features, the African genus, Reduviidae, feeding, nymphal development, moulting and the established colony. It reuses the five selected photographs and the disclosed, simplified developmental illustration. Numbered references link to the species study, NC State University's Reduviidae and morphogenesis teaching resources, and University of California IPM's general assassin bug account. Group-level sources are identified as general background; exact instars are not assigned to the photographs.
 
-Reading support is retained for the introductory profile and a separate extended reading block. Browser checks cover scientific-name and common-name search, card selection and back navigation, all profile images, enlarged illustration, larger text without overflow on desktop and mobile, and the no-JavaScript fallback. The nine existing reading-support tests pass. Article preflight still passes with its new Norwegian destination. Existing profile sections are compared against the original page to ensure their content is unchanged. All work remains on the unpublished draft branch; no merge or publication is requested.
+Reading support is retained for the introductory profile and a separate extended reading block. Browser checks cover scientific-name and common-name search, card selection and back navigation, all profile images, enlarged illustration, larger text without overflow on desktop and mobile, and the no-JavaScript fallback. The nine existing reading-support tests pass. Article preflight still passes with its new Norwegian destination. Existing profile sections are compared against the original page to ensure their content is unchanged. These checks were completed for the reviewed draft; the subsequent publication decision is recorded below.
+
+## Norwegian profile publication — 5 December 2026
+
+The owner approved the Norwegian profile for publication. The profile, its scoped stylesheet and the six approved media assets are published together. The active weekly queue is changed only to point its profile link to kryp-artsprofiler.html#psyttala-horrida; its body, queue position, publication date and publishing workflow are unchanged. The expanded weekly article with its new image placements remains in draft PR 16.
+
+The Norwegian directory now uses empty Jekyll front matter so its profile can look up the published weekly collection by colouring_release: psyttala. Before that article exists, the profile links to the weekly archive. After publication and the normal site rebuild, it links directly to the matching article. This avoids a premature link to an unpublished page and requires no separate reminder or scheduled task.

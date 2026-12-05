@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="no">
 <head>
@@ -169,7 +171,12 @@
         <li><a href="https://ipm.ucanr.edu/natural-enemies/assassin-bugs/" target="_blank" rel="noopener noreferrer">University of California IPM: Assassin Bugs</a>. Generell bakgrunn om rovteger; eksemplene gjelder flere arter.</li>
         <li><a href="https://genent.cals.ncsu.edu/bug-bytes/morphogenesis/" target="_blank" rel="noopener noreferrer">NC State University: Insekters vekst og hudskifte</a>. Om det ytre skjelettet og hvordan det skiftes.</li>
       </ol>
-      <div class="kryp-profile-links"><a href="/kryp-ukearkiv.html">Flere fortellinger i Ukas dyr →</a><a href="/species/psyttala-horrida.html">Les artsprofilen på engelsk ↗</a></div>
+      <div class="kryp-profile-links">{% assign psyttala_weekly_article = site.kryp_weekly | where: "colouring_release", "psyttala" | first %}
+        {% if psyttala_weekly_article %}
+        <a href="{{ psyttala_weekly_article.url | relative_url }}">Les Ukas dyr om hudskifte →</a>
+        {% else %}
+        <a href="/kryp-ukearkiv.html">Flere fortellinger i Ukas dyr →</a>
+        {% endif %}<a href="/species/psyttala-horrida.html">Les artsprofilen på engelsk ↗</a></div>
     </section>
   </div>
 </section>

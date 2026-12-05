@@ -2,7 +2,8 @@
 ---
 {% assign research_updates = site.research | sort: "posted_date" | reverse %}
 {% assign weekly_updates = site.kryp_weekly | sort: "date" | reverse %}
-{% assign collection_updates = site.data.homepage_updates | sort: "date" | reverse %}
+{% assign editorial_updates = site.data.homepage_updates | where_exp: "item", "item.type != 'video'" %}
+{% assign collection_updates = site.data.youtube_videos.items | concat: editorial_updates | sort: "date" | reverse %}
 <!DOCTYPE html>
 <html lang="en">
 <head>

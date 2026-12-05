@@ -13,10 +13,10 @@ CHANNEL = 'UC5Nn9nq93NXyq0SBKq7Ny0Q'
 NS = {'a': 'http://www.w3.org/2005/Atom', 'yt': 'http://www.youtube.com/xml/schemas/2015'}
 
 
-def public_entries(xml, now=None):
+def public_entries(xml, now=None, channel=CHANNEL):
     now = now or dt.datetime.now(dt.timezone.utc)
     root = ET.fromstring(xml)
-    if root.findtext('yt:channelId', namespaces=NS) not in (CHANNEL, CHANNEL[2:]):
+    if root.findtext('yt:channelId', namespaces=NS) not in (channel, channel[2:]):
         raise ValueError('Unexpected YouTube channel; keeping existing data.')
     entries = []
     for entry in root.findall('a:entry', NS):
@@ -148,9 +148,9 @@ def update_weekly_article_links(items, root=None):
     return updated
 
 
-def verification_time(data, now):
+def verification_time(data, now, channel=CHANNEL):
     timestamp = data.get('lastVerifiedAt')
-    if data.get('channelId') != CHANNEL or not data.get('items') or not isinstance(timestamp, str):
+    if data.get('channelId') != channel or not data.get('items') or not isinstance(timestamp, str):
         return None
     try:
         verified = dt.datetime.fromisoformat(timestamp.replace('Z', '+00:00'))

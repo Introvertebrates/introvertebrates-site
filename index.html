@@ -4,7 +4,7 @@
 {% assign latest_kryp_entries = site.kryp_weekly | sort: "date" | reverse %}
 {% assign latest_kryp = latest_kryp_entries | first %}
 {% assign homepage_updates = site.data.homepage_updates | sort: "date" | reverse %}
-{% assign homepage_video_updates = homepage_updates | where: "type", "video" %}
+{% assign homepage_video_updates = site.data.youtube_videos.items %}
 {% assign latest_video = homepage_video_updates | first %}
 {% assign homepage_non_video_updates = homepage_updates | where_exp: "item", "item.type != 'video'" %}
 {% assign latest_homepage_update = homepage_non_video_updates | first %}
@@ -601,13 +601,13 @@
       <article class="home-latest-card home-latest-card-video">
         <a class="home-latest-card-link" href="{{ latest_video.url }}" target="_blank" rel="noopener noreferrer">
           <figure class="home-latest-media">
-            <img src="{{ latest_video.image | relative_url }}" alt="{{ latest_video.image_alt | escape }}" width="1536" height="864" loading="lazy" decoding="async">
+            <img src="{{ latest_video.image | escape }}" alt="{{ latest_video.image_alt | escape }}" width="1536" height="864" loading="lazy" decoding="async">
             <figcaption>Latest on YouTube</figcaption>
           </figure>
           <div class="home-latest-card-copy">
             <p class="home-latest-meta"><span>{{ latest_video.label | escape }}</span><time datetime="{{ latest_video.date }}">{{ latest_video.date_label | escape }}</time></p>
             <h3>{{ latest_video.title | escape }}</h3>
-            <p>{{ latest_video.description | escape }}</p>
+            {% if latest_video.description != empty %}<p>{{ latest_video.description | escape }}</p>{% endif %}
             <span class="home-latest-card-cta">{{ latest_video.link_label | escape }} <span aria-hidden="true">→</span></span>
           </div>
         </a>
@@ -847,10 +847,10 @@
       {% for video in homepage_video_updates limit: 6 %}
       <article class="home-latest-card home-latest-card-video">
         <a class="home-latest-card-link" href="{{ video.url }}" target="_blank" rel="noopener noreferrer">
-          <figure class="home-latest-media"><img src="{{ video.image | relative_url }}" alt="{{ video.image_alt | escape }}" width="1280" height="720" loading="lazy" decoding="async"></figure>
+          <figure class="home-latest-media"><img src="{{ video.image | escape }}" alt="{{ video.image_alt | escape }}" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <div class="home-latest-card-copy">
             <p class="home-latest-meta"><span>{{ video.label | escape }}</span><time datetime="{{ video.date }}">{{ video.date_label | escape }}</time></p>
-            <h3>{{ video.title | escape }}</h3><p>{{ video.description | escape }}</p>
+            <h3>{{ video.title | escape }}</h3>{% if video.description != empty %}<p>{{ video.description | escape }}</p>{% endif %}
             <span class="home-latest-card-cta">{{ video.link_label | escape }}</span>
           </div>
         </a>

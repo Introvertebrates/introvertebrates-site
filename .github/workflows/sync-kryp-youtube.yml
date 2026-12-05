@@ -1,8 +1,8 @@
 name: Update published Kryp & Krabater videos
-# Completion also triggers the independent Ukas dyr publishing fallback.
+# Both channels are checked. Retain the name used by the Ukas dyr fallback.
 on:
   schedule:
-    - cron: '23 * * * *'
+    - cron: '8,23,38,53 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -10,6 +10,9 @@ on:
       - tools/sync-kryp-youtube.py
       - tools/test_kryp_youtube.py
       - tools/kryp-youtube-catalog.json
+      - tools/sync-introvertebrates-youtube.py
+      - tools/test_introvertebrates_youtube.py
+      - tools/introvertebrates-youtube-catalog.json
       - .github/workflows/sync-kryp-youtube.yml
 permissions:
   contents: write
@@ -26,20 +29,26 @@ jobs:
         with:
           python-version: '3.12'
       - name: Verify publication safeguards
-        run: python -m unittest discover -s tools -p test_kryp_youtube.py
-      - name: Read the public channel feed
+        run: python -m unittest discover -s tools -p 'test_*youtube.py'
+      - name: Read the English public channel feed
+        id: english
+        continue-on-error: true
+        run: python tools/sync-introvertebrates-youtube.py
+      - name: Read the Norwegian public channel feed
+        id: norwegian
+        continue-on-error: true
         run: python tools/sync-kryp-youtube.py
       - name: Save confirmed public videos
         id: save
         run: |
-          if git diff --quiet -- assets/data/kryp-youtube.json _kryp_weekly; then
+          if git diff --quiet -- _data/youtube_videos.json assets/data/kryp-youtube.json _kryp_weekly; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/data/kryp-youtube.json _kryp_weekly
-          git commit -m 'Update published K&K videos and related weekly articles'
+          git add _data/youtube_videos.json assets/data/kryp-youtube.json _kryp_weekly
+          git commit -m 'Sync public YouTube uploads for both homepages'
           git pull --rebase origin main
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -53,3 +62,6 @@ jobs:
             --header "Accept: application/vnd.github+json" \
             --header "Authorization: Bearer $GITHUB_TOKEN" \
             --header "X-GitHub-Api-Version: 2022-11-28"
+      - name: Report channel errors after saving any successful updates
+        if: steps.english.outcome == 'failure' || steps.norwegian.outcome == 'failure'
+        run: exit 1

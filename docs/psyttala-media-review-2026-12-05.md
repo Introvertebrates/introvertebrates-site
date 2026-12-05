@@ -19,3 +19,11 @@ Checks included seven ordered stages, a dark egg with a white lid, six legs and 
 ## Preview and validation
 
 A self-contained local HTML preview uses the existing weekly article template and styles, with a clear unpublished-draft banner. All article images load at desktop and mobile widths; the preview has no horizontal overflow, and its enlarged illustration opens correctly. The existing queue-media preflight and article-specific file/dimension checks are run before the draft is saved. A complete Jekyll build is unavailable in this Windows session because Ruby/Bundler are not installed; the local HTML is a static rendering for review, not a deployment.
+
+## Norwegian species profile
+
+At the owner's request, the same draft now includes a Norwegian species profile at kryp-artsprofiler.html#psyttala-horrida, using the site's existing profile browser. A card under Dyr fra samlingen is searchable by both rovtege and Psyttala. The obsolete English-only directory entry has been removed; the profile retains links to its English counterpart and the invertebrate trail. The queued weekly draft now points to this Norwegian profile.
+
+The profile covers visible identification features, the African genus, Reduviidae, feeding, nymphal development, moulting and the established colony. It reuses the five selected photographs and the disclosed, simplified developmental illustration. Numbered references link to the species study, NC State University's Reduviidae and morphogenesis teaching resources, and University of California IPM's general assassin bug account. Group-level sources are identified as general background; exact instars are not assigned to the photographs.
+
+Reading support is retained for the introductory profile and a separate extended reading block. Browser checks cover scientific-name and common-name search, card selection and back navigation, all profile images, enlarged illustration, larger text without overflow on desktop and mobile, and the no-JavaScript fallback. The nine existing reading-support tests pass. Article preflight still passes with its new Norwegian destination. Existing profile sections are compared against the original page to ensure their content is unchanged. All work remains on the unpublished draft branch; no merge or publication is requested.

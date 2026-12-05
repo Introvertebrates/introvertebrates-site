@@ -9,8 +9,8 @@ image_width: 1600
 image_height: 962
 image_alt: "Voksen Psyttala horrida med svarte vinger, oransjerøde tegninger og lange pigger på brystet"
 image_caption: "Den voksne rovtegen har ferdig utviklede vinger og kraftige pigger på brystet."
-link_url: "/species/psyttala-horrida.html"
-link_label: "Se profilen til Psyttala horrida (engelsk)"
+link_url: "/kryp-artsprofiler.html#psyttala-horrida"
+link_label: "Se artsprofilen til Psyttala horrida på norsk"
 colouring_url: "/kryp-fargelegging.html#colouring-psyttala"
 colouring_image: "/assets/kryp/colouring/psyttala-weekly.png"
 colouring_image_alt: "Fargeleggingsark av Psyttala"

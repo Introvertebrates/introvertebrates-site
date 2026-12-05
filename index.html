@@ -429,7 +429,7 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="assets/homepage.css?v=20260913-video-card">
+  <link rel="stylesheet" href="assets/homepage.css?v=20261205-videos">
   <link rel="stylesheet" href="assets/learn.css">
   <link rel="stylesheet" href="assets/community.css">
   <link rel="stylesheet" href="assets/pet-photo.css">
@@ -816,7 +816,7 @@
         </div>
       </article>
 
-      <article class="feature feature-video" id="videos">
+      <article class="feature feature-video">
         <img src="assets/media/siuzi-stories-in-motion.jpg" alt="Close frontal portrait of Siuzi, a Theraphosa apophysis tarantula" width="929" height="1200" loading="lazy" decoding="async">
         <div class="feature-copy">
           <p class="eyebrow">Introvertebrates on YouTube</p>
@@ -836,6 +836,27 @@
         <div class="section-actions"><a class="home-button" href="kryp-og-krabater.html">Enter Kryp &amp; Krabater <span aria-hidden="true">→</span></a></div>
       </div>
     </aside>
+  </section>
+
+  <section class="home-latest home-videos shell" id="videos" aria-labelledby="home-videos-title">
+    <header class="home-latest-heading">
+      <div><p class="eyebrow">Published on YouTube</p><h2 id="home-videos-title">The latest videos and Shorts.</h2><p>Recent observations from the collection and the wider spider world.</p></div>
+      <a class="home-button" href="updates.html#collection-updates-title">More videos and updates</a>
+    </header>
+    <div class="home-latest-grid home-video-grid">
+      {% for video in homepage_video_updates limit: 6 %}
+      <article class="home-latest-card home-latest-card-video">
+        <a class="home-latest-card-link" href="{{ video.url }}" target="_blank" rel="noopener noreferrer">
+          <figure class="home-latest-media"><img src="{{ video.image | relative_url }}" alt="{{ video.image_alt | escape }}" width="1280" height="720" loading="lazy" decoding="async"></figure>
+          <div class="home-latest-card-copy">
+            <p class="home-latest-meta"><span>{{ video.label | escape }}</span><time datetime="{{ video.date }}">{{ video.date_label | escape }}</time></p>
+            <h3>{{ video.title | escape }}</h3><p>{{ video.description | escape }}</p>
+            <span class="home-latest-card-cta">{{ video.link_label | escape }}</span>
+          </div>
+        </a>
+      </article>
+      {% endfor %}
+    </div>
   </section>
 
   <section class="homepage-learn" aria-labelledby="home-learn-title">

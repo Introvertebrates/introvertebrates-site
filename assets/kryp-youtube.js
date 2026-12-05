@@ -53,7 +53,9 @@
       return response.json();
     })
     .then(data => {
-      const items = (data.items || []).filter(item => /^[A-Za-z0-9_-]{11}$/.test(item.id) && new Date(item.published) <= new Date());
+      const items = (data.items || [])
+        .filter(item => /^[A-Za-z0-9_-]{11}$/.test(item.id) && new Date(item.published) <= new Date())
+        .sort((first, second) => new Date(second.published) - new Date(first.published));
       if (speciesMain) {
         const related = items.filter(item => item.profiles?.includes(profile));
         if (related.length) {

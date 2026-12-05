@@ -1156,6 +1156,33 @@
   // Keep unrelated channel announcements and scheduled uploads off profiles.
   const channelPosts = [
   {
+    "id": "kc8b3SVuTds",
+    "kind": "short",
+    "published": "2026-11-24",
+    "title": "Spiders Use Hydraulics… So Why Do They Need Muscles? 🕷️",
+    "summary": "Siuzi shows how fluid pressure and muscles work together as a tarantula moves.",
+    "profiles": ["siuzi-theraphosa-apophysis"],
+    "verifiedPublicOn": "2026-12-05"
+  },
+  {
+    "id": "hlUmMUpgghw",
+    "kind": "short",
+    "published": "2026-11-15",
+    "title": "What’s in This Tarantula’s Mouth?",
+    "summary": "Siuzi steps out of her burrow carrying what looks like a clump of soil.",
+    "profiles": ["siuzi-theraphosa-apophysis"],
+    "verifiedPublicOn": "2026-12-05"
+  },
+  {
+    "id": "HsXclIsdbiE",
+    "kind": "short",
+    "published": "2026-11-06",
+    "title": "Tarantulas drink their dinner  🕷️",
+    "summary": "Chilobrachys sp. “Kaeng Krachan” catches a dubia roach in slow motion, followed by a closer look at its liquid meal.",
+    "profiles": ["chilobrachys-kaeng-krachan"],
+    "verifiedPublicOn": "2026-12-05"
+  },
+  {
     "id": "93NbTdoMkYI",
     "kind": "short",
     "published": "2026-11-01",

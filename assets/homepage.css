@@ -305,6 +305,27 @@ button {
   gap: 16px;
 }
 
+.home-videos {
+  padding-top: clamp(48px, 6vw, 80px);
+  border-top: 1px solid var(--home-line);
+}
+
+.home-video-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.home-video-grid .home-latest-card-copy > p:not(.home-latest-meta) {
+  font-size: 1rem;
+}
+
+@media (max-width: 1000px) {
+  .home-video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  .home-video-grid { grid-template-columns: 1fr; }
+}
+
 .home-latest-card {
   min-width: 0;
   overflow: hidden;

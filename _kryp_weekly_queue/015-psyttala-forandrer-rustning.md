@@ -9,8 +9,8 @@ image_width: 1600
 image_height: 900
 image_alt: "Psyttala horrida med tydelig lang kropp og gripebein"
 image_caption: "Psyttala horrida i samlingen"
-link_url: "/species/psyttala-horrida.html"
-link_label: "Se profilen til Psyttala horrida (engelsk)"
+link_url: "/kryp-artsprofiler.html#psyttala-horrida"
+link_label: "Se artsprofilen til Psyttala horrida på norsk"
 colouring_url: "/kryp-fargelegging.html#colouring-psyttala"
 colouring_image: "/assets/kryp/colouring/psyttala-weekly.png"
 colouring_image_alt: "Fargeleggingsark av Psyttala"

@@ -1,0 +1,23 @@
+#psyttala-horrida .kryp-profile-grid { align-items: start; }
+#psyttala-horrida .kryp-profile-media { margin: 0; }
+#psyttala-horrida .kryp-profile-media figcaption { margin-top: 12px; color: var(--kk-muted); font-size: 14px; line-height: 1.65; }
+#psyttala-horrida .kryp-profile-copy sup { font-size: .7em; }
+#psyttala-horrida .psy-profile-story { max-width: 900px; padding-top: 36px; }
+#psyttala-horrida .psy-profile-story > section { padding-block: 28px; border-top: 1px solid #ffffff1c; }
+#psyttala-horrida .psy-profile-story h3 { margin: 0 0 18px; color: var(--kk-ink); font-size: clamp(26px, 3vw, 34px); line-height: 1.2; }
+#psyttala-horrida .psy-profile-story p { color: var(--kk-muted); line-height: 1.8; }
+#psyttala-horrida .psy-profile-story a { text-underline-offset: 4px; }
+#psyttala-horrida .psy-profile-photo { margin-block: 24px; }
+#psyttala-horrida .psy-profile-photo img { height: auto; aspect-ratio: auto; }
+#psyttala-horrida .psy-profile-compare { margin-block: 24px; }
+#psyttala-horrida .psy-profile-compare img { height: 380px; aspect-ratio: auto; object-fit: contain; }
+#psyttala-horrida .psy-profile-task { margin-top: 26px; padding: 24px; border: 1px solid #bfdb9f55; border-radius: 10px; background: var(--kk-panel); }
+#psyttala-horrida .psy-profile-task h4 { margin: 8px 0; font: 26px Georgia, serif; }
+#psyttala-horrida .psy-profile-task p { margin-block: 8px; }
+#psyttala-horrida .psy-profile-sources { color: var(--kk-muted); font-size: 14px; line-height: 1.8; }
+#psyttala-horrida .psy-profile-sources li { margin-bottom: 14px; }
+#psyttala-horrida img { max-width: 100%; }
+@media (max-width: 700px) {
+  #psyttala-horrida .psy-profile-compare img { height: auto; }
+  #psyttala-horrida .psy-profile-story { padding-top: 20px; }
+}

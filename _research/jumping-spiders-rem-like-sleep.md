@@ -1,7 +1,7 @@
 ---
 title: What happens when a jumping spider falls asleep?
-seo_title: Do Jumping Spiders Sleep with Their Eyes Open?
-seo_description: Jumping spiders sleep with their eyes open: they have no eyelids like ours. Discover why their retinas move and legs curl during REM-like sleep, and what scientists know.
+seo_title: Do Jumping Spiders Sleep? REM-Like Sleep Explained
+seo_description: Discover REM-like sleep in jumping spiders, from moving retinas and twitching legs to evidence for two-stage sleep. Could spiders dream?
 description: Translucent spiderlings revealed regular bouts of moving retinas, twitching limbs and curled legs—a striking pattern resembling REM sleep.
 category: Behaviour & cognition
 posted_date: 2026-10-16
@@ -18,14 +18,6 @@ related_links:
     url: "/spider-anatomy.html#front-end"
     note: "An illustrated guide to the eyes and other front-end structures."
 ---
-
-<h2>Do jumping spiders sleep with their eyes open?</h2>
-
-<p>Yes. Jumping spiders lack eyelids like ours, so their eyes remain externally open even while asleep. The lenses stay in place, but the retinas inside their principal eyes can move. Researchers observed repeated retinal movements during nocturnal rest in <em>Evarcha arcuata</em>; later experiments in <em>Portia fimbriata</em> provided behavioural evidence for two-stage sleep.</p>
-
-<h2>Do jumping spiders curl their legs when they sleep?</h2>
-
-<p>Some do. The 2022 recordings showed brief leg curls and twitches during REM-like bouts, but not every bout involved curling. A curled posture by itself cannot tell us whether a spider is asleep; posture must be considered alongside other behaviour.</p>
 
 <h2>A window into a sleeping spider</h2>
 
@@ -100,6 +92,16 @@ related_links:
 <p>
   One small spider cannot settle that history. It can, however, give researchers an unusually clear view of an active resting state that would normally remain hidden behind an opaque exoskeleton.
 </p>
+
+<h2>Common questions about jumping spider sleep</h2>
+
+<h3>Do jumping spiders close their eyes when they sleep?</h3>
+
+<p>No. Jumping spiders do not have movable eyelids, so the visible eyes remain open during both wakefulness and sleep. What makes the 2022 observations remarkable is not that the eyes stay open, but that the retinas inside the principal eyes move in recurring bouts during rest.</p>
+
+<h3>Do jumping spiders curl their legs when they sleep?</h3>
+
+<p>Some do. The 2022 recordings showed brief leg curls and twitches during REM-like bouts, but not every bout involved curling. A curled posture alone cannot establish whether a spider is asleep.</p>
 
 <h2>Read the study and watch the spiders</h2>
 

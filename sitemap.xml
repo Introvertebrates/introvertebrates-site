@@ -1,7 +1,7 @@
 ---
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://introvertebrates.com/</loc></url>
   <url><loc>https://introvertebrates.com/collection.html</loc></url>
   <url><loc>https://introvertebrates.com/learn.html</loc></url>
@@ -20,6 +20,10 @@
   <url><loc>https://introvertebrates.com/kryp-edderkoppens-kropp.html</loc></url>
   <url><loc>https://introvertebrates.com/kryp-fargelegging.html</loc></url>
   <url><loc>https://introvertebrates.com/kryp-filmer.html</loc></url>
+  <url><loc>https://introvertebrates.com/kryp-sporsmal.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://introvertebrates.com/kryp-film-ruby.html</loc><lastmod>2026-12-06</lastmod><video:video><video:thumbnail_loc>https://introvertebrates.com/assets/kryp/ruby-video-poster.jpg</video:thumbnail_loc><video:title>Ruby med et byttedyr</video:title><video:description>Se en fugleedderkopp holde et byttedyr og snu seg på silken.</video:description><video:content_loc>https://introvertebrates.com/assets/kryp/video/ruby.mp4</video:content_loc></video:video></url>
+  <url><loc>https://introvertebrates.com/kryp-film-spettmeis.html</loc><lastmod>2026-12-06</lastmod><video:video><video:thumbnail_loc>https://introvertebrates.com/assets/kryp/spettmeis-video-poster.jpg</video:thumbnail_loc><video:title>Spettmeisen ved treet og materen</video:title><video:description>Se spettmeisen ved et hull i treet og hengende med hodet ned ved en fuglemater.</video:description><video:content_loc>https://introvertebrates.com/assets/kryp/video/spettmeis.mp4</video:content_loc></video:video></url>
+  <url><loc>https://introvertebrates.com/kryp-film-oter.html</loc><lastmod>2026-12-06</lastmod><video:video><video:thumbnail_loc>https://introvertebrates.com/assets/kryp/oter-video-poster.jpg</video:thumbnail_loc><video:title>Oteren dukker under</video:title><video:description>Se en oter kikke opp fra vannet før den dykker.</video:description><video:content_loc>https://introvertebrates.com/assets/kryp/video/oter.mp4</video:content_loc></video:video></url>
   <url><loc>https://introvertebrates.com/kryp-om.html</loc></url>
   <url><loc>https://introvertebrates.com/kryp-ukearkiv.html</loc></url>
   <url><loc>https://introvertebrates.com/kryp-spor-norsk-villmark.html</loc></url>

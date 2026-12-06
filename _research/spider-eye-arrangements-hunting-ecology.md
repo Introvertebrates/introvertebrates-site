@@ -20,6 +20,9 @@ related_links:
   - title: "Meet Alma · Acanthoscurria geniculata"
     url: "/species/acanthoscurria-geniculata.html"
     note: "See the original portrait and a sourced species profile."
+  - title: "Spider behaviour: sensing and communication"
+    url: "/spider-behaviour.html#senses"
+    note: "Explore how sensory structures help spiders interact with their surroundings."
 ---
 <h2>What the researchers found</h2>
 

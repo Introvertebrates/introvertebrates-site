@@ -17,6 +17,9 @@ related_links:
   - title: "How spider eyes work"
     url: "/spider-anatomy.html#front-end"
     note: "An illustrated guide to the eyes and other front-end structures."
+  - title: "Spider behaviour: rest and sleep"
+    url: "/spider-behaviour.html#sleep"
+    note: "Place the sleep discoveries in the wider context of spider behaviour."
 ---
 
 <h2>A window into a sleeping spider</h2>

@@ -15,6 +15,9 @@ related_links:
   - title: "Amazing spider facts: webs as information networks"
     url: "/spider-facts.html#fact-grid"
     note: "More examples of silk working as a sensory and mechanical system."
+  - title: "Spider behaviour: silk, webs and retreats"
+    url: "/spider-behaviour.html#silk"
+    note: "Put this specialised hunting strategy into the wider context of silk use."
 ---
 
 <h2>Load, hold, release</h2>

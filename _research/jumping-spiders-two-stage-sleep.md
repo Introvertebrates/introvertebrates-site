@@ -17,6 +17,9 @@ related_links:
   - title: "Spider eyes and sensory anatomy"
     url: "/spider-anatomy.html#front-end"
     note: "Explore the structures that make retinal tracking possible."
+  - title: "Spider behaviour: rest and sleep"
+    url: "/spider-behaviour.html#sleep"
+    note: "Explore sleep alongside other aspects of spider behaviour."
 ---
 
 <p>

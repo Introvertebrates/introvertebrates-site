@@ -1,0 +1,170 @@
+name: Publish Friday wolf spider research
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/publish-research-2026-12-11.yml]
+  schedule:
+    # Start before 08:00 in Oslo to allow for runner startup.
+    - cron: '57 6 11 12 *'
+    - cron: '7,27,47 7 11 12 *'
+    - cron: '17 8-12 11 12 *'
+  workflow_dispatch:
+
+concurrency:
+  group: publish-research-2026-12-11
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: read
+  pages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPOSITORY: ${{ github.repository }}
+      PR_NUMBER: '17'
+      EXPECTED_HEAD: dd2be8a50130f0d0d45901c629ca78488c3514bd
+      ARTICLE_PATH: _research/wolf-spider-foraging-dopamine-rhythm.md
+      ARCHIVE_PATH: assets/data/research-fallback.json
+      ARTICLE_ROUTE: /research/wolf-spider-foraging-dopamine-rhythm/
+      ARTICLE_TITLE: 'What helps a wolf spider hunt on schedule?'
+      RELEASE_DATE: '2026-12-11'
+      RELEASE_AT: '2026-12-11 07:00:00 UTC'
+    steps:
+      - name: Verify the queued pull request and publish when due
+        id: release
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          today="$(TZ=Europe/Oslo date +%F)"
+          if [[ "$GITHUB_EVENT_NAME" != push && "$today" != "$RELEASE_DATE" ]]; then
+            echo "The publication is scheduled for $RELEASE_DATE. Today is $today."
+            exit 0
+          fi
+
+          endpoint="repos/$REPOSITORY/pulls/$PR_NUMBER"
+          files="$(gh api --paginate --slurp "$endpoint/files" | jq -c '[.[][] | .filename] | sort')"
+          expected_files="$(jq -cn --arg article "$ARTICLE_PATH" --arg archive "$ARCHIVE_PATH" '[$article, $archive] | sort')"
+          if [[ "$files" != "$expected_files" ]]; then
+            echo "::error::PR $PR_NUMBER changed files differ from the approved article and archive entry: $files"
+            exit 1
+          fi
+
+          verify_pr() {
+            local metadata status
+            for attempt in {1..10}; do
+              if metadata="$(gh api "$endpoint")"; then
+                if ! jq -e --arg sha "$EXPECTED_HEAD" '
+                  .head.sha == $sha and .base.ref == "main" and
+                    (.merged or (.state == "open" and (.draft | not)))
+                ' <<<"$metadata" >/dev/null; then
+                  echo "::error::PR $PR_NUMBER has an unexpected head, base, or state."
+                  return 1
+                fi
+                if jq -e '.merged' <<<"$metadata" >/dev/null; then
+                  pr_state=merged
+                  return 0
+                fi
+                status="$(jq -r '.mergeable' <<<"$metadata")"
+                case "$status" in
+                  true) pr_state=ready; return 0 ;;
+                  false) echo "::error::PR $PR_NUMBER has merge conflicts."; return 1 ;;
+                esac
+              fi
+              echo "Mergeability not available yet ($attempt/10)."
+              sleep 5
+            done
+            echo "::error::GitHub did not return mergeability after 10 attempts."
+            return 1
+          }
+
+          verify_pr
+          echo "Verified approved PR $PR_NUMBER ($pr_state)."
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            echo "Preflight passed. Publication is due at $RELEASE_AT." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          release_epoch="$(date -u -d "$RELEASE_AT" +%s)"
+          wait_seconds="$((release_epoch - $(date -u +%s)))"
+          if (( wait_seconds > 0 )); then
+            if [[ "$GITHUB_EVENT_NAME" != schedule ]] || (( wait_seconds > 240 )); then
+              echo "The release window has not opened."
+              exit 0
+            fi
+            sleep "$wait_seconds"
+            verify_pr
+          fi
+
+          if [[ "$pr_state" == ready ]]; then
+            for attempt in {1..3}; do
+              if gh api --method PUT "$endpoint/merge" \
+                -f sha="$EXPECTED_HEAD" -f merge_method=squash \
+                -f commit_title="Publish Friday wolf spider research" \
+                --jq '.merged' | grep -Fxq true; then
+                pr_state=merged
+                break
+              fi
+              sleep 8
+              verify_pr
+              if [[ "$pr_state" == merged ]]; then
+                break
+              fi
+            done
+          fi
+
+          if [[ "$pr_state" != merged ]]; then
+            echo "::error::GitHub did not merge PR $PR_NUMBER."
+            exit 1
+          fi
+          echo "merged=true" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy and verify the article, journal, and homepage
+        if: steps.release.outputs.merged == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          site=https://introvertebrates.com
+
+          check_page() {
+            local route="$1" expected="$2" page
+            if page="$(curl -fsSL --connect-timeout 6 --max-time 12 "$site$route?release=$(date +%s)")" &&
+               grep -Fq "$expected" <<<"$page"; then
+              echo "Verified $site$route"
+              return 0
+            fi
+            echo "Waiting for $site$route"
+            return 1
+          }
+
+          verify_live() {
+            local failures=0
+            check_page "$ARTICLE_ROUTE" "$ARTICLE_TITLE" || failures=1
+            check_page /research.html "$ARTICLE_ROUTE" || failures=1
+            check_page / "$ARTICLE_ROUTE" || failures=1
+            return "$failures"
+          }
+
+          if ! verify_live; then
+            if ! gh api --method POST "repos/$REPOSITORY/pages/builds" --silent; then
+              echo "::warning::GitHub did not accept the Pages rebuild request. Checking for an automatic deployment."
+            fi
+            for attempt in {1..15}; do
+              sleep 25
+              if verify_live; then
+                break
+              fi
+              if [[ "$attempt" == 15 ]]; then
+                echo "::error::The article, journal, and homepage did not all verify. See the page-by-page results above."
+                exit 1
+              fi
+            done
+          fi
+
+          echo "Verified article, journal, and homepage: $site$ARTICLE_ROUTE" >> "$GITHUB_STEP_SUMMARY"

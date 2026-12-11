@@ -1,5 +1,19 @@
 [
   {
+    "title": "What helps a wolf spider hunt on schedule?",
+    "description": "A study of a rice-field wolf spider links daily patterns in gene activity to the brain chemistry that helps it find prey.",
+    "category": "Behaviour & cognition",
+    "posted_date": "11 December 2026",
+    "source_date": "4 December 2026",
+    "summary": "Researchers tracked gene activity across a day in the wolf spider Pardosa pseudoannulata. When they reduced expression of a gene involved in making dopamine, males took longer to find prey in lab tests.",
+    "why_it_matters": "The study tests how one part of a spider's brain chemistry contributes to hunting and points to a possible connection with daily rhythms.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1111/1749-4877.70246",
+    "source_name": "Integrative Zoology",
+    "slug": "wolf-spider-foraging-dopamine-rhythm",
+    "url": "research/wolf-spider-foraging-dopamine-rhythm/",
+    "has_body": true
+  },
+  {
     "title": "A major revision redraws the taxonomy of African tarantulas",
     "description": "A revision of Central and West African tarantulas restores an old genus, clarifies names in Hysterocrates and describes four new species.",
     "category": "Taxonomy & discoveries",

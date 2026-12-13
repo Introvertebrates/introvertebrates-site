@@ -6,6 +6,8 @@ on:
     # with repeated retries because scheduled events can be delayed or dropped.
     # The Node publisher checks Europe/Oslo and refuses early releases.
     - cron: "11,26,41,56 8-13 * * 0"
+    # Early wake-up provides a fallback when later scheduled events are dropped.
+    - cron: "37 7 * * 0"
     # Monday recovery for any missed Sunday release.
     - cron: "17,47 8-13 * * 1"
   workflow_dispatch:
@@ -26,7 +28,20 @@ concurrency:
 jobs:
   publish-next:
     runs-on: ubuntu-latest
+    timeout-minutes: 180
     steps:
+      - name: Wait for Sunday release time if triggered early
+        shell: bash
+        run: |
+          if [[ "$(TZ=Europe/Oslo date +%u)" == "7" ]]; then
+            hour=$(TZ=Europe/Oslo date +%H)
+            minute=$(TZ=Europe/Oslo date +%M)
+            remaining=$((600 - 10#$hour * 60 - 10#$minute))
+            if (( remaining > 0 && remaining <= 120 )); then
+              echo "Early Sunday trigger; waiting until 10:00 Oslo time."
+              while [[ "$(TZ=Europe/Oslo date +%H%M)" < "1000" ]]; do sleep 30; done
+            fi
+          fi
       - name: Check out the website
         uses: actions/checkout@v4
 
@@ -43,7 +58,7 @@ jobs:
 
       - name: Publish the next queued article
         id: prepare
-        run: node tools/publish-next-kryp-weekly.mjs ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+        run: node tools/publish-next-kryp-weekly.mjs
 
       # A broken link on another page must not prevent a reviewed weekly
       # article from being published. The article's own assets are checked

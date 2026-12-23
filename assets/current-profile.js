@@ -294,7 +294,7 @@
       imageWidth: 1600,
       imageHeight: 898,
       alt: "Bella, a blue and cream Monocentropus balfouri tarantula",
-      intro: "Bella is one of two Monocentropus balfouri currently in my care. Her profile uses the stronger open portrait, with blue legs and a pale carapace visible across the frame.",
+      intro: "Bella is one of two Monocentropus balfouri I keep. In this photo, you can see how her blue legs and pale carapace stand out against her darker abdomen.",
       gallery: [
         { file: "bella-close.jpg", alt: "Close view of Bella showing her pale carapace and blue legs", caption: "Bella up close · 2024", width: 1600, height: 900 },
         { file: "bella-retreat.jpg", alt: "Bella facing outward from a rounded webbed retreat", caption: "At the retreat · 2024", width: 1600, height: 900 },
@@ -324,7 +324,7 @@
       imageWidth: 1600,
       imageHeight: 898,
       alt: "Close portrait of Belinda, a Monocentropus balfouri tarantula, showing blue legs and cream markings among webbed cork",
-      intro: "Belinda is the second Monocentropus balfouri currently in my care. Her updated portrait clearly shows her blue and cream colouring across webbed cork.",
+      intro: "Belinda is the other Monocentropus balfouri I keep. Look for her blue and cream colouring against the silk on the cork.",
       video: { id: "ghR2QufL78U", title: "The science behind a vivarium: Belinda’s new setup", note: "A longer build and husbandry video centred on Belinda’s enclosure." }
     },
     "omothymus-violaceopes": {
@@ -378,7 +378,7 @@
       imageWidth: 1600,
       imageHeight: 898,
       alt: "Clara, a Psalmopoeus irminia tarantula, peering through green leaves",
-      intro: "Clara is the Psalmopoeus irminia currently in my care. Her photograph is one of the most atmospheric in the collection, placing her face between dark foliage and soft green light.",
+      intro: "Clara is my Psalmopoeus irminia. Look between the leaves and you can see her face peeking out.",
       gallery: [
         { file: "clara-climbing.jpg", alt: "Clara climbing vertically across bark inside the enclosure", caption: "Climbing posture · 2025", width: 1600, height: 900 },
         { file: "clara-webbing.jpg", alt: "Clara standing at the entrance to a broad webbed retreat", caption: "At the webbed retreat · 2025", width: 1600, height: 900 },
@@ -464,7 +464,7 @@
       imageWidth: 1600,
       imageHeight: 898,
       alt: "Siuzi, a Theraphosa apophysis tarantula, moving among grass and cork in her enclosure",
-      intro: "Siuzi is the Theraphosa apophysis currently in my care. Her updated portrait shows her moving through a naturalistic enclosure of cork and grass.",
+      intro: "This is Siuzi, my Theraphosa apophysis. Here she’s walking among cork and grass in her enclosure. In the video below, follow one leg and see where she places it.",
       gallery: [
         { file: "siuzi-face.jpg", alt: "Extreme close view of Siuzi’s face and mouthparts", caption: "Face detail · 2025", width: 1600, height: 900 },
         { file: "siuzi-habitat.jpg", alt: "Siuzi holding a large roach after a feeding response", caption: "Feeding response · 2025", width: 1600, height: 898 },
@@ -798,13 +798,13 @@
     "elvira-chilobrachys-natanicharum": "Elvira is the individual behind this profile. Her collection record connects the recently described electric-blue species with a named resident whose feeding, moults, and development can be followed over time.",
     "ruby-chromatopelma-cyaneopubescens": "Ruby is one of the most visually distinctive residents in the collection. Her feeding-response video and Codex history give the profile an individual story alongside the accepted taxonomy and range of Chromatopelma cyaneopubescens.",
     "grammostola-pulchripes": "Runa represents Grammostola pulchripes in the current collection. Her recognisable golden leg bands make her easy to follow visually, while the Codex separates personal observations from general species information.",
-    "linothele-fallax": "This Linothele fallax broadens the collection beyond tarantulas. Its curtain-web spider identity, patterned abdomen, feeding video, and care history give the profile a different biological and visual character from the theraphosid residents.",
-    "sonja-mauremys-reevesii": "Sonja is the only vertebrate in the current collection. Her profile follows her as an individual—from the home shown in the accompanying video to the measurements and observations selected from her Codex record—while keeping turtle biology separate from the spider profiles.",
+    "linothele-fallax": "My Linothele fallax gave me a pulse of 200 almost as soon as I unboxed it. In the photos here, look at how much silk surrounds its retreat. That’s where I watch it feed.",
+    "sonja-mauremys-reevesii": "Sonja is the only vertebrate in my collection. In the video you can see her home, and in the photos you can look for the stripes around her head and the three ridges along her shell. I keep a record of her growth in the Codex.",
     "bella-monocentropus-balfouri": "Bella is one of two Monocentropus balfouri in my care. Her record remains separate from Belinda’s so that photographs, feeding outcomes, moults, and future observations continue to describe the correct individual.",
     "belinda-monocentropus-balfouri": "Belinda has her own profile because a shared species does not mean a shared history. Her vivarium video and Codex record document her as an individual, independently from Bella’s photographs and observations.",
     "omothymus-violaceopes": "Orion was the individual behind this profile. His photographs, video, and collection record preserve his story while keeping the species’ accepted modern name and natural history clear.",
     "clara-psalmopoeus-irminia": "Clara is the individual behind this profile. Her foliage-rich enclosure photography and personal Codex record add a keeper’s view to the documented range and taxonomy of Psalmopoeus irminia.",
-    "psyttala-horrida": "This assassin bug colony brings predatory insects into the collection. The profile follows the colony as a living group record, with habitat, feeding observations, and photography kept distinct from published species-level research.",
+    "psyttala-horrida": "I’ve kept this Psyttala horrida colony for several years. Compare the young nymph with the adult in the photos. Their colour and shape change so much as they grow that you could easily mistake them for different insects.",
     "pachnoda-marginata": "This Pachnoda marginata colony represents beetles in the current collection. Its group photography and Codex history can document feeding and colony development while the profile expands into life cycle and natural-history research.",
     "siuzi-theraphosa-apophysis": "Siuzi’s feeding records, photographs and videos document her life in the collection, including the health case shared on the Introvertebrates channel."
   };

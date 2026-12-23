@@ -44,7 +44,7 @@ Sugesnabelen kan også brukes til forsvar, og et stikk kan være smertefullt. De
 
 ## Flere generasjoner i samlingen
 
-Hos Introvertebrates har vi holdt en koloni av denne arten i flere år. Det gir oss mulighet til å følge både unge og voksne rovteger og observere hvordan de utvikler seg.
+Jeg har holdt rovtegene mine i flere år. Med en hel koloni får jeg se både små nymfer og voksne dyr, og følge med på hvordan de forandrer seg mens de vokser.
 
 ## Prøv selv
 

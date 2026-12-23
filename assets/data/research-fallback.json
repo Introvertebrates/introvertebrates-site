@@ -28,34 +28,6 @@
     "has_body": true
   },
   {
-    "title": "A major revision redraws the taxonomy of African tarantulas",
-    "description": "A revision of Central and West African tarantulas restores an old genus, clarifies names in Hysterocrates and describes four new species.",
-    "category": "Taxonomy & discoveries",
-    "posted_date": "4 December 2026",
-    "source_date": "1 November 2026",
-    "summary": "Richard C. Gallon and Danniella Sherwood revisited seven genera of Central and West African eumenophorine tarantulas. They restored Harpaxotheria as a distinct genus, placed several historical names under Hysterocrates gigas and described four species.",
-    "why_it_matters": "The revision gives researchers and keepers a clearer reference for interpreting older names and shows why a label alone cannot establish a spider’s identity.",
-    "source_url": "https://doi.org/10.13156/arac.2026.20.6.10",
-    "source_name": "Arachnology",
-    "slug": "african-tarantula-taxonomy-revision",
-    "url": "research/african-tarantula-taxonomy-revision/",
-    "has_body": true
-  },
-  {
-    "title": "A tarantula's legs may filter vibration noise before the nervous system hears it",
-    "description": "Laser measurements across a living Grammostola pulchra suggest that flexible legs dampen body resonance, helping sensors near the feet receive a cleaner external signal.",
-    "category": "Behaviour & cognition",
-    "posted_date": "27 November 2026",
-    "source_date": "17 June 2026",
-    "summary": "Researchers measured vertical motion at 50 points across a living Grammostola pulchra while brief vibrations passed through an aluminium platform. The distal leg segments tracked the platform closely, while the body and upper legs resonated differently. The authors propose that flexible legs mechanically separate external substrate vibrations from the spider's own body resonance.",
-    "why_it_matters": "Some sensory processing may begin in the spider's physical structure before neurons interpret anything. By damping the body's internal ringing near sensors at the feet, leg biomechanics could improve the signal-to-noise ratio for detecting prey, predators and courtship signals.",
-    "source_url": "https://doi.org/10.1098/rspb.2026.0915",
-    "source_name": "Proceedings of the Royal Society B",
-    "slug": "tarantula-legs-filter-vibration-noise",
-    "url": "research/tarantula-legs-filter-vibration-noise/",
-    "has_body": true
-  },
-  {
     "title": "Sydney funnel-web burrows are shaped by hidden anchors underground",
     "description": "Field surveys and plaster casts reveal how Atrax robustus builds twisting burrows along rocks and tree roots—and why not every funnel-web home has an obvious funnel.",
     "category": "Behaviour & cognition",
@@ -70,20 +42,6 @@
     "has_body": true
   },
   {
-    "title": "Experiments confirm two-stage sleep in jumping spiders",
-    "description": "Tests of Portia fimbriata found circadian timing, reduced responsiveness and rebound after disruption—evidence that its REM-like episodes occur within regulated sleep.",
-    "category": "Behaviour & cognition",
-    "posted_date": "13 November 2026",
-    "source_date": "26 October 2026",
-    "summary": "Follow-up experiments with Portia fimbriata found a free-running circadian rhythm, organised sleep architecture, reduced responsiveness during REM-like periods and rebound sleep after disruption. Together, those tests show that the spider's quiet and active resting states meet behavioural criteria for regulated, two-stage sleep.",
-    "why_it_matters": "A 2022 study revealed REM-like movements in resting jumping spiders but could not prove that the animals were asleep. The new experiments provide that missing behavioural evidence, broadening the study of sleep beyond vertebrates and familiar laboratory models without claiming that spiders dream.",
-    "source_url": "https://doi.org/10.1073/pnas.2618030123",
-    "source_name": "PNAS",
-    "slug": "jumping-spiders-two-stage-sleep",
-    "url": "research/jumping-spiders-two-stage-sleep/",
-    "has_body": true
-  },
-  {
     "title": "These ancient trapdoor spiders are disappearing from their mountain refuges",
     "description": "A 22-year comparison found estimated burrow abundance down by more than 98% across four Cataxia species in Western Australia's Stirling Range.",
     "category": "Ecology & conservation",
@@ -95,6 +53,34 @@
     "source_name": "Pacific Conservation Biology",
     "slug": "cataxia-mountain-refuges-decline",
     "url": "research/cataxia-mountain-refuges-decline/",
+    "has_body": true
+  },
+  {
+    "title": "A major revision redraws the taxonomy of African tarantulas",
+    "description": "A revision of Central and West African tarantulas restores an old genus, clarifies names in Hysterocrates and describes four new species.",
+    "category": "Taxonomy & discoveries",
+    "posted_date": "4 December 2026",
+    "source_date": "1 November 2026",
+    "summary": "Richard C. Gallon and Danniella Sherwood revisited seven genera of Central and West African eumenophorine tarantulas. They restored Harpaxotheria as a distinct genus, placed several historical names under Hysterocrates gigas and described four species.",
+    "why_it_matters": "The revision gives researchers and keepers a clearer reference for interpreting older names and shows why a label alone cannot establish a spider’s identity.",
+    "source_url": "https://doi.org/10.13156/arac.2026.20.6.10",
+    "source_name": "Arachnology",
+    "slug": "african-tarantula-taxonomy-revision",
+    "url": "research/african-tarantula-taxonomy-revision/",
+    "has_body": true
+  },
+  {
+    "title": "Experiments confirm two-stage sleep in jumping spiders",
+    "description": "Tests of Portia fimbriata found circadian timing, reduced responsiveness and rebound after disruption—evidence that its REM-like episodes occur within regulated sleep.",
+    "category": "Behaviour & cognition",
+    "posted_date": "13 November 2026",
+    "source_date": "26 October 2026",
+    "summary": "Follow-up experiments with Portia fimbriata found a free-running circadian rhythm, organised sleep architecture, reduced responsiveness during REM-like periods and rebound sleep after disruption. Together, those tests show that the spider's quiet and active resting states meet behavioural criteria for regulated, two-stage sleep.",
+    "why_it_matters": "A 2022 study revealed REM-like movements in resting jumping spiders but could not prove that the animals were asleep. The new experiments provide that missing behavioural evidence, broadening the study of sleep beyond vertebrates and familiar laboratory models without claiming that spiders dream.",
+    "source_url": "https://doi.org/10.1073/pnas.2618030123",
+    "source_name": "PNAS",
+    "slug": "jumping-spiders-two-stage-sleep",
+    "url": "research/jumping-spiders-two-stage-sleep/",
     "has_body": true
   },
   {
@@ -160,7 +146,7 @@
     "posted_date": "28 August 2026",
     "source_date": "19 August 2026",
     "summary": "Experiments, mechanical tests and simulations involving adult female Argiope trifasciata found that prey impacts produce characteristic pitch-and-roll movements in the spider’s body. The web’s architecture may turn these whole-body motions into clues about impact location.",
-    "why_it_matters": "The result reframes an orb web as more than a passive trap or enlarged vibration sensor. Some useful information may be organized mechanically by the combined spider-web system before the nervous system interprets it.",
+    "why_it_matters": "When something hits the web, the spider tilts and rolls. The movement varies with where the impact happened, which could give the spider a clue about where to find its prey.",
     "source_url": "https://doi.org/10.1038/s41598-026-66753-1",
     "source_name": "Scientific Reports",
     "slug": "spider-and-web-mechanical-gyroscope-prey-sensing",
@@ -207,6 +193,20 @@
     "source_name": "Current Biology",
     "slug": "spider-eye-arrangements-hunting-ecology",
     "url": "research/spider-eye-arrangements-hunting-ecology/",
+    "has_body": true
+  },
+  {
+    "title": "A tarantula's legs may filter vibration noise before the nervous system hears it",
+    "description": "Laser measurements across a living Grammostola pulchra suggest that flexible legs dampen body resonance, helping sensors near the feet receive a cleaner external signal.",
+    "category": "Behaviour & cognition",
+    "posted_date": "27 November 2026",
+    "source_date": "17 June 2026",
+    "summary": "Researchers measured vertical motion at 50 points across a living Grammostola pulchra while brief vibrations passed through an aluminium platform. The distal leg segments tracked the platform closely, while the body and upper legs resonated differently. The authors propose that flexible legs mechanically separate external substrate vibrations from the spider's own body resonance.",
+    "why_it_matters": "Some sensory processing may begin in the spider's physical structure before neurons interpret anything. By damping the body's internal ringing near sensors at the feet, leg biomechanics could improve the signal-to-noise ratio for detecting prey, predators and courtship signals.",
+    "source_url": "https://doi.org/10.1098/rspb.2026.0915",
+    "source_name": "Proceedings of the Royal Society B",
+    "slug": "tarantula-legs-filter-vibration-noise",
+    "url": "research/tarantula-legs-filter-vibration-noise/",
     "has_body": true
   },
   {

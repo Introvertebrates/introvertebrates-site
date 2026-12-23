@@ -5,7 +5,7 @@ category: Behaviour & cognition
 posted_date: 2026-08-28
 source_date: 2026-08-19
 summary: Experiments, mechanical tests and simulations involving adult female Argiope trifasciata found that prey impacts produce characteristic pitch-and-roll movements in the spider’s body. The web’s architecture may turn these whole-body motions into clues about impact location.
-why_it_matters: The result reframes an orb web as more than a passive trap or enlarged vibration sensor. Some useful information may be organized mechanically by the combined spider-web system before the nervous system interprets it.
+why_it_matters: When something hits the web, the spider tilts and rolls. The movement varies with where the impact happened, which could give the spider a clue about where to find its prey.
 source_url: https://doi.org/10.1038/s41598-026-66753-1
 source_name: Scientific Reports
 feature_image: "/assets/media/orb-weaver-web.jpg"

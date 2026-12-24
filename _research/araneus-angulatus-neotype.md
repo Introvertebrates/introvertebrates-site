@@ -24,6 +24,13 @@ related_links:
 
 <p>For <em>Araneus angulatus</em>, the team chose that male from Gotska Sandön. They documented its anatomy and sequenced a short stretch of DNA called a barcode. The specimen is now held at the Swedish Museum of Natural History, where other researchers can examine it.</p>
 
+<figure class="article-feature-photo" style="max-width: 550px; margin: 1.5rem auto;">
+  <div style="aspect-ratio: 550 / 295; overflow: hidden; background: #fff;">
+    <img src="/assets/research/araneus-angulatus-neotype-figure-5.jpg" alt="Top and side views of the male angular orb-weaver chosen as the new reference specimen." width="550" height="756" loading="lazy" decoding="async" style="max-height: none;">
+  </div>
+  <figcaption>This is the male <em>Araneus angulatus</em> from Gotska Sandön that now serves as the reference for the species name. From <a href="https://www.mdpi.com/2673-6500/6/4/71#fig_body_display_taxonomy-06-00071-f005">Coddington et al. (2026), Figure 5a–b</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Cropped to show the two views of the specimen.</figcaption>
+</figure>
+
 <h2>How many spiders have been going by the same name?</h2>
 
 <p>When the team compared DNA barcodes from spiders identified as <em>A. angulatus</em>, they found several distinct groups. Some could be species that haven't been described yet. The differences could also come from variation within a species or from past identification errors. It'll take more work to tell which is which.</p>

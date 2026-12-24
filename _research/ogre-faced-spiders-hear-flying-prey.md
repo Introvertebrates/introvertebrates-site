@@ -8,6 +8,8 @@ summary: Experiments on Deinopis spinosa combined neural recordings with behavio
 why_it_matters: Ogre-faced spiders are famous for enormous night-sensitive eyes, but this study revealed a second long-range sensory system. Their legs detect airborne sound, helping them intercept prey outside the visual hunting zone below them—without ears and without hearing exactly as humans do.
 source_url: https://doi.org/10.1016/j.cub.2020.09.048
 source_name: Current Biology
+social_image: "/assets/research/ogre-faced-spider-backward-strike.png"
+social_image_alt: "Two diagrams show an ogre-faced spider holding its net and swinging it backward toward flying prey."
 related_links:
   - title: "The triangle-weaver’s catapult web"
     url: "/research/hyptiotes-web-catapult/"
@@ -37,6 +39,11 @@ related_links:
   To intercept them, the spider performs a fast backward strike—twisting overhead and casting its net at the passing insect. Researchers suspected that airborne sound might provide the missing cue. Their experiments showed that the spider's legs can indeed detect it.
 </p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/ogre-faced-spider-backward-strike.png" alt="An ogre-faced spider grips a silk frame with its rear legs and holds a small net with its front legs. During a backward strike, it swings the net up and back toward a flying insect." width="1500" height="810" loading="lazy" decoding="async">
+  <figcaption>Look at the two pieces of silk. The spider hangs from the frame with its rear legs. Its front four legs hold the separate capture net and sweep it back toward the insect. <a href="/assets/research/ogre-faced-spider-backward-strike.png">View the full-size diagram</a>.</figcaption>
+</figure>
+
 <h2>Hearing without ears</h2>
 
 <p>
@@ -58,7 +65,7 @@ related_links:
 </p>
 
 <p>
-  Higher-frequency tones at 2, 3, 5 and 10 kilohertz produced neural responses but did not provoke the same backward attack. The distinction matters: the spiders could detect more frequencies than they treated as a reason to throw the net.
+  The higher tones in the behavioural trials, 2,300 and 4,400 hertz, never triggered a backward strike. The separate nerve recordings showed that the spiders could detect a much wider range of sounds.
 </p>
 
 <p>

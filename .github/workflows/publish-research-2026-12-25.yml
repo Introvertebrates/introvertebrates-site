@@ -31,9 +31,10 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       REPOSITORY: ${{ github.repository }}
       PR_NUMBER: '19'
-      EXPECTED_HEAD: 84418d00586ab59a745b8932bdead94d06ff0ecf
+      EXPECTED_HEAD: 8f3cf620ec2d202a04c223d7ebbced460ae91e98
       ARTICLE_PATH: _research/araneus-angulatus-neotype.md
       ARCHIVE_PATH: assets/data/research-fallback.json
+      FIGURE_PATH: assets/research/araneus-angulatus-neotype-figure-5.jpg
       ARTICLE_ROUTE: /research/araneus-angulatus-neotype/
       ARTICLE_TITLE: 'What happens when the spider behind a name goes missing?'
       RELEASE_DATE: '2026-12-25'
@@ -60,9 +61,9 @@ jobs:
 
           endpoint="repos/$REPOSITORY/pulls/$PR_NUMBER"
           files="$(gh api --paginate --slurp "$endpoint/files" | jq -c '[.[][] | .filename] | sort')"
-          expected_files="$(jq -cn --arg article "$ARTICLE_PATH" --arg archive "$ARCHIVE_PATH" '[$article, $archive] | sort')"
+          expected_files="$(jq -cn --arg article "$ARTICLE_PATH" --arg archive "$ARCHIVE_PATH" --arg figure "$FIGURE_PATH" '[$article, $archive, $figure] | sort')"
           if [[ "$files" != "$expected_files" ]]; then
-            echo "::error::PR $PR_NUMBER changed files differ from the approved article and archive entry: $files"
+            echo "::error::PR $PR_NUMBER changed files differ from the approved article, archive entry, and photograph: $files"
             exit 1
           fi
 

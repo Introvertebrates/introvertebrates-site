@@ -562,6 +562,15 @@ body.research-article-body .site-footer {
   line-height: 1.6;
 }
 
+.article-content .article-diagram img {
+  max-height: none;
+}
+
+.article-content .article-inset-photo {
+  width: min(100%, 440px);
+  margin: 1.5rem auto 2rem;
+}
+
 .article-layout {
   display: grid;
   grid-template-columns: minmax(0, 760px) minmax(250px, 1fr);

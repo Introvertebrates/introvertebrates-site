@@ -24,6 +24,11 @@ source_name: Arachnology
   That door includes silk, coarse sand and pieces of algae. In photographs it can be extremely difficult to distinguish from the rock around it—until a pair of legs appears at the entrance.
 </p>
 
+<figure class="article-feature-photo article-inset-photo">
+  <img src="/assets/research/helle-idiothele-mira-trapdoor.jpg" alt="Helle, a South African tarantula, extends her front legs from beneath a partly open, soil-covered trapdoor." width="1040" height="924" loading="lazy" decoding="async">
+  <figcaption>This is Helle, my South African trapdoor-building tarantula (<em>Idiothele mira</em>). Look for her front legs beneath the soil-covered lid. <a href="https://www.youtube.com/shorts/OSbbMSWjZMU">Watch her open it</a>.</figcaption>
+</figure>
+
 <h2>A home that high tide can cover</h2>
 
 <p>

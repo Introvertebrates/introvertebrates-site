@@ -44,6 +44,11 @@ source_name: Ecology and Evolution
   Rather than descending as neat vertical shafts, the burrows varied widely in direction, depth and form. Those beside sandstone generally followed the rock's horizontal plane, while burrows associated with trees tended to trace roots more vertically. Most consisted of a tunnel ending in a widened chamber, and several had a second chamber partway along.
 </p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/sydney-funnel-web-burrow-cutaway.png" alt="Two Sydney funnel-web burrows in cross-section. One curves beneath sandstone and the other follows a tree root downward. Silk triplines lead from each entrance, and both tunnels end in widened chambers." width="1800" height="975" loading="lazy" decoding="async">
+  <figcaption>The plaster casts showed how a tunnel can follow the underside of sandstone or trace a root down into the soil. <a href="/assets/research/sydney-funnel-web-burrow-cutaway.png">View the full-size cutaway</a>.</figcaption>
+</figure>
+
 <p>
   These anchors could offer several advantages. Sandstone can buffer temperature changes, and a shallow retreat beneath a rock may cost less to excavate than a deep unsupported shaft. Rocks and roots may also reinforce the tunnel or protect it from animals that scratch through leaf litter and topsoil.
 </p>
@@ -65,6 +70,11 @@ source_name: Ecology and Evolution
 <p>
   “Funnel-web” is therefore a useful family resemblance, not a promise that every occupied retreat will display a large, textbook funnel. The silk outside is a flexible structure, while the concealed tunnel and its solid anchor may be the more consistent parts of the home.
 </p>
+
+<figure class="article-feature-photo article-inset-photo">
+  <img src="/assets/species/linothele-fallax/fallax-webbing.jpg" alt="A South American curtain-web spider, Linothele fallax, stands at the opening of its retreat on a sheet of white silk." width="1600" height="1221" loading="lazy" decoding="async">
+  <figcaption>This is <em>Linothele fallax</em>, a South American curtain-web spider from my collection. You can see the sheet of silk leading into its retreat. <a href="/species/linothele-fallax.html">See the species profile</a>.</figcaption>
+</figure>
 
 <h2>Dense neighbourhoods in the forest</h2>
 

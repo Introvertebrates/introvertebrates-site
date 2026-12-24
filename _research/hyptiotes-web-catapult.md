@@ -34,6 +34,11 @@ related_links:
   The launch is only part of the trap. An abrupt stop makes the web oscillate, bringing extra capture threads against the insect and wrapping more silk around it. A seemingly delicate triangle becomes a moving net.
 </p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/hyptiotes-catapult-web-sequence.png" alt="Three panels show the triangle-weaver pulling itself back along an anchor line to stretch the web, holding both lines under tension, and releasing the anchor line so spider and web spring toward the prey." width="1500" height="1147" loading="lazy" decoding="async">
+  <figcaption>The spider grips the anchor line with its hind legs and the trap line with its front legs. When it lets go of the anchor line, tension in the silk pulls it forward. <a href="/assets/research/hyptiotes-catapult-web-sequence.png">View the full-size diagram</a>.</figcaption>
+</figure>
+
 <h2>About 79 g—and a clear difference in capture</h2>
 
 <p>

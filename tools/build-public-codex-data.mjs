@@ -50,7 +50,7 @@ const profileDefinitions = [
   { key: "ruby-chromatopelma-cyaneopubescens", residentName: "Ruby", names: ["ruby"], species: ["chromatopelma cyaneopubescens"] },
   { key: "grammostola-pulchripes", residentName: "Runa", species: ["grammostola pulchripes"] },
   { key: "linothele-fallax", residentName: "Current resident", species: ["linothele fallax"] },
-  { key: "sonja-mauremys-reevesii", residentName: "Sonja", names: ["sonja"], species: ["mauremys reevesii"] },
+  { key: "sonja-mauremys-reevesii", residentName: "Sonja", names: ["sonja"], species: ["mauremys reevesii"], publishMeasurements: false },
   { key: "bella-monocentropus-balfouri", residentName: "Bella", names: ["bella"], species: ["monocentropus balfouri"] },
   { key: "belinda-monocentropus-balfouri", residentName: "Belinda", names: ["belinda"], species: ["monocentropus balfouri"] },
   { key: "omothymus-violaceopes", residentName: "Orion", species: ["omothymus violaceopes"] },
@@ -64,6 +64,31 @@ const profileDefinitions = [
 const nonSpiderProfileKeys = new Set([
   "sonja-mauremys-reevesii", "psyttala-horrida", "pachnoda-marginata"
 ]);
+
+const spiderMeasurements = [
+  {
+    field: "sizeCm",
+    unit: "cm",
+    metricLabel: "Recorded leg span",
+    label: "Largest recorded spider leg span (DLS)",
+    previousLabels: ["Largest recorded leg span", "Largest recorded leg span (DLS)"]
+  },
+  {
+    field: "bodyLengthCm",
+    unit: "cm",
+    metricLabel: "Recorded body length",
+    label: "Largest recorded spider body length",
+    previousLabels: ["Largest recorded body length"]
+  },
+  {
+    field: "weightGrams",
+    unit: "g",
+    metricLabel: "Recorded weight",
+    label: "Heaviest recorded spider",
+    previousLabels: ["Heaviest recorded resident"]
+  }
+];
+const measurementMetricLabels = new Set(["Recorded size", ...spiderMeasurements.map(({ metricLabel }) => metricLabel)]);
 
 const normalize = (value) => String(value ?? "")
   .normalize("NFKD")
@@ -121,7 +146,8 @@ const sanitizePublicSnapshot = (snapshot) => {
             : limitedText(metric?.label, 50),
           value: limitedText(metric?.value, 80),
           ...(limitedText(metric?.detail, 120) ? { detail: limitedText(metric.detail, 120) } : {})
-        })).filter((metric) => metric.label && metric.value)
+        })).filter((metric) => metric.label && metric.value
+          && (definition.publishMeasurements !== false || !measurementMetricLabels.has(metric.label)))
       : [];
     const sampleSize = Number.isInteger(source.sampleSize) && source.sampleSize >= 0 ? source.sampleSize : 0;
 
@@ -145,31 +171,31 @@ const sanitizePublicSnapshot = (snapshot) => {
     : [];
 
   const highlights = sourceHighlights.flatMap((highlight) => {
-    const metricLabel = /^Largest recorded leg span(?: \(DLS\))?$/.test(highlight.label)
-      ? "Recorded leg span"
-      : /^Largest recorded (?:spider )?body length$/.test(highlight.label)
-        ? "Recorded body length"
-        : null;
-    if (!metricLabel || !nonSpiderProfileKeys.has(highlight.profileKey)) return [highlight];
+    const record = spiderMeasurements.find(({ label, previousLabels }) =>
+      label === highlight.label || previousLabels.includes(highlight.label)
+    );
+    if (!record) return [highlight];
+    if (highlight.profileKey && !nonSpiderProfileKeys.has(highlight.profileKey)) {
+      return [{ ...highlight, label: record.label }];
+    }
 
-    // Older app exports include turtles in spider measurement highlights.
-    // Rebuild those highlights from the public spider metrics in this snapshot.
+    // Rebuild unverified records from measurements tied to public spider profiles.
     const candidates = profileDefinitions.flatMap((definition) => {
       if (nonSpiderProfileKeys.has(definition.key)) return [];
-      const metric = profiles[definition.key].metrics.find((entry) => entry.label === metricLabel);
-      const match = metric?.value.match(/^(\d+(?:\.\d+)?)\s*cm$/);
-      return match && finitePositive(Number(match[1]))
-        ? [{ definition, metric, size: Number(match[1]) }]
+      const profile = profiles[definition.key];
+      if (profile.status !== "ready") return [];
+      const metric = profile.metrics.find((entry) => entry.label === record.metricLabel);
+      const match = metric?.value.match(/^(\d+(?:\.\d+)?)\s*(cm|g)$/);
+      return match && match[2] === record.unit && finitePositive(Number(match[1]))
+        ? [{ definition, metric, amount: Number(match[1]) }]
         : [];
-    }).sort((first, second) => second.size - first.size);
+    }).sort((first, second) => second.amount - first.amount);
     const largest = candidates[0];
     if (!largest) return [];
     const { definition, metric } = largest;
     const species = definition.species[0];
     return [{
-      label: metricLabel === "Recorded leg span"
-        ? "Largest recorded leg span (DLS)"
-        : "Largest recorded spider body length",
+      label: record.label,
       value: metric.value,
       detail: definition.residentName.startsWith("Current ")
         ? species.charAt(0).toUpperCase() + species.slice(1)
@@ -253,7 +279,7 @@ for (const definition of profileDefinitions) {
     metrics.push({ label: "Accepted prey", value: commonPrey.join(" · "), detail: "Most often recorded" });
   }
 
-  if (specimens.length === 1) {
+  if (specimens.length === 1 && definition.publishMeasurements !== false) {
     const specimen = specimens[0];
     if (finitePositive(specimen?.sizeCm)) metrics.push({ label: nonSpiderProfileKeys.has(definition.key) ? "Recorded size" : "Recorded leg span", value: `${specimen.sizeCm} cm`, detail: "Latest Codex measurement" });
     if (finitePositive(specimen?.bodyLengthCm)) metrics.push({ label: "Recorded body length", value: `${specimen.bodyLengthCm} cm`, detail: "Latest Codex measurement" });
@@ -286,11 +312,13 @@ const displayName = (specimen) => {
   return name ? `${name.charAt(0).toUpperCase()}${name.slice(1)}` : "Current resident";
 };
 const activeSpiders = activeSpecimens.filter((specimen) => {
+  const profileKey = profileKeyForSpecimen(specimen);
+  if (profileKey) return !nonSpiderProfileKeys.has(profileKey);
   const type = normalize(specimen?.type);
   const animalType = normalize(specimen?.animalType);
   return type === "spider" || animalType === "tarantula" || animalType === "true spider";
 });
-const largestBy = (field, specimens = activeSpecimens) => specimens
+const largestBy = (field, specimens) => specimens
   .filter((specimen) => finitePositive(specimen?.[field]))
   .sort((first, second) => second[field] - first[field])[0] ?? null;
 const longestInCare = activeSpecimens
@@ -308,12 +336,8 @@ const highlights = [
   ...(confirmedFeedings > 0 ? [{ label: "Confirmed feedings", value: String(confirmedFeedings), detail: "Accepted and refused outcomes" }] : [])
 ];
 
-[
-  { field: "sizeCm", label: "Largest recorded leg span (DLS)", unit: "cm", specimens: activeSpiders },
-  { field: "bodyLengthCm", label: "Largest recorded spider body length", unit: "cm", specimens: activeSpiders },
-  { field: "weightGrams", label: "Heaviest recorded resident", unit: "g", specimens: activeSpecimens }
-].forEach(({ field, label, unit, specimens }) => {
-  const specimen = largestBy(field, specimens);
+spiderMeasurements.forEach(({ field, label, unit }) => {
+  const specimen = largestBy(field, activeSpiders);
   if (!specimen) return;
   const profileKey = profileKeyForSpecimen(specimen);
   highlights.push({

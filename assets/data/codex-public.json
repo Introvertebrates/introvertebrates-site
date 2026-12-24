@@ -24,7 +24,7 @@
         "detail": "Accepted and refused outcomes"
       },
       {
-        "label": "Largest recorded leg span (DLS)",
+        "label": "Largest recorded spider leg span (DLS)",
         "value": "22 cm",
         "detail": "Siuzi",
         "profileKey": "siuzi-theraphosa-apophysis"
@@ -36,7 +36,7 @@
         "profileKey": "siuzi-theraphosa-apophysis"
       },
       {
-        "label": "Heaviest recorded resident",
+        "label": "Heaviest recorded spider",
         "value": "65 g",
         "detail": "Siuzi",
         "profileKey": "siuzi-theraphosa-apophysis"
@@ -350,16 +350,6 @@
           "label": "Accepted prey",
           "value": "Turtle food 🐢",
           "detail": "Most often recorded"
-        },
-        {
-          "label": "Recorded size",
-          "value": "25 cm",
-          "detail": "Latest Codex measurement"
-        },
-        {
-          "label": "Recorded body length",
-          "value": "20 cm",
-          "detail": "Latest Codex measurement"
         }
       ]
     },

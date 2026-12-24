@@ -26,6 +26,11 @@ source_name: Journal of Morphology / PMC
 
 </p>
 
+<figure class="article-feature-photo">
+  <img src="/assets/collection/lasiodora-klugi-archive-horizontal.jpg" alt="Adult Lasiodora klugi with dark legs and reddish abdominal hairs beside a mossy retreat" width="1600" height="1600" loading="lazy" decoding="async">
+  <figcaption>This is an adult <em>Lasiodora klugi</em> I used to keep. You can see the contrast between its dark legs and reddish abdominal hairs. The researchers compared this species with the blue <em>Lasiocyano sazimai</em>.</figcaption>
+</figure>
+
 <p>
 
   Their approach combined linear measurements, geometric morphometrics, multivariate statistics, discriminant analyses, cross-validation, and outline-based analyses of structures such as the sternum and male palpal bulb. Some analyses did recover statistically significant differences, but the overall result was not clean separation. Broad overlap, high intraspecific variation, and overfitting repeatedly weakened the diagnostic value of the methods.

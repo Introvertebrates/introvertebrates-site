@@ -19,6 +19,11 @@ source_name: Scientific Reports
 
 <p>The researchers also measured heat-shock proteins and reactive oxygen species. Removing egg sacs or juveniles produced changes in physiological stress markers in mothers and offspring, and some of those responses declined over time.</p>
 
+<figure class="article-feature-photo">
+  <img src="/assets/learn/archive/wolf-spider-with-young-panama.jpg" alt="Female wolf spider carrying a cluster of spiderlings on her abdomen on a tree trunk" width="1366" height="1366" loading="lazy" decoding="async">
+  <figcaption>I photographed this wolf spider carrying her spiderlings in Panama. I know she's a wolf spider, but I haven't identified her species.</figcaption>
+</figure>
+
 <h2>Why it matters</h2>
 
 <p>The results suggest a powerful maternal state that does not depend on recognising individual offspring. Adoption may maintain caregiving behaviour after reproductive loss, but the study does not establish human-like grief or reveal what a spider experiences subjectively.</p>

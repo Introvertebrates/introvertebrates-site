@@ -8,6 +8,11 @@ summary: Male scorpions in several groups perform sexual stings during courtship
 why_it_matters: Sexual stinging brings behaviour, venom evolution, and reproductive conflict together—and exposes how much basic scorpion biology remains unresolved.
 source_url: https://doi.org/10.3389/frchs.2025.1688532
 source_name: Frontiers in Arachnid Science
+feature_image: "/assets/kryp/androctonus-portrait-2026.jpg"
+feature_image_alt: "Side view of Androctonus mauritanicus with its tail arched and curved stinger visible"
+feature_image_caption: "In this portrait of Androctonus mauritanicus, you can see the curved stinger and the bulb just behind it. Together they form the telson at the tip of the tail."
+feature_image_width: 1080
+feature_image_height: 720
 ---
 <h2>A sting with an unresolved purpose</h2>
 

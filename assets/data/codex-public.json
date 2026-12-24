@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-03T18:57:17.443Z",
+  "generatedAt": "2026-12-24T12:43:35.689Z",
   "collection": {
     "activeRecords": 22,
     "activeSpecies": 20,
     "namedResidents": 13,
-    "recordedMolts": 29,
-    "confirmedFeedings": 130,
+    "recordedMolts": 30,
+    "confirmedFeedings": 147,
     "highlights": [
       {
         "label": "Active collection records",
@@ -15,12 +15,12 @@
       },
       {
         "label": "Recorded molts",
-        "value": "29",
+        "value": "30",
         "detail": "Confirmed Codex entries"
       },
       {
         "label": "Confirmed feedings",
-        "value": "130",
+        "value": "147",
         "detail": "Accepted and refused outcomes"
       },
       {
@@ -43,7 +43,7 @@
       },
       {
         "label": "Longest recorded time in care",
-        "value": "6.1 years",
+        "value": "6.3 years",
         "detail": "Psyttala horrida",
         "profileKey": "psyttala-horrida"
       }
@@ -75,7 +75,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "17 months",
+          "value": "19 months",
           "detail": "Rounded for privacy"
         },
         {
@@ -107,7 +107,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "2.4 years",
+          "value": "2.5 years",
           "detail": "Rounded for privacy"
         },
         {
@@ -118,11 +118,11 @@
         {
           "label": "Feeding acceptance",
           "value": "100%",
-          "detail": "5 accepted · 0 refused"
+          "detail": "6 accepted · 0 refused"
         },
         {
           "label": "Accepted prey",
-          "value": "Roach · Mealworm beetle",
+          "value": "Roach · Dubia roach · Mealworm beetle",
           "detail": "Most often recorded"
         }
       ]
@@ -134,7 +134,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "21 months",
+          "value": "22 months",
           "detail": "Rounded for privacy"
         },
         {
@@ -161,7 +161,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "17 months",
+          "value": "19 months",
           "detail": "Rounded for privacy"
         },
         {
@@ -172,7 +172,7 @@
         {
           "label": "Feeding acceptance",
           "value": "100%",
-          "detail": "6 accepted · 0 refused"
+          "detail": "7 accepted · 0 refused"
         },
         {
           "label": "Accepted prey",
@@ -188,7 +188,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "2.1 years",
+          "value": "2.3 years",
           "detail": "Rounded for privacy"
         },
         {
@@ -199,11 +199,11 @@
         {
           "label": "Feeding acceptance",
           "value": "95%",
-          "detail": "19 accepted · 1 refused"
+          "detail": "21 accepted · 1 refused"
         },
         {
           "label": "Accepted prey",
-          "value": "Roach · Mealworm · Cricket",
+          "value": "Roach · Mealworm · Mealworm beetle",
           "detail": "Most often recorded"
         },
         {
@@ -225,7 +225,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "3.4 years",
+          "value": "3.5 years",
           "detail": "Rounded for privacy"
         },
         {
@@ -235,12 +235,12 @@
         },
         {
           "label": "Feeding acceptance",
-          "value": "91%",
-          "detail": "10 accepted · 1 refused"
+          "value": "85%",
+          "detail": "11 accepted · 2 refused"
         },
         {
           "label": "Accepted prey",
-          "value": "Roach · Mealworm",
+          "value": "Roach · Mealworm · Dubia roach",
           "detail": "Most often recorded"
         }
       ]
@@ -252,7 +252,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "17 months",
+          "value": "19 months",
           "detail": "Rounded for privacy"
         },
         {
@@ -262,8 +262,8 @@
         },
         {
           "label": "Feeding acceptance",
-          "value": "92%",
-          "detail": "11 accepted · 1 refused"
+          "value": "85%",
+          "detail": "11 accepted · 2 refused"
         },
         {
           "label": "Accepted prey",
@@ -279,12 +279,12 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "2.4 years",
+          "value": "2.5 years",
           "detail": "Rounded for privacy"
         },
         {
           "label": "Recorded molts",
-          "value": "1",
+          "value": "2",
           "detail": "Confirmed Codex entries"
         },
         {
@@ -306,7 +306,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "17 months",
+          "value": "19 months",
           "detail": "Rounded for privacy"
         },
         {
@@ -317,11 +317,11 @@
         {
           "label": "Feeding acceptance",
           "value": "100%",
-          "detail": "9 accepted · 0 refused"
+          "detail": "11 accepted · 0 refused"
         },
         {
           "label": "Accepted prey",
-          "value": "Roach · Dubia roach · Mealworm",
+          "value": "Roach · Mealworm beetle · Dubia roach",
           "detail": "Most often recorded"
         },
         {
@@ -338,7 +338,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "21 months",
+          "value": "23 months",
           "detail": "Rounded for privacy"
         },
         {
@@ -370,7 +370,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "4.3 years",
+          "value": "4.4 years",
           "detail": "Rounded for privacy"
         },
         {
@@ -380,12 +380,12 @@
         },
         {
           "label": "Feeding acceptance",
-          "value": "100%",
-          "detail": "9 accepted · 0 refused"
+          "value": "91%",
+          "detail": "10 accepted · 1 refused"
         },
         {
           "label": "Accepted prey",
-          "value": "Roach · Mealworm",
+          "value": "Roach · Mealworm · Dubia roach",
           "detail": "Most often recorded"
         }
       ]
@@ -397,7 +397,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "4.3 years",
+          "value": "4.4 years",
           "detail": "Rounded for privacy"
         },
         {
@@ -430,7 +430,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "3.4 years",
+          "value": "3.5 years",
           "detail": "Rounded for privacy"
         },
         {
@@ -440,8 +440,8 @@
         },
         {
           "label": "Feeding acceptance",
-          "value": "83%",
-          "detail": "5 accepted · 1 refused"
+          "value": "88%",
+          "detail": "7 accepted · 1 refused"
         },
         {
           "label": "Accepted prey",
@@ -457,17 +457,17 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "6.1 years",
+          "value": "6.3 years",
           "detail": "Rounded for privacy"
         },
         {
           "label": "Feeding acceptance",
           "value": "100%",
-          "detail": "7 accepted · 0 refused"
+          "detail": "8 accepted · 0 refused"
         },
         {
           "label": "Accepted prey",
-          "value": "Roach · Dubia roach",
+          "value": "Dubia roach · Roach",
           "detail": "Most often recorded"
         }
       ]
@@ -479,7 +479,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "5.5 years",
+          "value": "5.7 years",
           "detail": "Rounded for privacy"
         }
       ]
@@ -491,7 +491,7 @@
       "metrics": [
         {
           "label": "Time in care",
-          "value": "4.3 years",
+          "value": "4.4 years",
           "detail": "Rounded for privacy"
         },
         {
@@ -501,12 +501,12 @@
         },
         {
           "label": "Feeding acceptance",
-          "value": "91%",
-          "detail": "10 accepted · 1 refused"
+          "value": "92%",
+          "detail": "11 accepted · 1 refused"
         },
         {
           "label": "Accepted prey",
-          "value": "Roach · Cricket · Dubia roach",
+          "value": "Roach · Dubia roach · Cricket",
           "detail": "Most often recorded"
         },
         {

@@ -8,6 +8,11 @@ summary: "Some spiders lay silk directly over their prey with their spinnerets. 
 why_it_matters: "The study shows how the same task can be solved with different movements and different silks. It also gives readers something specific to watch for during a feeding."
 source_url: https://doi.org/10.1002/ece3.74340
 source_name: Ecology and Evolution
+feature_image: "/assets/collection/alma-acanthoscurria-geniculata.jpg"
+feature_image_alt: "Close-up portrait of Alma, a Brazilian white-knee tarantula."
+feature_image_caption: "This is Alma, my Brazilian white-knee tarantula. The researchers observed other spiders of her species, Acanthoscurria geniculata."
+feature_image_width: 1600
+feature_image_height: 898
 related_links:
   - title: "Meet Alma, a Brazilian white-knee tarantula"
     url: "/species/acanthoscurria-geniculata.html"

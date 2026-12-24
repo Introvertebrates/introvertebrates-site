@@ -36,6 +36,11 @@ related_links:
 
 <p>Maitry Jani and colleagues compared prey wrapping across 113 spider species, combining their own observations with published records. In <strong>direct silk-laying</strong>, the spider brings its spinnerets to the prey and puts silk straight onto it. In <strong>hind-leg wrapping</strong>, the last pair of legs draws silk from the spinnerets and applies it. When a spider wraps also varies. Some deploy silk during the attack, while others add it after biting or immobilising the prey.</p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/spider-prey-wrapping-techniques.png" alt="In direct silk-laying, the spinnerets touch the prey and deposit silk. In hind-leg wrapping, the spider uses a hind leg to draw silk from the spinnerets and lay it onto the prey." width="1500" height="810" loading="lazy" decoding="async">
+  <figcaption>The pale green lines show the silk. In the right panel, the dashed arrow shows the hind leg carrying silk toward the prey. <a href="/assets/research/spider-prey-wrapping-techniques.png">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <p>The researchers used high-speed video and microscopy to connect those movements with the silk coming from the spinnerets. Across the spiders examined in detail, several kinds of glands contributed. These included glands associated with familiar jobs such as producing dragline silk and anchoring silk to a surface. The mix varied among spiders, so the silk in one prey bundle may differ from the silk in another.</p>
 
 <h2>How old are these techniques?</h2>

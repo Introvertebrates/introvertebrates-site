@@ -8,6 +8,8 @@ summary: Researchers collected widow-spider egg sacs from 20 sites across Israel
 why_it_matters: Escaping natural enemies may help the brown widow spread, while releasing these parasitoids as biological control could harm native widows far more than the invader.
 source_url: https://doi.org/10.1007/s10530-026-03928-x
 source_name: Biological Invasions
+social_image: "/assets/research/widow-egg-sac-parasitism-chart.png"
+social_image_alt: "Bar chart comparing observed egg-sac parasitism in the brown widow and three native widow species in Israel."
 ---
 
 <h2>Parasitoids inside spider egg sacs</h2>
@@ -25,6 +27,11 @@ source_name: Biological Invasions
 <p>
   Only one of 1,895 brown widow egg sacs was parasitized: approximately 0.05%. Parasitism was much more frequent in all three native widows sampled—7.4% in <em>Latrodectus pallidus</em>, 18.3% in <em>Latrodectus tredecimguttatus</em> and 23% in <em>Latrodectus revivensis</em>.
 </p>
+
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/widow-egg-sac-parasitism-chart.png" alt="Observed parasitism rates among collected egg sacs in Israel. Brown widow, 0.05% of 1,895 sacs; Latrodectus pallidus, 7.4% of 135; Latrodectus tredecimguttatus, 18.3% of 278; Latrodectus revivensis, 23.0% of 74." width="1500" height="847" loading="lazy" decoding="async">
+  <figcaption>Just one of the 1,895 brown widow egg sacs collected in this survey was parasitized. The rates for the three native widows ranged from 7.4% to 23%. <a href="/assets/research/widow-egg-sac-parasitism-chart.png">View the full-size chart</a>.</figcaption>
+</figure>
 
 <p>
   The difference remained statistically significant when the comparison was restricted to sites in the Negev Desert where the parasitoid was present. That matters because brown widows were commonly collected around human structures, while the native species were generally found in less disturbed habitats where wasps may be easier to encounter.

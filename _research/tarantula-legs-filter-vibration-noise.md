@@ -15,6 +15,8 @@ related_links:
   - title: "How spider legs sense the world"
     url: "/spider-anatomy.html#legs"
     note: "Explore leg anatomy and the sensory structures spiders depend on."
+social_image: "/assets/research/tarantula-leg-vibration-diagram.png"
+social_image_alt: "A labelled diagram showing which parts of a tarantula’s leg moved with a vibrating plate."
 ---
 
 <h2>The challenge of feeling a faint signal</h2>
@@ -46,6 +48,11 @@ related_links:
 <p>
   The tarsi and metatarsi near the ends of the legs moved much like the vibrating platform. Farther inward, the response gradually changed. The upper leg segments behaved more like the cephalothorax and abdomen, where the body's mass produced stronger resonance at some frequencies.
 </p>
+
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/tarantula-leg-vibration-diagram.png" alt="Side-view schematic of a Brazilian black tarantula on an aluminium plate. The tarsus and metatarsus near the tip of the leg followed the plate’s movement, while the body and upper leg resonated differently." width="1500" height="855" loading="lazy" decoding="async">
+  <figcaption>The two segments at the end of the leg, the tarsus and metatarsus, moved much like the vibrating plate. The body and upper leg responded differently. The researchers measured movement at 50 points on one tarantula. <a href="/assets/research/tarantula-leg-vibration-diagram.png">View the full-size diagram</a>.</figcaption>
+</figure>
 
 <p>
   Between roughly 20 and 80 Hz, movement of the body and proximal leg segments was amplified compared with the platform. Above approximately 80 Hz, their response dropped and shifted out of phase with the distal leg segments. The smooth change along each leg showed that the legs were not moving as single rigid units.

@@ -14,6 +14,12 @@ feature_image_caption: "This is Alma, my Brazilian white-knee tarantula. The res
 feature_image_width: 1600
 feature_image_height: 898
 related_links:
+  - title: "The triangle-weaver’s catapult web"
+    url: "/research/hyptiotes-web-catapult/"
+    note: "See how a spider uses tension in silk to spring its web toward prey."
+  - title: "The spider that catches prey with a handheld net"
+    url: "/research/ogre-faced-spiders-hear-flying-prey/"
+    note: "An ogre-faced spider can detect flying prey and reach back to catch it with its net."
   - title: "Meet Alma, a Brazilian white-knee tarantula"
     url: "/species/acanthoscurria-geniculata.html"
     note: "Alma belongs to one of the species observed in the study."

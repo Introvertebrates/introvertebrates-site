@@ -9,6 +9,12 @@ why_it_matters: A spider's web can be an actively powered hunting device. Combin
 source_url: https://doi.org/10.1073/pnas.1821419116
 source_name: PNAS
 related_links:
+  - title: "The spider that catches prey with a handheld net"
+    url: "/research/ogre-faced-spiders-hear-flying-prey/"
+    note: "An ogre-faced spider can detect flying prey and reach back to catch it with its net."
+  - title: "How spiders wrap their prey"
+    url: "/research/how-spiders-wrap-their-prey/"
+    note: "See how spiders use their spinnerets or hind legs to apply silk to prey."
   - title: "How spiders produce silk"
     url: "/spider-anatomy.html#silk"
     note: "The glands and spinnerets behind web construction."
@@ -18,6 +24,8 @@ related_links:
   - title: "Spider behaviour: silk, webs and retreats"
     url: "/spider-behaviour.html#silk"
     note: "Put this specialised hunting strategy into the wider context of silk use."
+social_image: "/assets/research/hyptiotes-catapult-web-sequence.png"
+social_image_alt: "Three panels show a triangle-weaver stretching, holding, and releasing its spring-loaded web."
 ---
 
 <h2>Load, hold, release</h2>

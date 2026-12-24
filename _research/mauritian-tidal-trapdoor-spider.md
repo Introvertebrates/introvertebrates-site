@@ -8,6 +8,10 @@ summary: Researchers described Idioctis marevallum, a Mauritian trapdoor spider 
 why_it_matters: The discovery combines an extraordinary habitat with island biodiversity and conservation. The wider survey added 14 spiders to Mauritius's known fauna, increasing the documented total by 27.45%, while the new species is currently known from only two small offshore islands.
 source_url: https://doi.org/10.13156/arac.2026.20.4.18
 source_name: Arachnology
+related_links:
+  - title: "How Sydney funnel-webs build around rock and roots"
+    url: "/research/sydney-funnel-web-burrow-architecture/"
+    note: "Plaster casts show how sandstone and tree roots shape the tunnels underground."
 ---
 
 <h2>A trapdoor at the edge of the ocean</h2>

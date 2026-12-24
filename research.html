@@ -643,6 +643,7 @@
         "why_it_matters": {{ post.why_it_matters | jsonify }},
         "source_url": {{ post.source_url | jsonify }},
         "source_name": {{ post.source_name | jsonify }},
+        "search_body": {{ post.content | strip_html | normalize_whitespace | jsonify | replace: '<', '\u003c' }},
         "slug": {{ post.slug | jsonify }},
         "url": {{ post.url | relative_url | jsonify }},
         "has_body": {% if post.content and post.content != "" %}true{% else %}false{% endif %}
@@ -650,7 +651,7 @@
       {% endfor %}
     ]
   </script>
-  <script src="assets/research.js?v=20261121topics" defer></script>
+  <script src="assets/research.js?v=20261224-search" defer></script>
 </body>
 </html>
 

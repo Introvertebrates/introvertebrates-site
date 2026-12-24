@@ -43,7 +43,7 @@
     article.dataset.sourceDate = entry.source_date || "";
     article.dataset.searchText = [
       entry.title, entry.description, entry.summary, entry.why_it_matters,
-      entry.category, entry.source_name
+      entry.category, entry.source_name, entry.search_body
     ].filter(Boolean).join(" ").toLocaleLowerCase();
 
     const dates = appendText(article, "div", "entry-dates", "");

@@ -9,6 +9,12 @@ why_it_matters: Ogre-faced spiders are famous for enormous night-sensitive eyes,
 source_url: https://doi.org/10.1016/j.cub.2020.09.048
 source_name: Current Biology
 related_links:
+  - title: "The triangle-weaver’s catapult web"
+    url: "/research/hyptiotes-web-catapult/"
+    note: "See how a spider uses tension in silk to spring its web toward prey."
+  - title: "How spiders wrap their prey"
+    url: "/research/how-spiders-wrap-their-prey/"
+    note: "See how spiders use their spinnerets or hind legs to apply silk to prey."
   - title: "How spiders sense air movement"
     url: "/spider-anatomy.html#senses"
     note: "Learn about trichobothria, setae and other sensory structures."

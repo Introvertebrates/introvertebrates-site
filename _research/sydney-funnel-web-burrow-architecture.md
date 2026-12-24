@@ -8,6 +8,12 @@ summary: Researchers mapped 170 occupied Sydney funnel-web burrows and compared 
 why_it_matters: A burrow is more than a hole in the ground. For a long-lived, sedentary spider, choosing a solid anchor may shape the shelter, hunting system and microclimate it depends on for years. The study also shows that the famous funnel is only one part of a varied silk structure.
 source_url: https://doi.org/10.1002/ece3.74617
 source_name: Ecology and Evolution
+related_links:
+  - title: "The trapdoor spider that lives at the tide line"
+    url: "/research/mauritian-tidal-trapdoor-spider/"
+    note: "See how a Mauritian trapdoor spider camouflages the entrance to its home in coastal rock."
+social_image: "/assets/research/sydney-funnel-web-burrow-cutaway.png"
+social_image_alt: "Two cutaways show Sydney funnel-web burrows following sandstone and a tree root."
 ---
 
 <h2>A famous spider with a largely hidden home</h2>

@@ -1100,6 +1100,17 @@ body.research-article-body .site-footer {
   background: var(--research-surface);
 }
 
+.research-topic-image {
+  display: block;
+  width: 100%;
+  height: clamp(80px, 9vw, 112px);
+  margin-bottom: 15px;
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: center var(--topic-image-position, 50%);
+  background: var(--research-surface);
+}
+
 .research-topic-card-top {
   display: flex;
   flex-wrap: wrap;

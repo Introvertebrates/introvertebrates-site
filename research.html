@@ -399,7 +399,7 @@
     }
   </style>
   <link rel="stylesheet" href="assets/homepage.css">
-  <link rel="stylesheet" href="assets/research.css?v=20261121topics">
+  <link rel="stylesheet" href="assets/research.css?v=20261224-topics">
 </head>
 <body class="research-index-body">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -457,6 +457,7 @@
       <div class="research-topic-grid">
       {% assign topic_posts = site.research | where: "category", "Behaviour & cognition" | sort: "posted_date" | reverse %}
       <article class="research-topic-card" aria-labelledby="topic-behaviour-title">
+        <img class="research-topic-image" src="assets/collection/linothele-fallax.jpg" alt="" width="1600" height="898" loading="lazy" decoding="async" style="--topic-image-position: 56%;">
         <div class="research-topic-card-top">
           <h3 id="topic-behaviour-title">Behaviour &amp; cognition</h3>
           <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>
@@ -471,6 +472,7 @@
       </article>
       {% assign topic_posts = site.research | where: "category", "Ecology & conservation" | sort: "posted_date" | reverse %}
       <article class="research-topic-card" aria-labelledby="topic-ecology-title">
+        <img class="research-topic-image" src="assets/media/local-spider-grass.jpg" alt="" width="1600" height="898" loading="lazy" decoding="async" style="--topic-image-position: 39%;">
         <div class="research-topic-card-top">
           <h3 id="topic-ecology-title">Ecology &amp; conservation</h3>
           <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>
@@ -485,6 +487,7 @@
       </article>
       {% assign topic_posts = site.research | where: "category", "Evolution & genetics" | sort: "posted_date" | reverse %}
       <article class="research-topic-card" aria-labelledby="topic-evolution-title">
+        <img class="research-topic-image" src="assets/collection/helle-idiothele-mira.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" style="--topic-image-position: 49%;">
         <div class="research-topic-card-top">
           <h3 id="topic-evolution-title">Evolution &amp; genetics</h3>
           <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>
@@ -499,6 +502,7 @@
       </article>
       {% assign topic_posts = site.research | where: "category", "Taxonomy & discoveries" | sort: "posted_date" | reverse %}
       <article class="research-topic-card" aria-labelledby="topic-taxonomy-title">
+        <img class="research-topic-image" src="assets/collection/ceratogyrus-darlingi.jpg" alt="" width="1600" height="900" loading="lazy" decoding="async" style="--topic-image-position: 50%;">
         <div class="research-topic-card-top">
           <h3 id="topic-taxonomy-title">Taxonomy &amp; discoveries</h3>
           <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>
@@ -513,6 +517,7 @@
       </article>
       {% assign topic_posts = site.research | where: "category", "Venom & defence" | sort: "posted_date" | reverse %}
       <article class="research-topic-card" aria-labelledby="topic-defence-title">
+        <img class="research-topic-image" src="assets/collection/sabrina-homepage-close.jpg" alt="" width="1568" height="1200" loading="lazy" decoding="async" style="--topic-image-position: 54%;">
         <div class="research-topic-card-top">
           <h3 id="topic-defence-title">Venom &amp; defence</h3>
           <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>
@@ -527,6 +532,7 @@
       </article>
       {% assign topic_posts = site.research | where: "category", "Silk & biomaterials" | sort: "posted_date" | reverse %}
       <article class="research-topic-card" aria-labelledby="topic-silk-title">
+        <img class="research-topic-image" src="assets/media/orb-weaver-web.jpg" alt="" width="1600" height="898" loading="lazy" decoding="async" style="--topic-image-position: 47%;">
         <div class="research-topic-card-top">
           <h3 id="topic-silk-title">Silk &amp; biomaterials</h3>
           <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>

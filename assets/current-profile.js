@@ -34,7 +34,7 @@
         { file: "sabrina-habitat.jpg", alt: "Sabrina positioned among wood and dry enclosure planting", caption: "Sabrina in her habitat · 2026", width: 1600, height: 900 },
         { file: "sabrina-retreat.jpg", alt: "Sabrina resting at the curved entrance to her retreat", caption: "At the retreat · 2024", width: 1600, height: 900 }
       ],
-      video: { id: "IXY2w7nUmoA", title: "Meet Sabrina: My Mexican red-knee tarantula", note: "A short introduction to Sabrina and the markings that make Brachypelma hamorii so recognisable." }
+      video: { id: "IXY2w7nUmoA", kind: "short", title: "Meet Sabrina: My Mexican red-knee tarantula", note: "A short introduction to Sabrina and the markings that make Brachypelma hamorii so recognisable." }
     },
     "ceratogyrus-darlingi": {
       seoTitle: "Ceratogyrus darlingi – Horned Tarantula | Introvertebrates",
@@ -180,7 +180,7 @@
         { file: "ruby-feeding.jpg", alt: "Ruby feeding on the enclosure surface with blue legs and an orange abdomen visible", caption: "Feeding response · 2026", width: 1600, height: 900 },
         { file: "ruby-colour.jpg", alt: "Close dorsal view of Ruby showing blue legs and a warm orange abdomen", caption: "Colour and texture · 2025", width: 1600, height: 900 }
       ],
-      video: { id: "SYVBvfz9fh8", title: "Ruby’s best strikes since day one", note: "A fast collection of Ruby’s feeding responses, presented as an Introvertebrates Short." }
+      video: { id: "SYVBvfz9fh8", kind: "short", title: "Ruby’s best strikes since day one", note: "A fast collection of Ruby’s feeding responses, presented as an Introvertebrates Short." }
     },
     "grammostola-pulchripes": {
       seoTitle: "Grammostola pulchripes – Chaco Golden-Knee | Introvertebrates",
@@ -241,7 +241,7 @@
         { file: "fallax-dorsal-detail.jpg", alt: "Dorsal photograph of Linothele fallax showing the orange carapace and striped abdomen", caption: "Dorsal markings", width: 1600, height: 1535 },
         { file: "fallax-habitat.jpg", alt: "Linothele fallax partly visible among leaf litter and moss", caption: "Habitat view · 2025", width: 1600, height: 900 }
       ],
-      video: { id: "6yuCc4-XAwU", title: "Spider snapshot: Linothele fallax", note: "A compact species snapshot of the tiger curtain-web spider." }
+      video: { id: "6yuCc4-XAwU", kind: "short", title: "Spider snapshot: Linothele fallax", note: "A compact species snapshot of the tiger curtain-web spider." }
     },
     "sonja-mauremys-reevesii": {
       seoTitle: "Mauremys reevesii – Reeves's Turtle | Introvertebrates",
@@ -300,7 +300,7 @@
         { file: "bella-retreat.jpg", alt: "Bella facing outward from a rounded webbed retreat", caption: "At the retreat · 2024", width: 1600, height: 900 },
         { file: "bella-webbing.jpg", alt: "Bella resting on a dense layer of white webbing", caption: "Webbed enclosure · 2024", width: 1600, height: 900 }
       ],
-      video: { id: "fjac-dh_wAQ", title: "Discover Bella: Monocentropus balfouri", note: "A short individual introduction to Bella and her distinctive blue-and-cream colouring." }
+      video: { id: "fjac-dh_wAQ", kind: "short", title: "Discover Bella: Monocentropus balfouri", note: "A short individual introduction to Bella and her distinctive blue-and-cream colouring." }
     },
     "belinda-monocentropus-balfouri": {
       seoTitle: "Monocentropus balfouri – Belinda | Introvertebrates",
@@ -498,7 +498,7 @@
     "elvira-chilobrachys-natanicharum": {
       lifestyle: "A recently described Thai tarantula associated with retreat-based life. Elvira is most often photographed at the boundary between darkness, silk, and the entrance to her shelter.",
       standout: "Electric-blue colour is central to the original description. The authors discuss structural colour in tarantulas, while formal identification rests on the species diagnosis rather than colour alone.",
-      inCare: "Elvira has a deep, secure retreat with web anchor points. Her personal molt and feeding history is drawn from the Codex rather than inferred from the species name."
+      inCare: "Elvira has a deep, secure retreat with web anchor points. See how spiders <a href=\"../spider-behaviour.html#burrowing\">construct and modify retreats</a>. Her personal molt and feeding history is drawn from the Codex rather than inferred from the species name."
     },
     "ruby-chromatopelma-cyaneopubescens": {
       lifestyle: "A terrestrial Venezuelan tarantula notable for laying extensive silk across the surface around its shelter. The species comes from a comparatively dry, exposed landscape.",
@@ -552,7 +552,7 @@
     },
     "siuzi-theraphosa-apophysis": {
       lifestyle: "A very large terrestrial tarantula from northern South America that uses ground shelter and excavated retreats. Its scale makes secure footing and deep substrate especially important.",
-      standout: "Siuzi’s close portraits show the dense setae, eye cluster and mouthparts at a scale that wider photographs can hide. These are visible features of the pictured animal.",
+      standout: "Siuzi’s close portraits show the dense setae, eye cluster and mouthparts at a scale that wider photographs can hide. Explore the <a href=\"../spider-anatomy.html#front-end\">eyes, fangs and pedipalps</a> in the anatomy guide. These are visible features of the pictured animal.",
       inCare: "Siuzi has a spacious terrestrial setup, deep substrate, a retreat, water, and close condition monitoring. Her care history includes a documented health case on the Introvertebrates channel."
     }
   };
@@ -595,7 +595,7 @@
     },
     "ruby-chromatopelma-cyaneopubescens": {
       taxonomy: "Chromatopelma cyaneopubescens is a Venezuelan endemic and the only accepted species in its genus. Recent work using verified observations has expanded the known distribution beyond the best-known Paraguaná records while emphasizing how much of the published biology still comes from captivity.",
-      shelter: "Verified occurrence records associate the species with dry scrub and several other Venezuelan habitats, extending the picture beyond Paraguaná. Published accounts describe silk retreats around low vegetation and ground-level shelter. Ruby’s extensive surface web is a direct collection observation.",
+      shelter: "Verified occurrence records associate the species with dry scrub and several other Venezuelan habitats, extending the picture beyond Paraguaná. Published accounts describe silk retreats around low vegetation and ground-level shelter. Ruby’s extensive surface web is a direct collection observation. Learn how <a href=\"../spider-anatomy.html#silk\">spinnerets and silk glands</a> produce and place silk.",
       feeding: "Ruby hunts from that silk-rich working area. Passing arthropods can be detected before contact, followed by a rapid strike and retreat with the prey. Her feeding videos document a particularly bold individual response; they are not a species-wide feeding schedule.",
       defence: "Bright blue-green legs and the warm orange abdomen are visual signals to us, not evidence that the spider is inviting contact. The animal can retreat rapidly and carries urticating abdominal hairs, so enclosure access should keep hands and faces away from both spider and loose substrate.",
       inference: "Strong ventilation, a dry upper surface, access to water, a starter refuge, and many web anchors fit the published habitat associations without trying to recreate a desert as a uniformly dry box. Ruby's web placement shows whether the structure is working."
@@ -624,7 +624,7 @@
     "belinda-monocentropus-balfouri": {
       taxonomy: "Monocentropus balfouri is an accepted theraphosid endemic to Socotra, Yemen. A recent integrative revision retained the species in Monocentropus and documented its island habitat and burrows while reorganising related Arabian and African taxa.",
       shelter: "The integrative revision places M. balfouri in rocky montane grassland with scattered shrubs and small trees. Photographs show a ground burrow with extensive silk inside and around its entrance. Silk extends the sheltered area around the burrow and connects it to nearby surfaces.",
-      feeding: "As general spider biology, movement supplies cues for prey capture, followed by venom use and external digestion. The webbed burrow provides the setting for observing this resident’s feeding. Wild social feeding remains outside the evidence cited here.",
+      feeding: "As general spider biology, movement supplies cues for prey capture, followed by venom use and external digestion. The webbed burrow provides the setting for observing this resident’s feeding. Wild social feeding remains outside the evidence cited here. Explore the distinction between <a href=\"../spider-behaviour.html#social\">social cooperation and communal tolerance</a>.",
       defence: "There are no urticating hairs. Concealment, speed, and defensive posturing are more relevant, while the contrasting blue-and-cream colour is most obvious only when the animal leaves cover.",
       inference: "Belinda's enclosure and observations belong to Belinda alone: deep substrate, a stable refuge, water, and web anchors provide opportunity, while her Codex record documents the choices she actually makes."
     },
@@ -813,6 +813,8 @@
   // New resident profiles; captions describe the species and visible details.
   Object.assign(profiles, {
   "morgana-ephebopus-murinus": {
+    "seoTitle": "Ephebopus murinus – Skeleton Tarantula | Introvertebrates",
+    "seoDescription": "Discover Ephebopus murinus, a South American burrowing tarantula with pale skeleton-like leg markings. Explore taxonomy, retreats and photos of Morgana.",
     "resident": "Morgana",
     "species": "Ephebopus murinus",
     "group": "Tarantula",
@@ -852,6 +854,8 @@
     "codexFallback": "No public care metrics have been published for this resident yet."
   },
   "helle-idiothele-mira": {
+    "seoTitle": "Idiothele mira – Trapdoor Tarantula | Introvertebrates",
+    "seoDescription": "Learn about Idiothele mira, a South African tarantula with a delicate silken trapdoor. Explore its taxonomy, habitat and retreats, with photographs of Helle.",
     "resident": "Helle",
     "species": "Idiothele mira",
     "group": "Tarantula",
@@ -886,6 +890,8 @@
     "codexFallback": "No public care metrics have been published for this resident yet."
   },
   "lasiodora-klugi": {
+    "seoTitle": "Lasiodora klugi – Brazilian Tarantula | Introvertebrates",
+    "seoDescription": "Learn about Lasiodora klugi, a large Brazilian terrestrial tarantula: natural range, habitat and reddish abdominal hairs, with original close-up photographs.",
     "resident": "Current resident",
     "species": "Lasiodora klugi",
     "group": "Tarantula",
@@ -942,7 +948,7 @@
   "lasiodora-klugi": {
     "lifestyle": "A ground-dwelling Brazilian tarantula. The current revision is the starting point for interpreting its morphology and distribution, especially where older sources used names differently.",
     "standout": "Dark legs and reddish abdominal hairs give the familiar scarlet contrast. Colour alone is insufficient to distinguish the species from all other Lasiodora.",
-    "inCare": "The portrait shows the current resident’s eyes, carapace and surrounding legs. Individual observations remain separate from species-level research."
+    "inCare": "The portrait shows the current resident’s eyes, carapace and surrounding legs. Compare these structures with the <a href=\"../spider-anatomy.html#body-regions\">illustrated guide to spider body parts</a>. Individual observations remain separate from species-level research."
   }
 });
   Object.assign(naturalHistorySections, {
@@ -1156,6 +1162,17 @@
   // Keep unrelated channel announcements and scheduled uploads off profiles.
   const channelPosts = [
   {
+    "id": "VLf5ceSdyA4",
+    "kind": "short",
+    "published": "2026-12-05",
+    "title": "Even Assassins Can Share 🪳 | Assassin Bugs",
+    "summary": "Look closely at the roach. There’s a tiny assassin bug nymph feeding alongside the others.",
+    "profiles": [
+      "psyttala-horrida"
+    ],
+    "verifiedPublicOn": "2026-12-25"
+  },
+  {
     "id": "kc8b3SVuTds",
     "kind": "short",
     "published": "2026-11-24",
@@ -1169,7 +1186,7 @@
     "kind": "short",
     "published": "2026-11-15",
     "title": "What’s in This Tarantula’s Mouth?",
-    "summary": "Siuzi steps out of her burrow carrying what looks like a clump of soil.",
+    "summary": "I filmed Siuzi carrying soil out of her burrow.",
     "profiles": ["siuzi-theraphosa-apophysis"],
     "verifiedPublicOn": "2026-12-05"
   },
@@ -1260,6 +1277,18 @@
       "sonja-mauremys-reevesii"
     ],
     "verifiedPublicOn": "2026-11-04"
+  },
+  {
+    "id": "yfMHXo_TlGc",
+    "kind": "short",
+    "published": "2025-12-07",
+    "title": "Did You Know Tarantulas Have Retractable Claws 🕷️",
+    "summary": "Have a look at the very tips of Clara’s and Ruby’s feet. Can you spot the tiny claws among all those hairs?",
+    "profiles": [
+      "clara-psalmopoeus-irminia",
+      "ruby-chromatopelma-cyaneopubescens"
+    ],
+    "verifiedPublicOn": "2026-12-25"
   },
   {
     "id": "h-SCQ6Xon2A",

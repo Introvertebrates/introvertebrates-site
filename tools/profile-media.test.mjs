@@ -58,8 +58,9 @@ test("all profile YouTube placements use text cards and retain the original prim
   for (const [key, profile] of Object.entries(profiles)) {
     if (!profile.video) continue;
     const html = read(`species/${key}.html`);
-    assert.ok(html.includes(`data-youtube-video="${profile.video.id}"`), key);
-    assert.ok(html.includes(`href="https://www.youtube.com/watch?v=${profile.video.id}"`), key);
+    const route = profile.video.kind === "short" ? "shorts/" : "watch?v=";
+    const url = `https://www.youtube.com/${route}${profile.video.id}`;
+    assert.ok(html.includes(`data-youtube-video="${profile.video.id}" href="${url}"`), key);
   }
   assert.ok(read("species/acanthoscurria-geniculata.html").includes('data-youtube-video="BsemPEq5f2Y"'));
 });

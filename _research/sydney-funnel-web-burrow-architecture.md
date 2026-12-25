@@ -81,7 +81,7 @@ social_image_alt: "Two cutaways show Sydney funnel-web burrows following sandsto
 
 <figure class="article-feature-photo article-inset-photo">
   <img src="/assets/species/linothele-fallax/fallax-webbing.jpg" alt="A South American curtain-web spider, Linothele fallax, stands at the opening of its retreat on a sheet of white silk." width="1600" height="1221" loading="lazy" decoding="async">
-  <figcaption>This is <em>Linothele fallax</em>, a South American curtain-web spider from my collection. You can see the sheet of silk leading into its retreat. <a href="/species/linothele-fallax.html">See the species profile</a>.</figcaption>
+  <figcaption>This is <em>Linothele fallax</em>, a South American curtain-web spider from my collection. Follow the sheet of silk back to the entrance, then <a href="https://www.youtube.com/shorts/93NbTdoMkYI" target="_blank" rel="noopener noreferrer">watch what happens when a roach steps onto the web</a>. <a href="/species/linothele-fallax.html">See the species profile</a>.</figcaption>
 </figure>
 
 <h2>Dense neighbourhoods in the forest</h2>

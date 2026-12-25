@@ -138,6 +138,55 @@
 })();
 
 (() => {
+  const figure = document.querySelector('.side-cutaway');
+  if (!figure) return;
+
+  const key = figure.querySelector('.side-cutaway-key');
+  const notes = [...figure.querySelectorAll('[data-note]')];
+  const targets = [...figure.querySelectorAll('svg [data-organ]')];
+
+  // Use the numbered descriptions as the key, including when scripts are off.
+  const buttons = notes.map((note, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = note.className;
+    button.dataset.organ = note.dataset.note;
+    if (note.dataset.note !== 'whole') {
+      const number = document.createElement('span');
+      number.textContent = index + 1;
+      number.setAttribute('aria-hidden', 'true');
+      button.append(number);
+    }
+    button.append(note.querySelector('strong').textContent);
+    key.append(button);
+    return button;
+  });
+
+  const select = (organ) => {
+    if (figure.dataset.activeOrgan === organ) return;
+    figure.dataset.activeOrgan = organ;
+    targets.forEach(target => target.classList.toggle('is-active', target.dataset.organ === organ));
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.organ === organ)));
+    notes.forEach(note => note.classList.toggle('is-active', note.dataset.note === organ));
+  };
+
+  // Only a click (including a completed tap) changes the selection. Swiping
+  // across the diagram or moving towards a video must leave the reading intact.
+  [...buttons, ...targets].forEach(target => {
+    target.addEventListener('click', () => select(target.dataset.organ));
+  });
+  figure.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      if (event.target.closest('.side-cutaway-notes')) key.querySelector('[aria-pressed="true"]').focus();
+      select('whole');
+    }
+  });
+  select('whole');
+  figure.querySelector('[data-note="whole"]').hidden = false;
+  key.hidden = false;
+})();
+
+(() => {
   const map = document.querySelector('.internal-map');
   if (!map) return;
 

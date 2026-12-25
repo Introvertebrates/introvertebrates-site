@@ -1603,3 +1603,60 @@ a.codex-highlight-card:focus-visible {
     flex-direction: column;
   }
 }
+
+/* Short clips sit beside the feature or behaviour they show. */
+.learn-page a.guide-short {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 48px;
+  margin-top: 16px;
+  padding-block: 5px;
+  color: var(--home-teal);
+  font-size: 1rem;
+  font-weight: 620;
+  line-height: 1.42;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.guide-short::before {
+  content: "";
+  flex: 0 0 34px;
+  height: 34px;
+  border: 1px solid rgba(20, 241, 196, 0.3);
+  border-radius: 50%;
+  background: rgba(20, 241, 196, 0.08) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%2314f1c4' d='M4 2v12l10-6z'/%3E%3C/svg%3E") center / 16px no-repeat;
+}
+
+.guide-short small {
+  display: block;
+  color: var(--learn-muted);
+  font: 650 0.68rem/1.5 system-ui, sans-serif;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.learn-page a.guide-short:is(:hover, :focus-visible) {
+  color: var(--home-text);
+}
+
+.guide-short:is(:hover, :focus-visible)::before {
+  border-color: var(--home-teal);
+  background-color: rgba(20, 241, 196, 0.16);
+}
+
+.learn-pathway-top > a.guide-short {
+  grid-column: 1 / -1;
+  margin-top: 0;
+}
+
+.guide-short-list {
+  margin-block: 20px;
+}
+
+.guide-short-list a.guide-short {
+  margin-top: 6px;
+}

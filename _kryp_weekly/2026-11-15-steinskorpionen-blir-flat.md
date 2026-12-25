@@ -17,7 +17,7 @@ colouring_url: "/kryp-fargelegging.html#colouring-steinskorpion"
 colouring_image: "/assets/kryp/colouring/steinskorpion-weekly.png"
 colouring_image_alt: "Fargeleggingsark av Steinskorpion"
 colouring_label: "Fargelegg Steinskorpion"
-colouring_description: "En forenklet strekillustrasjon med utgangspunkt i fotografiet brukt i Ukas dyr."
+colouring_description: "Tegnet etter bildet i Ukas dyr."
 ---
 
 ## Lav kropp, kraftig grep

@@ -4,10 +4,16 @@ description: A 22-year comparison found estimated burrow abundance down by more 
 category: Ecology & conservation
 posted_date: 2026-11-06
 source_date: 2026-11-05
-summary: Researchers repeated surveys first conducted in 2002 for four short-range endemic Cataxia trapdoor spiders in Western Australia's Stirling Range. Estimated burrow abundance fell by more than 98%, occupied area contracted by 49–67%, and many surviving populations contained few juveniles.
+summary: "Imagine going back to look for spiders in the same mountains 22 years later and finding very few of their burrows left. In Western Australia’s Stirling Range, estimated burrow numbers fell by more than 98% across the four Cataxia species surveyed. The area they occupied shrank by 49–67%."
 why_it_matters: Long-lived trapdoor spiders can remain present as old adults while recruitment quietly collapses. The study shows how fire, drying habitat and isolation can erode ancient mountain populations long before the final spiders disappear.
+social_image: "/assets/research/cataxia-burrow-and-range-loss.webp"
+social_image_alt: "Comparison of survey estimates. Burrow abundance declined by more than 98 percent, and the area occupied by the four species declined by 49 to 67 percent."
 source_url: https://doi.org/10.1071/PC26008
 source_name: Pacific Conservation Biology
+related_links:
+  - title: "What happens when a spider loses its habitat?"
+    url: "/conservation.html"
+    note: "A small range can leave a species with very few places to go."
 ---
 
 <h2>Four spiders confined to mountain islands</h2>

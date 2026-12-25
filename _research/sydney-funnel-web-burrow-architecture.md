@@ -4,7 +4,7 @@ description: Field surveys and plaster casts reveal how Atrax robustus builds tw
 category: Behaviour & cognition
 posted_date: 2026-11-20
 source_date: 2026-11-15
-summary: Researchers mapped 170 occupied Sydney funnel-web burrows and compared their immediate surroundings with nearby control patches. Most entrances were positioned against rocks or trees, while plaster casts showed underground tunnels following the contours of sandstone and roots before widening into one or sometimes two chambers.
+summary: "When a funnel-web disappears down a hole beside a tree, where does the burrow go? Plaster casts showed tunnels following roots and the contours of sandstone before opening into one or sometimes two chambers. The team mapped 170 occupied Sydney funnel-web burrows."
 why_it_matters: A burrow is more than a hole in the ground. For a long-lived, sedentary spider, choosing a solid anchor may shape the shelter, hunting system and microclimate it depends on for years. The study also shows that the famous funnel is only one part of a varied silk structure.
 source_url: https://doi.org/10.1002/ece3.74617
 source_name: Ecology and Evolution

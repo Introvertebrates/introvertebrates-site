@@ -4,8 +4,10 @@ description: Cellar spiders used three different ways to manage several flies at
 category: Behaviour & cognition
 posted_date: 2026-10-02
 source_date: 2026-09-08
-summary: Researchers challenged 121 cellar spiders with either one fly or three flies arriving on their webs. When spiders successfully managed several prey, they left the extra flies in place, gathered them together, or bundled two in silk—and did not consistently repeat or improve a solution across trials.
+summary: "One fly lands in a cellar spider’s web. While the spider is busy with it, two more arrive. What does it do with the extra flies? In trials with 121 spiders, some left them where they were, some gathered them up and some wrapped two together."
 why_it_matters: The spiders' flexible responses fit the researchers' predictions for insight more closely than those for an innate or newly learned routine, suggesting that even a small nervous system may solve a familiar problem in more than one way.
+social_image: "/assets/research/cellar-spider-prey-solutions.webp"
+social_image_alt: "Of 43 successful multi-prey solutions, cellar spiders gathered separately wrapped flies 26 times, left them in place 11 times, and bundled them in silk 6 times."
 source_url: https://doi.org/10.1007/s00265-026-03797-3
 source_name: Behavioral Ecology and Sociobiology
 ---

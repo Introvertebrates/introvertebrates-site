@@ -6,6 +6,8 @@ posted_date: 2026-12-04
 source_date: 2026-11-01
 summary: "Richard C. Gallon and Danniella Sherwood revisited seven genera of Central and West African eumenophorine tarantulas. They restored Harpaxotheria as a distinct genus, placed several historical names under Hysterocrates gigas and described four species."
 why_it_matters: "The revision gives researchers and keepers a clearer reference for interpreting older names and shows why a label alone cannot establish a spider’s identity."
+social_image: "/assets/research/african-tarantula-synonyms.webp"
+social_image_alt: "Three historical names, Hysterocrates crassipes, Hysterocrates maximus and Hysterocrates robustus sulcifera, converge on the accepted name Hysterocrates gigas."
 source_url: https://doi.org/10.13156/arac.2026.20.6.10
 source_name: Arachnology
 related_links:

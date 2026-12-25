@@ -1,13 +1,19 @@
 ---
 title: Traffic noise produces mild cardiac responses in urban-tolerant orb-weaving spiders
-description: A plain-language Introvertebrates summary of research measuring cardiac responses in two Trichonephila species exposed to traffic noise.
+description: "Jorō and golden silk spiders showed small but measurable heart-rate responses to traffic noise."
 category: Ecology & conservation
 posted_date: 2026-04-25
 source_date: 2026-04-15
-summary: Researchers measured heart-rate changes in Jorō spiders and golden silk spiders exposed to traffic noise. Responses differed between species and were mild compared with severe stress, pointing to both a detectable physiological effect and considerable resilience.
+summary: "An orb-weaver can sit perfectly still while its heart rate changes. In a study of traffic noise, Jorō spiders and golden silk spiders responded differently. The changes in heart rate were measurable, but relatively small."
 why_it_matters: The study shows why simply finding an animal in a noisy urban habitat does not reveal the whole story, while avoiding the equally misleading claim that traffic leaves these spiders overwhelmed.
+social_image: "/assets/research/orb-weaver-traffic-noise-heart-responses.webp"
+social_image_alt: "The Jorō response was associated with prior traffic exposure. In the golden silk spider, the response depended more on its starting heart rate."
 source_url: https://doi.org/10.1111/phen.70042
 source_name: Physiological Entomology
+related_links:
+  - title: "How does city life affect lynx spiders?"
+    url: "/research/urbanization-reduces-lynx-spider-genetic-diversity/"
+    note: "This study looked for differences in DNA across sites in Taiwan."
 ---
 <h2>What was found</h2>
 

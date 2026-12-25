@@ -1,13 +1,19 @@
 ---
 title: Amber fossils reveal a strange arachnid from 35 million years ago
-description: A plain-language Introvertebrates summary of Balticolasma wunderlichi, the first fossil representative of the harvestman subfamily Ortholasmatinae.
+description: "Two pieces of amber reveal an ancient group of harvestmen that once lived in Europe."
 category: Taxonomy & discoveries
 posted_date: 2026-04-21
 source_date: 2026-03-18
-summary: Researchers described Balticolasma wunderlichi from a male in Baltic amber and a likely conspecific female in Rovno amber. The fossils are roughly 34–38 million years old and provide the first fossil record of Ortholasmatinae.
+summary: "Two pieces of amber, one from the Baltic and one from Rovno, held a male harvestman and what may be a female of the same species. At roughly 34–38 million years old, Balticolasma wunderlichi gives us the first fossil record of this group of harvestmen, the Ortholasmatinae."
 why_it_matters: The fossils add a missing piece to harvestman evolutionary history and show that a lineage now absent from Europe lived there during the Eocene.
+social_image: "/assets/research/amber-harvestman-specimens.webp"
+social_image_alt: "Two stylised amber pieces. The Baltic amber specimen is the male used to describe Balticolasma wunderlichi. The Rovno amber specimen is a female likely to belong to the same species."
 source_url: https://doi.org/10.4202/app.01283.2025
 source_name: Acta Palaeontologica Polonica
+related_links:
+  - title: "Which harvestman looks after the eggs?"
+    url: "/research/harvestmen-parental-care-citizen-science/"
+    note: "Compare those two tiny fossils with what a photograph of a living harvestman can tell us."
 ---
 <h2>What was found</h2>
 

@@ -6,6 +6,8 @@ posted_date: 2026-12-25
 source_date: 2026-11-10
 summary: "The original specimens behind the angular orb-weaver's scientific name went missing. Researchers chose a replacement from Gotska Sandön, Sweden, and gave it a DNA barcode that others can compare with their own finds."
 why_it_matters: "If future research finds that several spiders have been going by the same name, the group that includes the Swedish specimen keeps it."
+social_image: "/assets/research/araneus-name-timeline.webp"
+social_image_alt: "The name Araneus angulatus was published in 1757. In 2026 a male from Gotska Sandön became the new reference specimen."
 source_url: https://doi.org/10.3390/taxonomy6040071
 source_name: Taxonomy
 related_links:

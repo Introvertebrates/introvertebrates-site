@@ -4,10 +4,16 @@ description: Population sampling across Taiwan finds lower diversity and stronge
 category: Ecology & conservation
 posted_date: 2026-08-14
 source_date: 2026-02-25
-summary: Researchers sampled 245 Oxyopes sertatus lynx spiders at 17 sites in central Taiwan. Genome-wide markers showed declining genetic diversity with increasing urbanization and greater differentiation among urban populations, although analyses did not reveal fully separate genetic clusters.
+summary: "A lynx spider can still turn up in a city even as the local population loses genetic diversity. Among 245 Oxyopes sertatus from 17 sites in central Taiwan, spiders from more built-up places showed less genetic diversity and greater differences between populations."
 why_it_matters: A species can remain widespread and visibly common while losing genetic variation. The study shows why connected green space matters not only for species counts but also for the gene flow that can help populations respond to change.
+social_image: "/assets/research/lynx-spider-urban-genetic-patterns.webp"
+social_image_alt: "As urbanization increased, genome-wide diversity declined, and urban populations differed more from each other. The study did not find fully separate genetic groups."
 source_url: https://www.nature.com/articles/s41598-026-40537-z
 source_name: Scientific Reports
+related_links:
+  - title: "Can traffic change a spider’s heart rate?"
+    url: "/research/traffic-noise-can-raise-stress-responses-in-urban-tolerant-orb-weaving-spiders/"
+    note: "See how scientists measured a response that’s hard to spot just by looking."
 ---
 <h2>Looking beneath apparent abundance</h2>
 

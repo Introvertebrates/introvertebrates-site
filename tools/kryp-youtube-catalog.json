@@ -114,5 +114,21 @@
     "profiles": [],
     "norwegianProfiles": [],
     "kind": "short"
+  },
+  "lB73Q5VZxSE": {
+    "summary": "Velg deg ett av de åtte beina og følg det mens edderkoppen går.",
+    "profiles": [],
+    "norwegianProfiles": [],
+    "kind": "video"
+  },
+  "ii0RiWTLGoI": {
+    "summary": "Se nøye på det Siuzi har mellom munndelene.",
+    "profiles": [
+      "siuzi-theraphosa-apophysis"
+    ],
+    "norwegianProfiles": [
+      "siuzi"
+    ],
+    "kind": "video"
   }
 }

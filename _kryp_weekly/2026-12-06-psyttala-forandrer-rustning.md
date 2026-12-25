@@ -17,7 +17,7 @@ colouring_url: "/kryp-fargelegging.html#colouring-psyttala"
 colouring_image: "/assets/kryp/colouring/psyttala-weekly.png"
 colouring_image_alt: "Fargeleggingsark av Psyttala"
 colouring_label: "Fargelegg Psyttala"
-colouring_description: "En forenklet strekillustrasjon med utgangspunkt i fotografiet brukt i Ukas dyr."
+colouring_description: "Tegnet etter bildet i Ukas dyr."
 ---
 
 ## Hva er en rovtege?

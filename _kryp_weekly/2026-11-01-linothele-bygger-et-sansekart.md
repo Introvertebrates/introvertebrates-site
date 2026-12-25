@@ -22,7 +22,7 @@ colouring_url: "/kryp-fargelegging.html#colouring-linothele"
 colouring_image: "/assets/kryp/colouring/linothele-weekly.png"
 colouring_image_alt: "Fargeleggingsark av Linothele fallax"
 colouring_label: "Fargelegg edderkoppen"
-colouring_description: "En forenklet strekillustrasjon basert på fotografiet av Linothele fallax."
+colouring_description: "Tegnet etter bildet av Linothele fallax."
 related_links:
   - title: "Hvordan lager edderkopper silke?"
     url: "/kryp-edderkoppens-kropp.html"

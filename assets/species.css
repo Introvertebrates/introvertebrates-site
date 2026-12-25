@@ -1031,6 +1031,7 @@ body[data-profile="lasiodora-klugi"] .hero-portrait img {
 
 .related-profile-card img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
   display: block;
   object-fit: cover;
@@ -1055,6 +1056,35 @@ body[data-profile="lasiodora-klugi"] .hero-portrait img {
   font-size: 0.72rem;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+/* Let the profile links wrap even when the Latin name is long. */
+.profile-comparisons {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.profile-comparisons .related-profile-copy strong,
+.profile-comparisons .related-profile-copy i {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+}
+
+.profile-comparisons .related-profile-copy i {
+  font-size: 0.94rem;
+  color: var(--species-text);
+}
+
+.comparison-status {
+  color: var(--species-muted);
+  font-size: 0.85rem;
+}
+
+.comparison-prompt {
+  color: #b8ccd5;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  margin-top: 4px;
 }
 
 .related-research-link {

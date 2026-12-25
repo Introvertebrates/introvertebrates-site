@@ -4,12 +4,16 @@ description: A 2026 field study in Israel found just one parasitized brown-widow
 category: Ecology & conservation
 posted_date: 2026-09-25
 source_date: 2026-09-19
-summary: Researchers collected widow-spider egg sacs from 20 sites across Israel and incubated them until spiderlings or parasitoid wasps emerged. Only one of 1,895 brown widow egg sacs was parasitized, compared with 7.4–23% of egg sacs from three native widow species.
+summary: "Out of 1,895 brown widow egg sacs, just one had been parasitised. That’s the figure that caught my attention. For three native widow species in the same Israeli survey, the proportion ranged from 7.4% to 23%."
 why_it_matters: Escaping natural enemies may help the brown widow spread, while releasing these parasitoids as biological control could harm native widows far more than the invader.
 source_url: https://doi.org/10.1007/s10530-026-03928-x
 source_name: Biological Invasions
 social_image: "/assets/research/widow-egg-sac-parasitism-chart.png"
 social_image_alt: "Bar chart comparing observed egg-sac parasitism in the brown widow and three native widow species in Israel."
+related_links:
+  - title: "Why guard an egg sac?"
+    url: "/research/spider-mothers-and-subsociality/"
+    note: "Some mothers stay with their eggs. Others take them along wherever they go."
 ---
 
 <h2>Parasitoids inside spider egg sacs</h2>

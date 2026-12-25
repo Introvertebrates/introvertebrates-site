@@ -42,6 +42,7 @@
     }
     copy.append(link(english ? 'Watch in Norwegian on YouTube ↗' : 'Se på YouTube ↗', watch.href));
     for (const key of item.profiles || []) {
+      if (key === profile) continue;
       copy.append(link(english ? 'Explore the animal profile →' : 'Utforsk dyreprofilen (engelsk) →', `/species/${key}.html`));
     }
     article.append(copy);
@@ -62,7 +63,11 @@
           const section = node('section', '', 'kk-video-section species-shell');
           section.append(node('h2', 'Kryp & Krabater · Norwegian videos'));
           const grid = node('div', '', 'kk-video-grid');
-          grid.append(...related.map(item => card(item, true))); section.append(grid); speciesMain.append(section);
+          grid.append(...related.map(item => card(item, true)));
+          section.append(grid);
+          const viewing = speciesMain.querySelector('#related-viewing');
+          if (viewing) viewing.after(section);
+          else speciesMain.insertBefore(section, speciesMain.querySelector('[aria-labelledby="related-title"]'));
         }
       }
       for (const target of targets) {

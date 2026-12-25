@@ -1,13 +1,19 @@
 ---
 title: A wall-dwelling spider from Colombia was named after Pink Floyd
-description: A plain-language Introvertebrates summary of Pikelinia floydmuraria, a newly described synanthropic crevice weaver from Colombia.
+description: "Meet Pikelinia floydmuraria, a Colombian crevice-weaver named after Pink Floyd, and see what it catches around buildings."
 category: Taxonomy & discoveries
 posted_date: 2026-04-21
 source_date: 2026-02-18
-summary: Researchers described Pikelinia floydmuraria from Tolima, Colombia. The study documents both sexes and records a varied diet in human-built environments, including prey much larger than the spider.
+summary: "A crack in a wall in Tolima, Colombia, makes a perfectly good home for a spider named after Pink Floyd. The description of Pikelinia floydmuraria includes both sexes and a look at what these little spiders eat. Some of the prey dwarfed the spider that caught it."
 why_it_matters: The species shows that overlooked diversity and useful ecological observations can be found in walls and other ordinary human-shaped habitats, not only remote wilderness.
+social_image: "/assets/research/pikelinia-wall-crevice-retreat.webp"
+social_image_alt: "Schematic of a crevice-weaver sheltered in a narrow gap in a wall, with silk reaching onto the nearby surface."
 source_url: https://doi.org/10.3897/zse.102.175423
 source_name: Zoosystematics and Evolution
+related_links:
+  - title: "From a crack in a wall to a hole in coastal rock"
+    url: "/research/mauritian-tidal-trapdoor-spider/"
+    note: "This spider lives where the tide can cover its front door."
 ---
 <h2>What was found</h2>
 

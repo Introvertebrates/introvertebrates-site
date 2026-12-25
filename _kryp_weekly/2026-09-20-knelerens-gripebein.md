@@ -19,7 +19,7 @@ colouring_url: "/kryp-fargelegging.html#colouring-kneler"
 colouring_image: "/assets/kryp/colouring/kneler-weekly.png"
 colouring_image_alt: "Fargeleggingsark av Kneler"
 colouring_label: "Fargelegg Kneler"
-colouring_description: "En forenklet strekillustrasjon med utgangspunkt i fotografiet brukt i Ukas dyr."
+colouring_description: "Tegnet etter bildet i Ukas dyr."
 ---
 
 ## Et bein som kan foldes sammen

@@ -6,6 +6,8 @@ posted_date: 2026-08-14
 source_date: 2025-11-18
 summary: A 67-amino-acid secretory peptide called SpiCE-DS8 was found in the dragline-silk system of sampled Nephilinae spiders. In wet-spinning experiments, adding its conserved core increased beta-sheet ordering and improved several mechanical properties of silkworm and spidroin-containing fibres.
 why_it_matters: Spider silk performance depends on more than the large spidroin proteins usually highlighted. This study suggests that a small, recently evolved helper peptide can influence protein assembly and fibre mechanics, offering another clue for synthetic-silk design.
+social_image: "/assets/research/spider-silk-peptide-wet-spinning.webp"
+social_image_alt: "Researchers added the conserved core of SpiCE-DS8 to silk-protein mixtures and wet-spun experimental fibres. The additive increased beta-sheet ordering and improved some mechanical properties."
 source_url: https://www.nature.com/articles/s41467-025-65026-1
 source_name: Nature Communications
 related_links:

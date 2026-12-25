@@ -4,7 +4,7 @@ description: Laser measurements across a living Grammostola pulchra suggest that
 category: Behaviour & cognition
 posted_date: 2026-11-27
 source_date: 2026-06-17
-summary: Researchers measured vertical motion at 50 points across a living Grammostola pulchra while brief vibrations passed through an aluminium platform. The distal leg segments tracked the platform closely, while the body and upper legs resonated differently. The authors propose that flexible legs mechanically separate external substrate vibrations from the spider's own body resonance.
+summary: "When something moves near a tarantula, its own body can start vibrating as well. How does it pick out the original signal? Measurements at 50 points on a living Grammostola pulchra suggest that the legs themselves may do some of the filtering."
 why_it_matters: Some sensory processing may begin in the spider's physical structure before neurons interpret anything. By damping the body's internal ringing near sensors at the feet, leg biomechanics could improve the signal-to-noise ratio for detecting prey, predators and courtship signals.
 source_url: https://doi.org/10.1098/rspb.2026.0915
 source_name: Proceedings of the Royal Society B

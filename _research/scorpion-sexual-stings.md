@@ -13,6 +13,10 @@ feature_image_alt: "Side view of Androctonus mauritanicus with its tail arched a
 feature_image_caption: "In this portrait of Androctonus mauritanicus, you can see the curved stinger and the bulb just behind it. Together they form the telson at the tip of the tail."
 feature_image_width: 1080
 feature_image_height: 720
+related_links:
+  - title: "What does a male redback do during mating?"
+    url: "/research/redback-self-sacrifice-genetics/"
+    note: "A very different courtship puzzle, this time in spiders."
 ---
 <h2>A sting with an unresolved purpose</h2>
 

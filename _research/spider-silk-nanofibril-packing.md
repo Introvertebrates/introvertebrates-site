@@ -4,7 +4,7 @@ description: Cryo-electron tomography compares the nanoscale organisation of spi
 category: Silk & biomaterials
 posted_date: 2026-08-14
 source_date: 2026-03-07
-summary: Researchers used cryo-focused ion beam milling and cryo-electron tomography to examine natural and artificial silk in three dimensions. In the sampled spider silk, nanofibrils were densely packed, closely aligned with the fibre axis, and separated by very little visible empty space.
+summary: "A strand of spider silk looks like a single thread. Take a much closer look and you’ll find even finer fibres inside it. Three-dimensional images of the natural silk in this study show those fibres running almost parallel, with barely a gap between them."
 why_it_matters: Spider silk performance depends on more than its protein recipe. This study directly visualises how nanoscale building blocks are organised, helping connect silk formation with the properties that engineers struggle to reproduce in artificial fibres.
 source_url: https://www.nature.com/articles/s41467-026-70477-1
 source_name: Nature Communications

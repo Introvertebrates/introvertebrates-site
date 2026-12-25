@@ -6,8 +6,10 @@ description: Translucent spiderlings revealed regular bouts of moving retinas, t
 category: Behaviour & cognition
 posted_date: 2026-10-16
 source_date: 2022-08-08
-summary: Researchers filmed 34 young Evarcha arcuata jumping spiders overnight. During otherwise quiet resting periods, the spiderlings showed regular bouts of retinal movement accompanied by limb twitching and leg curling—a combination that suggests an REM sleep-like state.
+summary: "How do you tell whether a spider’s eyes are moving when the lenses stay put? In very young jumping spiders you can actually see the retinas moving inside the head. Overnight footage of 34 Evarcha arcuata spiderlings caught repeated bouts of retinal movement, twitching and leg curling that resemble REM sleep."
 why_it_matters: REM-like behaviour in a tiny, distantly related visual hunter could help researchers investigate how active sleep evolved and what it does. The observations are compelling, but they do not establish that spider sleep is physiologically identical to human REM sleep—or that spiders dream.
+social_image: "/assets/research/jumping-spider-retinal-motion.webp"
+social_image_alt: "Two schematics of a spiderling’s principal eye show the same lens fixed at the front and the retinal tube angled in a different direction behind it."
 source_url: https://doi.org/10.1073/pnas.2204754119
 source_name: PNAS
 related_links:

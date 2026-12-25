@@ -4,8 +4,10 @@ description: Idioctis marevallum lives in rock tubes along the Mauritian shore, 
 category: Taxonomy & discoveries
 posted_date: 2026-10-30
 source_date: 2026-04-21
-summary: Researchers described Idioctis marevallum, a Mauritian trapdoor spider found in coralline-rock tubes in the intertidal zone. Its silk-lined shelter can be battered by waves or completely submerged at high tide, and its camouflaged door incorporates sand and algae.
+summary: "I’ve filmed Helle opening her trapdoor. Now imagine a trapdoor with waves breaking over it. On two small islands off Mauritius, a different spider, Idioctis marevallum, lives in silk-lined tubes in the rock. At high tide its front door can disappear under water."
 why_it_matters: The discovery combines an extraordinary habitat with island biodiversity and conservation. The wider survey added 14 spiders to Mauritius's known fauna, increasing the documented total by 27.45%, while the new species is currently known from only two small offshore islands.
+social_image: "/assets/research/idioctis-tidal-trapdoor.webp"
+social_image_alt: "At low tide the trapdoor of Idioctis marevallum is exposed on coastal rock. At high tide the water can cover the entrance."
 source_url: https://doi.org/10.13156/arac.2026.20.4.18
 source_name: Arachnology
 related_links:
@@ -34,6 +36,11 @@ related_links:
 </figure>
 
 <h2>A home that high tide can cover</h2>
+
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/idioctis-tidal-trapdoor.webp" width="1200" height="650" loading="lazy" decoding="async" alt="The same trapdoor on coastal rock is exposed at low tide and covered by water at high tide.">
+  <figcaption>Keep an eye on the lid as the water rises. This diagram shows how the tide can cover the entrance. <a href="/assets/research/idioctis-tidal-trapdoor.webp">See the full-size diagram</a>.</figcaption>
+</figure>
 
 <p>
   The researchers documented shelters in the intertidal zone that were repeatedly struck by waves or entirely submerged during high tide. That makes <em>I. marevallum</em> an unusual example of a mygalomorph spider living at the boundary between land and sea.

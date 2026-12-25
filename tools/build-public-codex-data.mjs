@@ -171,6 +171,9 @@ const sanitizePublicSnapshot = (snapshot) => {
     : [];
 
   const highlights = sourceHighlights.flatMap((highlight) => {
+    if (highlight.label === "Confirmed feedings") {
+      return [{ ...highlight, label: "Feeding records", detail: "Accepted or refused" }];
+    }
     const record = spiderMeasurements.find(({ label, previousLabels }) =>
       label === highlight.label || previousLabels.includes(highlight.label)
     );
@@ -333,7 +336,7 @@ const highlights = [
     detail: `${activeSpecies.size} species currently represented`
   },
   ...(recordedMolts > 0 ? [{ label: "Recorded molts", value: String(recordedMolts), detail: "Confirmed Codex entries" }] : []),
-  ...(confirmedFeedings > 0 ? [{ label: "Confirmed feedings", value: String(confirmedFeedings), detail: "Accepted and refused outcomes" }] : [])
+  ...(confirmedFeedings > 0 ? [{ label: "Feeding records", value: String(confirmedFeedings), detail: "Accepted or refused" }] : [])
 ];
 
 spiderMeasurements.forEach(({ field, label, unit }) => {

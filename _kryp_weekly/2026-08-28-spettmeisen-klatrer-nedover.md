@@ -17,7 +17,7 @@ colouring_url: "/kryp-fargelegging.html#colouring-spettmeis"
 colouring_image: "/assets/kryp/colouring/spettmeis-weekly.png"
 colouring_image_alt: "Fargeleggingsark av Spettmeis"
 colouring_label: "Fargelegg Spettmeis"
-colouring_description: "En forenklet strekillustrasjon med utgangspunkt i fotografiet brukt i Ukas dyr."
+colouring_description: "Tegnet etter bildet i Ukas dyr."
 ---
 
 ## Føtter som holder godt fast

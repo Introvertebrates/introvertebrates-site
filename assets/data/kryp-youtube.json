@@ -15,7 +15,7 @@
       "id": "lB73Q5VZxSE",
       "title": "Hvordan beveger edderkopper beina? 🕷️",
       "published": "2026-12-14T16:00:27+00:00",
-      "summary": "",
+      "summary": "Velg deg ett av de åtte beina og følg det mens edderkoppen går.",
       "profiles": [],
       "norwegianProfiles": [],
       "kind": "video"
@@ -24,9 +24,13 @@
       "id": "ii0RiWTLGoI",
       "title": "Hva har Siuzi i munnen 🕷️",
       "published": "2026-12-10T16:00:12+00:00",
-      "summary": "",
-      "profiles": [],
-      "norwegianProfiles": [],
+      "summary": "Se nøye på det Siuzi har mellom munndelene.",
+      "profiles": [
+        "siuzi-theraphosa-apophysis"
+      ],
+      "norwegianProfiles": [
+        "siuzi"
+      ],
       "kind": "video"
     },
     {

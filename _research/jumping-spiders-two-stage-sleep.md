@@ -8,6 +8,8 @@ posted_date: 2026-11-13
 source_date: 2026-10-26
 summary: Follow-up experiments with Portia fimbriata found a free-running circadian rhythm, organised sleep architecture, reduced responsiveness during REM-like periods and rebound sleep after disruption. Together, those tests show that the spider's quiet and active resting states meet behavioural criteria for regulated, two-stage sleep.
 why_it_matters: A 2022 study revealed REM-like movements in resting jumping spiders but could not prove that the animals were asleep. The new experiments provide that missing behavioural evidence, broadening the study of sleep beyond vertebrates and familiar laboratory models without claiming that spiders dream.
+social_image: "/assets/research/jumping-spider-sleep-evidence.webp"
+social_image_alt: "Four findings in Portia fimbriata: a rest-activity rhythm persisted under constant conditions, quiet and REM-like stages alternated, responsiveness was reduced during REM-like periods, and sleep rebounded after disruption."
 source_url: https://doi.org/10.1073/pnas.2618030123
 source_name: PNAS
 related_links:

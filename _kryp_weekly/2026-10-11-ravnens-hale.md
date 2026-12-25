@@ -19,7 +19,7 @@ colouring_url: "/kryp-fargelegging.html#colouring-ravn"
 colouring_image: "/assets/kryp/colouring/ravn-weekly.png"
 colouring_image_alt: "Fargeleggingsark av Ravn"
 colouring_label: "Fargelegg Ravn"
-colouring_description: "En forenklet strekillustrasjon med utgangspunkt i fotografiet brukt i Ukas dyr."
+colouring_description: "Tegnet etter bildet i Ukas dyr."
 ---
 
 ## Stor blant kråkefuglene

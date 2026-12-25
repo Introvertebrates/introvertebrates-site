@@ -4,10 +4,16 @@ description: Two Cyclosa orb weavers arrange silk, debris, and prey remains into
 category: Behaviour & cognition
 posted_date: 2026-09-12
 source_date: 2025-11-06
-summary: Researchers formally documented spider-shaped web constructions made by Cyclosa longicauda in Peru and a Cyclosa species in the Philippines. Some spiders also shook the web, making the larger decoy move.
+summary: "See the big spider in the web? Look again. A much smaller spider has put it together from bits of debris. In Peru and the Philippines, scientists documented spider-shaped decoys made by Cyclosa. Some of the spiders even shook the web, making the decoy move."
 why_it_matters: The behaviour is an extraordinary example of extended phenotype and possible predator deception, but the defensive advantage still needs direct experimental testing.
+social_image: "/assets/research/cyclosa-web-decoy-schematic.webp"
+social_image_alt: "Schematic of an orb web with debris arranged in a large spider-like shape and a much smaller living spider near its centre."
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12589895/
 source_name: Ecology and Evolution
+related_links:
+  - title: "What else can a spider build with silk?"
+    url: "/spider-behaviour.html#silk"
+    note: "Follow the threads from a web to a retreat."
 ---
 <h2>What was found</h2>
 

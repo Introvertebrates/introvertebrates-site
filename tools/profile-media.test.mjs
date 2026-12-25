@@ -122,6 +122,10 @@ test("Norwegian video links use text on profiles and preserve the film-library c
     const target = new Element("section");
     target.dataset = placement === "norwegian-profile" ? { krypProfile: "siuzi" } : { limit: "2" };
     const isEnglish = placement === "english-profile";
+    const viewing = new Element("section");
+    const related = new Element("section");
+    main.append(viewing, related);
+    main.querySelector = selector => selector === "#related-viewing" ? viewing : null;
     const page = vm.createContext({
       document: {
         body: { dataset: isEnglish ? { profile: "siuzi-theraphosa-apophysis" } : {} },
@@ -134,11 +138,50 @@ test("Norwegian video links use text on profiles and preserve the film-library c
     });
     vm.runInContext(read("assets/kryp-youtube.js"), page);
     await new Promise(setImmediate);
+    if (isEnglish) {
+      assert.equal(viewing.following.length, 1, "Norwegian clips follow related viewing");
+      assert.equal(main.children.at(-1), related, "Related profiles stay last");
+    }
     const elements = descendants(isEnglish ? main : target);
     const links = elements.filter((element) => element.tag === "a").map((element) => element.href);
     assert.ok(links.some((url) => url.includes("youtube.com/watch?v=")), placement);
     const images = elements.filter((element) => element.tag === "img");
     if (placement === "film-library") assert.equal(images.length, 2);
     else assert.equal(images.length, 0, placement);
+  }
+});
+
+test("every published animal can be reached by a relevant comparison from another profile", () => {
+  const files = fs.readdirSync(path.join(siteRoot, "species")).filter(file => file.endsWith(".html"));
+  const incoming = new Set();
+  for (const file of files) {
+    const html = read("species/" + file);
+    const last = html.slice(html.indexOf('id="related-title"')).split("</section>")[0];
+    const cards = [...last.matchAll(/<a class="related-profile-card" href="\.\/([^"]+)">([\s\S]*?)<\/a>/g)];
+    assert.ok(cards.length, file);
+    assert.equal(new Set(cards.map(card => card[1])).size, cards.length, file);
+    for (const [, target, card] of cards) {
+      assert.notEqual(target, file, file);
+      assert.ok(files.includes(target), target);
+      assert.match(card, /class="comparison-prompt">[^<]+</, target);
+      incoming.add(target);
+    }
+  }
+  assert.deepEqual(files.filter(file => !incoming.has(file)), []);
+});
+
+test("each animal trail gives every animal its own reading controls", () => {
+  const trails = fs.readdirSync(siteRoot).filter(file => /^kryp-spor-.*\.html$/.test(file));
+  const blocks = new Set();
+  for (const file of trails) {
+    const html = read(file);
+    const animals = html.match(/class="trail-animal-profile"/g) || [];
+    const passages = [...html.matchAll(/class="trail-animal-copy" data-read-block="([^"]+)"/g)];
+    assert.ok(animals.length > 0, file);
+    assert.equal(passages.length, animals.length, file);
+    for (const [, id] of passages) {
+      assert.ok(!blocks.has(id), id);
+      blocks.add(id);
+    }
   }
 });

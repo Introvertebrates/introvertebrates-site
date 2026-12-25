@@ -223,8 +223,24 @@ body {
   line-height: 1.7;
 }
 
+.community-hero-note img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  margin-bottom: 18px;
+}
+
+.community-hero-note a {
+  display: inline-block;
+  color: var(--home-teal, #14f1c4);
+  padding-block: 12px 4px;
+  text-underline-offset: 0.24em;
+}
+
 .community-hero-note {
-  padding: 28px;
+  margin: 0;
+  padding: clamp(16px, 3vw, 28px);
   border-top: 1px solid rgba(20, 241, 196, 0.5);
   background: linear-gradient(130deg, rgba(20, 241, 196, 0.08), transparent);
 }

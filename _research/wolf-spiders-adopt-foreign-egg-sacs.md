@@ -6,6 +6,8 @@ posted_date: 2026-09-12
 source_date: 2025-12-05
 summary: Fertilised Pardosa lugubris females deprived of their egg sacs accepted unrelated sacs in every trial, while females offered their own and a foreign sac chose whichever they encountered first. Offspring removal also altered physiological stress markers.
 why_it_matters: The study links a remarkable maternal behaviour with measurable physiology, while showing why scientific language such as offspring loss and stress is more accurate than projecting human grief onto spiders.
+social_image: "/assets/learn/archive/wolf-spider-with-young-panama.jpg"
+social_image_alt: "Female wolf spider carrying a cluster of spiderlings on her abdomen on a tree trunk"
 source_url: https://www.nature.com/articles/s41598-025-30418-2
 source_name: Scientific Reports
 ---

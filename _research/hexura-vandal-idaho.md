@@ -4,10 +4,16 @@ description: Hexura vandal, a newly described mygalomorph from moist Idaho fores
 category: Taxonomy & discoveries
 posted_date: 2026-09-04
 source_date: 2026-08-31
-summary: Researchers described Hexura vandal from north-central Idaho. Morphology and genetic evidence distinguish it from the two previously known Hexura species, while surveys suggest a narrow distribution in moist conifer forest.
+summary: "Until this study, anyone looking for a spider in the genus Hexura would have had two described species to choose from. Then a third turned up in damp conifer forest in north-central Idaho. Both its anatomy and its DNA set Hexura vandal apart."
 why_it_matters: The discovery expands the known range of Hexura by roughly 500 kilometres and highlights overlooked diversity in isolated forest habitats.
+social_image: "/assets/research/hexura-idaho-range-context.webp"
+social_image_alt: "A schematic west-to-east comparison. Previously known Hexura species were recorded in Oregon and Washington. Hexura vandal was described from moist conifer forest in north-central Idaho."
 source_url: https://doi.org/10.3897/zookeys.1290.200898
 source_name: ZooKeys
+related_links:
+  - title: "When a jumping spider turns up in a new country"
+    url: "/research/jumping-spiders-india/"
+    note: "How do you tell a new record for a country from a species new to science?"
 ---
 
 <h2>A third <i>Hexura</i> species</h2>

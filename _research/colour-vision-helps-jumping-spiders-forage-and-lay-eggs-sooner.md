@@ -4,8 +4,10 @@ description: A 2026 experiment with Habronattus pyrrithrix links reliable red wa
 category: Behaviour & cognition
 posted_date: 2026-09-18
 source_date: 2026-09-15
-summary: Researchers trained mated adult female Habronattus pyrrithrix to associate red with bitter prey, then compared foraging where red was informative with trials where colour did not identify palatable prey. Spiders with usable red cues chose edible prey more accurately, ate more of it and laid their first egg sac sooner during the 60-day experiment.
+summary: "A red insect can make a very useful warning sign, provided it really does taste awful. When red reliably marked bitter prey, female Habronattus pyrrithrix jumping spiders picked out edible prey more accurately, ate more of it and laid their first egg sac sooner."
 why_it_matters: The experiment provides rare direct evidence that colour vision can improve foraging performance and affect the timing of reproduction, connecting sensory ability to a measurable fitness-related outcome.
+social_image: "/assets/research/jumping-spider-useful-colour-cues.webp"
+social_image_alt: "A treatment comparison. When red reliably indicated bitter prey, jumping spiders ate more edible prey and laid their first egg sac sooner. In the comparison treatment, colour did not identify edible prey."
 source_url: https://doi.org/10.1093/beheco/arag110
 source_name: Behavioral Ecology
 related_links:

@@ -15,11 +15,7 @@
     return;
   }
 
-  // Approved homepage photo pool. The two anchors remain every month; the
-  // remaining slots are selected deterministically from this list.
-  //
-  // Optional `priority` is a curation control: 1 is normal, while standout
-  // images can be raised (for example 1.15–1.35) so they earn more airtime.
+  // Only photographs cleared for these profiles. Order sets the monthly rotation.
   const photoPool = [
     {
       id: "alma",
@@ -27,8 +23,7 @@
       species: "Acanthoscurria geniculata",
       src: "assets/collection/alma-acanthoscurria-geniculata.jpg",
       alt: "Macro portrait of Alma, an Acanthoscurria geniculata tarantula",
-      href: "species/acanthoscurria-geniculata.html",
-      anchor: true
+      href: "species/acanthoscurria-geniculata.html"
     },
     {
       id: "ruby",
@@ -36,8 +31,7 @@
       species: "Chromatopelma cyaneopubescens",
       src: "assets/collection/ruby-frontal-portrait-2026.jpg",
       alt: "Ruby, a Chromatopelma cyaneopubescens tarantula showing cobalt-blue legs and an orange abdomen",
-      href: "species/ruby-chromatopelma-cyaneopubescens.html",
-      anchor: true
+      href: "species/ruby-chromatopelma-cyaneopubescens.html"
     },
     {
       id: "clara",
@@ -97,15 +91,47 @@
     },
     {
       id: "kaeng-krachan",
-      name: "Kaeng Krachan",
+      name: "At the retreat",
       species: "Chilobrachys sp. Kaeng Krachan",
       src: "assets/collection/chilobrachys-kaeng-krachan.jpg",
       alt: "Chilobrachys sp. Kaeng Krachan at its webbed retreat",
       href: "species/chilobrachys-kaeng-krachan.html"
     },
     {
+      id: "belinda",
+      name: "Belinda",
+      species: "Monocentropus balfouri",
+      src: "assets/collection/belinda-monocentropus-balfouri.jpg",
+      alt: "Belinda’s blue legs against the silk covering the cork",
+      href: "species/belinda-monocentropus-balfouri.html"
+    },
+    {
+      id: "fimbriatus",
+      name: "Among the leaves",
+      species: "Chilobrachys fimbriatus",
+      src: "assets/collection/chilobrachys-fimbriatus.jpg",
+      alt: "Chilobrachys fimbriatus at the entrance to its retreat among the leaves",
+      href: "species/chilobrachys-fimbriatus.html"
+    },
+    {
+      id: "helle",
+      name: "Helle",
+      species: "Idiothele mira",
+      src: "assets/collection/helle-idiothele-mira.jpg",
+      alt: "Helle seen from above with her patterned carapace in view",
+      href: "species/helle-idiothele-mira.html"
+    },
+    {
+      id: "klugi",
+      name: "A closer look",
+      species: "Lasiodora klugi",
+      src: "assets/collection/lasiodora-klugi-portrait-2026.jpg",
+      alt: "Lasiodora klugi with reddish hairs just behind the carapace",
+      href: "species/lasiodora-klugi.html"
+    },
+    {
       id: "linothele-fallax",
-      name: "Linothele fallax",
+      name: "On the web",
       species: "Linothele fallax",
       src: "assets/collection/linothele-fallax.jpg",
       alt: "Linothele fallax standing on its dense sheet web",
@@ -126,7 +152,7 @@
       name: "Sun beetles",
       species: "Pachnoda marginata",
       src: "assets/collection/pachnoda-marginata.jpg",
-      alt: "A Pachnoda marginata sun beetle on a branch",
+      alt: "Sun beetles on a branch",
       href: "species/pachnoda-marginata.html",
       variety: true
     },
@@ -141,60 +167,17 @@
     }
   ];
 
-  const hashSeed = (value) => {
-    let hash = 2166136261;
-    for (let i = 0; i < value.length; i += 1) {
-      hash ^= value.charCodeAt(i);
-      hash = Math.imul(hash, 16777619);
-    }
-    return hash >>> 0;
-  };
-
-  const seededRandom = (seed) => {
-    let state = seed >>> 0;
-    return () => {
-      state += 0x6D2B79F5;
-      let value = state;
-      value = Math.imul(value ^ (value >>> 15), value | 1);
-      value ^= value + Math.imul(value ^ (value >>> 7), value | 61);
-      return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
-    };
-  };
-
   const monthKey = (date) => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}`;
 
-  const rankPool = (pool, date, count, recentIds = []) => {
-    const key = monthKey(date);
-    const recent = new Set(recentIds);
-
-    return pool
-      .map((photo) => {
-        const random = seededRandom(hashSeed(`${key}:${photo.id}`))();
-        const priority = photo.priority ?? 1;
-        const recentPenalty = recent.has(photo.id) ? 0.18 : 0;
-        const score = priority + (random * 0.55) - recentPenalty;
-        return { photo, score };
-      })
-      .sort((a, b) => b.score - a.score || a.photo.id.localeCompare(b.photo.id))
-      .slice(0, count)
-      .map(({ photo }) => photo);
-  };
-
+  // Advance through five tarantulas and one other animal per month.
+  // All 18 get a turn within four months, with no consecutive repeats.
   const selectForMonth = (date) => {
-    const anchors = photoPool.filter((photo) => photo.anchor);
-    const varietyPool = photoPool.filter((photo) => !photo.anchor && photo.variety);
-    const mainPool = photoPool.filter((photo) => !photo.anchor && !photo.variety);
-
-    const previousDate = new Date(date.getFullYear(), date.getMonth() - 1, 1);
-    const previousVariety = rankPool(varietyPool, previousDate, 1);
-    const previousMain = rankPool(mainPool, previousDate, 3);
-
-    // Recency is only a gentle nudge, not a ban. A standout image with a higher
-    // `priority` can still beat the 0.18 recent-use penalty and appear again.
-    const variety = rankPool(varietyPool, date, 1, previousVariety.map((photo) => photo.id))[0];
-    const mainSelection = rankPool(mainPool, date, 3, previousMain.map((photo) => photo.id));
-
-    return [anchors[0], variety, mainSelection[0], anchors[1], mainSelection[1], mainSelection[2]].filter(Boolean);
+    const month = date.getFullYear() * 12 + date.getMonth();
+    const main = photoPool.filter(photo => !photo.variety);
+    const others = photoPool.filter(photo => photo.variety);
+    const selection = Array.from({ length: 5 }, (_, i) => main[(month * 5 + i) % main.length]);
+    selection.splice(1, 0, others[month % others.length]);
+    return selection;
   };
 
   const now = new Date();
@@ -230,7 +213,7 @@
 
       if (captionLink) {
         captionLink.href = photo.href;
-        captionLink.setAttribute("aria-label", `View ${photo.name}’s ${photo.species} profile`);
+        captionLink.setAttribute("aria-label", `View profile for ${label}`);
       }
       if (name) name.textContent = photo.name;
       if (species) species.textContent = photo.species;
@@ -546,7 +529,15 @@
       return response.json();
     })
     .then((data) => {
-      const highlights = Array.isArray(data?.collection?.highlights) ? data.collection.highlights.slice(0, 6) : [];
+      const entries = Array.isArray(data?.collection?.highlights) ? data.collection.highlights : [];
+      const highlights = entries.slice(0, 3);
+      // Retain the totals. Rotate the individual records through the last row.
+      const records = entries.slice(3);
+      const date = new Date();
+      const offset = date.getFullYear() * 12 + date.getMonth();
+      for (let i = 0; i < Math.min(3, records.length); i++) {
+        highlights.push(records[(offset + i) % records.length]);
+      }
       if (highlights.length === 0) throw new Error("No public collection highlights available.");
 
       grid.replaceChildren(...highlights.map(renderHighlight));

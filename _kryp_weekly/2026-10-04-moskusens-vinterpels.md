@@ -20,7 +20,7 @@ colouring_url: "/kryp-fargelegging.html#colouring-moskus"
 colouring_image: "/assets/kryp/colouring/moskus-weekly.png"
 colouring_image_alt: "Fargeleggingsark av Moskus"
 colouring_label: "Fargelegg Moskus"
-colouring_description: "En forenklet strekillustrasjon med utgangspunkt i fotografiet brukt i Ukas dyr."
+colouring_description: "Tegnet etter bildet i Ukas dyr."
 ---
 
 ## Dekkpels utenpå

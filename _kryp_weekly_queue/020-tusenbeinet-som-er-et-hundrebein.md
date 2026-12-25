@@ -15,7 +15,7 @@ colouring_url: "/kryp-fargelegging.html#colouring-hundrebein"
 colouring_image: "/assets/kryp/colouring/hundrebein-weekly.png"
 colouring_image_alt: "Fargeleggingsark av Hundrebein"
 colouring_label: "Fargelegg Hundrebein"
-colouring_description: "En forenklet strekillustrasjon med utgangspunkt i fotografiet brukt i Ukas dyr."
+colouring_description: "Tegnet etter bildet i Ukas dyr."
 ---
 
 ## Ett beinpar per kroppsledd

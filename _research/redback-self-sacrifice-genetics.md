@@ -6,10 +6,16 @@ description: A 2026 crossing study suggests the redback spider's mating somersau
 category: Evolution & genetics
 posted_date: 2026-09-11
 source_date: 2026-08-12
-summary: Researchers crossed Australian redback spiders, Latrodectus hasselti, with their close New Zealand relative Latrodectus katipo and found that the redback male's self-sacrificial mating somersault can reappear in hybrid descendants in a pattern consistent with single-locus X-linked inheritance. A second redback trait, abdominal constriction during mating, showed a more complex genetic pattern.
+summary: "A male redback can somersault towards the female’s mouthparts during mating. What I found particularly interesting was how that behaviour reappeared in descendants of crosses between Australian redbacks and New Zealand katipō. The pattern suggests a single region on the X chromosome could be involved. A second behaviour, tightening the abdomen, proved harder to explain."
 why_it_matters: The study suggests that an extraordinary and apparently complex mating behaviour can evolve through a surprisingly simple genetic mechanism. It also shows that different parts of the redback's self-sacrificial mating strategy can be inherited independently rather than as one tightly linked package.
+social_image: "/assets/research/redback-mating-cross-results.webp"
+social_image_alt: "The redback-style mating somersault fit a single-locus X-linked pattern in the crosses. Abdominal constriction followed a more complex pattern."
 source_url: https://doi.org/10.1098/rsbl.2026.0211
 source_name: Biology Letters
+related_links:
+  - title: "How spiders court, mate and care for their young"
+    url: "/spider-behaviour.html#courtship"
+    note: "See how other spiders approach a potential mate."
 ---
 <h2>What was found</h2>
 

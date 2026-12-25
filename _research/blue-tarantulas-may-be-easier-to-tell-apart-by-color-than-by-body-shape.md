@@ -1,22 +1,22 @@
 ---
 title: Blue tarantulas may be easier to tell apart by color than by body shape
-description: A plain-language Introvertebrates summary of a 2026 morphometric
-  study testing how far morphology alone can go in separating the tarantula
-  lineages Lasiocyano and Lasiodora.
+description: "Can body measurements distinguish a blue Lasiocyano sazimai from a Lasiodora? The results show why identifying these tarantulas can be tricky."
 category: Taxonomy & discoveries
 posted_date: 2026-04-25
 source_date: 2026-04-12
-summary: A 2026 study in the Journal of Morphology tested whether detailed body
-  measurements could reliably separate Lasiocyano sazimai from closely related
-  Lasiodora species. Despite extensive morphometric analysis, the authors found
-  broad overlap, high within-species variation, and poor cross-validated
-  separation, showing that morphology alone has clear limits in this lineage.
+summary: "Have a look at the adult Lasiodora klugi I used to keep. Those reddish hairs are hard to miss. But if I gave you only the measurements, could you tell it apart from a blue Lasiocyano sazimai? In this study, the measurements of several closely related tarantulas overlapped considerably."
 why_it_matters: This matters because it shows that even detailed measurements
   are not always enough to separate closely related tarantulas. In
   morphologically conservative groups, taxonomy may need multiple lines of
   evidence instead of relying on shape alone.
+social_image: "/assets/collection/lasiodora-klugi-archive-horizontal.jpg"
+social_image_alt: "The adult Lasiodora klugi I used to keep, with dark legs and reddish hairs on the abdomen."
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13071345/
 source_name: Journal of Morphology / PMC
+related_links:
+  - title: "Meet the Lasiodora klugi I keep now"
+    url: "/species/lasiodora-klugi.html"
+    note: "The adult pictured here was a different individual. You can see both in the profile."
 ---
 <h2>What was found</h2>
 

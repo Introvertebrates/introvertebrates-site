@@ -5,7 +5,7 @@ category: Ecology & conservation
 posted_date: 2026-12-25
 source_date: 2021-10-18
 guide_companion: true
-summary: Researchers tested the role of a wolf spider’s trapdoor by monitoring artificial burrows in the Negev. At midday the bottoms of open burrows warmed less than one degree Celsius more than covered ones. The spiders often spun mesh across real entrances after their doors were lifted.
+summary: "I’d have expected a lid over a burrow in the desert to make quite a difference to the temperature inside. At midday in the Negev, the bottoms of open artificial burrows were less than 1 °C warmer than the covered ones. So what else might a wolf spider use its trapdoor for?"
 why_it_matters: The ground at the entrance can get hot in the sun. The spider spends the day much farther down, where the air can be quite different.
 source_url: https://doi.org/10.3390/insects12100943
 source_name: Insects

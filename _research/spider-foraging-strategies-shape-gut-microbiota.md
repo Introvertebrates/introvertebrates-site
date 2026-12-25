@@ -4,10 +4,16 @@ description: A large survey compares gut microbial communities across web-builde
 category: Ecology & conservation
 posted_date: 2026-08-14
 source_date: 2025-12-13
-summary: Researchers analysed 16S rRNA data from 1,090 spiders across 34 families in southwestern China. Wandering and ambush hunters had higher gut-microbe diversity than web-builders, while geography and endosymbiont infections also contributed to the patterns.
+summary: "Would you expect the tiny organisms living inside a spider to have anything to do with how it hunts? Among 1,090 spiders from 34 families in southwestern China, wandering and ambush hunters had more diverse gut microbes than web builders. Location and the presence of microbes living inside the spiders’ cells also mattered."
 why_it_matters: Spiders are not isolated predators; they also host microbial communities. The unusually broad sampling shows that hunting strategy and place can be associated with those communities, while the authors caution that much of the assembly pattern was stochastic and geographically limited.
+social_image: "/assets/research/spider-hunting-styles-gut-diversity.webp"
+social_image_alt: "In the sampled spiders, wandering and ambush hunters had higher gut-microbial diversity than web-builders. The comparison shows direction only."
 source_url: https://www.nature.com/articles/s42003-025-09358-0
 source_name: Communications Biology
+related_links:
+  - title: "Compare three ways of catching dinner"
+    url: "/spider-behaviour.html#hunting"
+    note: "Watch for the moment the spider reacts to its prey."
 ---
 <h2>A survey across many ways of life</h2>
 

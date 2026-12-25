@@ -4,8 +4,10 @@ description: A chromosome-level Aphonopelma marxi genome helps researchers compa
 category: Evolution & genetics
 posted_date: 2026-08-14
 source_date: 2026-04-08
-summary: Researchers assembled a 6.5-billion-base chromosome-level genome for a male Aphonopelma marxi tarantula, then compared it with 20 other spider genomes spanning 15 families. The analysis found that mygalomorph genomes were generally larger and more repeat-rich than those of their araneomorph sister lineage.
+summary: "It takes roughly 6.5 billion DNA letters to write out the genome assembled from one male Aphonopelma marxi. How much of that is repeated? Comparing this tarantula with 20 other spider species revealed just how much repetitive DNA their genomes can contain."
 why_it_matters: This gives the familiar tarantula-versus-araneomorph comparison a genomic dimension. The study does not make one lineage more "advanced" than the other; it shows how two long-lived branches of spider evolution have accumulated very different genomic architectures.
+social_image: "/assets/research/aphonopelma-genome-repetitive-dna.webp"
+social_image_alt: "Of the approximately 6.5 billion bases assembled for the tarantula, 78.8 percent were identified as repetitive sequence."
 source_url: https://academic.oup.com/gbe/article/18/4/evag081/8643931
 source_name: Genome Biology and Evolution
 related_links:

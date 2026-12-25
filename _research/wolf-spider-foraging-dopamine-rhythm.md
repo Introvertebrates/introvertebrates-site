@@ -4,8 +4,10 @@ description: "A study of a rice-field wolf spider links daily patterns in gene a
 category: Behaviour & cognition
 posted_date: 2026-12-11
 source_date: 2026-12-04
-summary: "Researchers tracked gene activity across a day in the wolf spider Pardosa pseudoannulata. When they reduced expression of a gene involved in making dopamine, males took longer to find prey in lab tests."
+summary: "How long does a wolf spider take to find its prey? In this experiment, the males in the control group took about 71 seconds on average. Males with reduced activity of a gene involved in making dopamine took about 114 seconds."
 why_it_matters: "The study tests how one part of a spider's brain chemistry contributes to hunting and points to a possible connection with daily rhythms."
+social_image: "/assets/research/wolf-spider-prey-search-time.webp"
+social_image_alt: "Male control wolf spiders took about 71 seconds on average to find prey. Males with reduced tyrosine hydroxylase gene expression took about 114 seconds."
 source_url: https://onlinelibrary.wiley.com/doi/full/10.1111/1749-4877.70246
 source_name: Integrative Zoology
 related_links:

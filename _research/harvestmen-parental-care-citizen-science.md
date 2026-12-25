@@ -1,13 +1,19 @@
 ---
 title: Citizen-science records reshape the story of parental care in harvestmen
-description: A plain-language Introvertebrates summary of research using iNaturalist observations to reconstruct the evolution of maternal and paternal care in harvestmen.
+description: "Photographs taken by naturalists helped reveal how often mothers and fathers look after harvestman eggs."
 category: Behaviour & cognition
 posted_date: 2026-08-12
 source_date: 2026-06-15
-summary: Researchers combined published observations, field and laboratory records, and iNaturalist photographs to more than double the number of harvestman species with documented parental-care data in the superfamily Gonyleptoidea.
+summary: "Imagine taking a photo of a harvestman guarding its eggs. Would you have thought to check whether it was the mother or the father? Adding observations from iNaturalist more than doubled the number of species in this group for which scientists could document parental care."
 why_it_matters: The study shows both how varied arachnid parental behaviour can be and how carefully verified public observations can answer evolutionary questions that would be extremely difficult to sample through fieldwork alone.
+social_image: "/assets/research/harvestmen-parental-care-transitions.webp"
+social_image_alt: "In the evolutionary analysis, maternal egg care arose from no care. Paternal care arose from either no care or maternal care. These routes are inferences from the study."
 source_url: https://academic.oup.com/zoolinnean/article-abstract/207/2/zlag061/8707815
 source_name: Zoological Journal of the Linnean Society
+related_links:
+  - title: "How long do young spiders stay with their mother?"
+    url: "/research/spider-mothers-and-subsociality/"
+    note: "Compare guarding eggs with looking after young that have already hatched."
 ---
 <h2>What the researchers found</h2>
 

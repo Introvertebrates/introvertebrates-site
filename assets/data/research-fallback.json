@@ -448,6 +448,20 @@
     "has_body": true
   },
   {
+    "title": "What do spiders learn and remember?",
+    "description": "A review of spider cognition brings together experiments on perception, experience and flexible behaviour.",
+    "category": "Behaviour & cognition",
+    "posted_date": "25 December 2026",
+    "source_date": "30 May 2025",
+    "summary": "Ximena J. Nelson reviews how spiders pick up information, learn from experience and make decisions. Studies of spider-eating jumping spiders show how experimenters can separate what an animal senses now from what it learned earlier.",
+    "why_it_matters": "The way a spider hunts and the cues it can detect help determine what makes a fair test of its learning or memory.",
+    "source_url": "https://doi.org/10.1111/jzo.70030",
+    "source_name": "Journal of Zoology",
+    "slug": "spider-cognition-review",
+    "url": "research/spider-cognition-review/",
+    "has_body": true
+  },
+  {
     "title": "What happens when a jumping spider falls asleep?",
     "description": "Translucent spiderlings revealed regular bouts of moving retinas, twitching limbs and curled legs—a striking pattern resembling REM sleep.",
     "category": "Behaviour & cognition",
@@ -459,6 +473,20 @@
     "source_name": "PNAS",
     "slug": "jumping-spiders-rem-like-sleep",
     "url": "research/jumping-spiders-rem-like-sleep/",
+    "has_body": true
+  },
+  {
+    "title": "Does a trapdoor keep a desert wolf spider’s burrow cool?",
+    "description": "Experiments in the Negev compared covered and open burrows to find out how much the door changes the air at the bottom.",
+    "category": "Ecology & conservation",
+    "posted_date": "25 December 2026",
+    "source_date": "18 October 2021",
+    "summary": "Researchers tested the role of a wolf spider’s trapdoor by monitoring artificial burrows in the Negev. At midday the bottoms of open burrows warmed less than one degree Celsius more than covered ones. The spiders often spun mesh across real entrances after their doors were lifted.",
+    "why_it_matters": "The ground at the entrance can get hot in the sun. The spider spends the day much farther down, where the air can be quite different.",
+    "source_url": "https://doi.org/10.3390/insects12100943",
+    "source_name": "Insects",
+    "slug": "desert-wolf-spider-burrow-climate",
+    "url": "research/desert-wolf-spider-burrow-climate/",
     "has_body": true
   },
   {
@@ -487,6 +515,90 @@
     "source_name": "PNAS",
     "slug": "hyptiotes-web-catapult",
     "url": "research/hyptiotes-web-catapult/",
+    "has_body": true
+  },
+  {
+    "title": "Jumping spiders find a route after losing sight of prey",
+    "description": "A two-route experiment tested how 15 species of spider-eating jumping spiders navigate towards prey they saw before setting off.",
+    "category": "Behaviour & cognition",
+    "posted_date": "25 December 2026",
+    "source_date": "18 January 2016",
+    "summary": "From a tower, spider-eating jumping spiders had a clear view of two walkways and the boxes they led to. Researchers removed the prey display as soon as each spider climbed down. In all 15 species, spiders that chose a walkway favoured the one leading to the box that had held prey.",
+    "why_it_matters": "The test separates seeing the prey from choosing a route. It offers a way to ask what information a tiny predator carries forward once its target is out of sight.",
+    "source_url": "https://doi.org/10.1002/jeab.189",
+    "source_name": "Journal of the Experimental Analysis of Behavior",
+    "slug": "jumping-spider-planned-detours",
+    "url": "research/jumping-spider-planned-detours/",
+    "has_body": true
+  },
+  {
+    "title": "When spiderlings stay with their mother",
+    "description": "A review of spider maternal care explores what can happen between hatching, leaving the family and breeding in a long-lived colony.",
+    "category": "Behaviour & cognition",
+    "posted_date": "25 December 2026",
+    "source_date": "31 October 2013",
+    "summary": "Eric C. Yip and Linda S. Rayor reviewed how spider mothers care for their young and how families live together. Care can mean guarding, carrying or feeding young. In subsocial spiders, the family association is temporary and the young disperse to breed independently.",
+    "why_it_matters": "Spotting a group of spiderlings is the easy part. If you follow the family as they grow, you can see what they share, how long they stay and when they leave.",
+    "source_url": "https://doi.org/10.1111/brv.12060",
+    "source_name": "Biological Reviews",
+    "slug": "spider-mothers-and-subsociality",
+    "url": "research/spider-mothers-and-subsociality/",
+    "has_body": true
+  },
+  {
+    "title": "Who joins a hunt in a spider colony?",
+    "description": "Researchers watched two social spiders over three days to see who came out to hunt and who came out again.",
+    "category": "Behaviour & cognition",
+    "posted_date": "25 December 2026",
+    "source_date": "19 November 2012",
+    "summary": "Individual Stegodyphus sarasinorum that joined an attack tended to join again in later trials. In Anelosimus eximius, participation was linked to life stage, with adult and subadult females turning up more often than juveniles.",
+    "why_it_matters": "Watch one feeding and you see who joined that time. Come back over a few days and you can start to see whether the same spiders keep turning up.",
+    "source_url": "https://doi.org/10.1111/jeb.12024",
+    "source_name": "Journal of Evolutionary Biology",
+    "slug": "task-sharing-in-social-spiders",
+    "url": "research/task-sharing-in-social-spiders/",
+    "has_body": true
+  },
+  {
+    "title": "How a spider’s hairy feet grip smooth surfaces",
+    "description": "A running crab spider can grip smooth resin better than some finely textured surfaces. The clues are right at the tips of its feet.",
+    "category": "Silk & biomaterials",
+    "posted_date": "25 December 2026",
+    "source_date": "1 January 2012",
+    "summary": "Jonas O. Wolff and Stanislav N. Gorb examined the adhesive foot pads of Philodromus dispar and measured how hard the spiders could pull on surfaces with different textures. Some finely roughened surfaces gave them much less grip than a smooth one.",
+    "why_it_matters": "A surface can feel smooth to us and be uneven at the scale that matters to the tips of a spider’s hairs.",
+    "source_url": "https://doi.org/10.1242/jeb.061507",
+    "source_name": "Journal of Experimental Biology",
+    "slug": "spider-foot-grip-surface-roughness",
+    "url": "research/spider-foot-grip-surface-roughness/",
+    "has_body": true
+  },
+  {
+    "title": "How burrowing wolf spiders dig with their fangs",
+    "description": "High-speed footage reveals how Geolycosa wolf spiders loosen soil, pack it and carry it out of their burrows.",
+    "category": "Behaviour & cognition",
+    "posted_date": "25 December 2026",
+    "source_date": "1 January 2011",
+    "summary": "A study of three Geolycosa species showed the spiders loosening soil with the backs of their fangs. They packed the loose soil into pellets, carried it to the entrance and either flung it with their front legs or added it to the rim.",
+    "why_it_matters": "The pile at a burrow entrance is the visible end of a whole sequence of work. High-speed footage lets us see which body parts do each job.",
+    "source_url": "https://doi.org/10.1673/031.011.0122",
+    "source_name": "Journal of Insect Science",
+    "slug": "geolycosa-wolf-spider-excavation",
+    "url": "research/geolycosa-wolf-spider-excavation/",
+    "has_body": true
+  },
+  {
+    "title": "How social spiders catch bigger prey together",
+    "description": "Bigger Anelosimus eximius colonies catch larger insects. How much food does that leave for each spider?",
+    "category": "Behaviour & cognition",
+    "posted_date": "25 December 2026",
+    "source_date": "8 August 2008",
+    "summary": "In Ecuador, larger Anelosimus eximius colonies caught bigger insects but fewer prey items per spider. Using prey sizes and capture counts, researchers estimated that colonies of intermediate size brought in the most prey mass per spider.",
+    "why_it_matters": "A big insect can be worth several small catches. How much food the spiders bring in depends on what they catch as well as how often they catch it.",
+    "source_url": "https://doi.org/10.1073/pnas.0710603105",
+    "source_name": "Proceedings of the National Academy of Sciences",
+    "slug": "social-spiders-cooperative-hunting",
+    "url": "research/social-spiders-cooperative-hunting/",
     "has_body": true
   }
 ]

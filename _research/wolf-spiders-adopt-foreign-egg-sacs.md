@@ -21,7 +21,7 @@ source_name: Scientific Reports
 
 <figure class="article-feature-photo">
   <img src="/assets/learn/archive/wolf-spider-with-young-panama.jpg" alt="Female wolf spider carrying a cluster of spiderlings on her abdomen on a tree trunk" width="1366" height="1366" loading="lazy" decoding="async">
-  <figcaption>I photographed this wolf spider carrying her spiderlings in Panama. I know she's a wolf spider, but I haven't identified her species.</figcaption>
+  <figcaption>I photographed this wolf spider carrying her spiderlings in Panama. I haven’t identified her species yet. <a href="/research/spider-mothers-and-subsociality/">More on how spiders care for their young</a>.</figcaption>
 </figure>
 
 <h2>Why it matters</h2>

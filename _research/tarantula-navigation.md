@@ -37,4 +37,6 @@ related_links:
 
 <p>Natural-history observations are valuable because they reveal behaviours worth testing under controlled conditions. Here, the strongest conclusion is not “tarantulas are secretly geniuses,” but that their navigation may be more adaptable than the usual fuzzy-robot stereotype allows.</p>
 
+<p>One way to test route choice is to give a spider two paths and see which one it takes after removing the target. That’s what researchers did in the <a href="/research/jumping-spider-planned-detours/">jumping spider detour experiment</a>.</p>
+
 <p>For keepers, the work is a good reason to observe how spiders use retreats, routes, and enclosure structure—without turning an interesting pattern into a claim the evidence cannot yet support.</p>

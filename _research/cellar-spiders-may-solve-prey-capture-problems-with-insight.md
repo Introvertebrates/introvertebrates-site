@@ -74,3 +74,5 @@ source_name: Behavioral Ecology and Sociobiology
 <p>
   The study therefore provides evidence consistent with insight, not proof that cellar spiders consciously planned their next move. Its strongest result is simpler and still fascinating: faced with the same general prey-capture problem, these spiders were not locked into one inflexible sequence.
 </p>
+
+<p>For more on how researchers test what a spider has learned or remembers, see <a href="/research/spider-cognition-review/">What do spiders learn and remember?</a></p>

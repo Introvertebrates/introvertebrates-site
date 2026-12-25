@@ -34,6 +34,11 @@ source_name: Pacific Conservation Biology
   Those figures describe estimated change in burrow abundance, not a census in which every spider was individually counted. Burrows are the practical sign researchers can survey for these hidden animals, and statistical models help account for what may be missed. That distinction matters, but it does not make the pattern reassuring: four independently restricted species all showed severe decline over the same 22-year interval.
 </p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/cataxia-burrow-and-range-loss.webp" alt="Comparison of survey estimates. Burrow abundance declined by more than 98 percent, and the area occupied by the four species declined by 49 to 67 percent." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>The surveys estimated losses of more than 98% in burrow abundance. The area occupied by each species shrank by about 49% to 67%. <a href="/assets/research/cataxia-burrow-and-range-loss.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>The youngest spiders are disappearing too</h2>
 
 <p>

@@ -36,6 +36,11 @@ source_name: Behavioral Ecology and Sociobiology
   Gathering was the most common solution and led to the highest proportion of flies being captured. The spiders also used suspension lines, their chelicerae and their hind legs to store or carry prey while working on another fly.
 </p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/cellar-spider-prey-solutions.webp" alt="Of 43 successful multi-prey solutions, cellar spiders gathered separately wrapped flies 26 times, left them in place 11 times, and bundled them in silk 6 times." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>Gathering individually wrapped flies was the most common response. These counts cover the successful multi-prey trials. <a href="/assets/research/cellar-spider-prey-solutions.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>No single routine took over</h2>
 
 <p>

@@ -22,6 +22,11 @@ related_links:
 
 <p>About 78.8% of the genome was identified as repetitive sequence. A large genome is not automatically a more complex organism; repeat expansion, chromosome history, gene duplication, and other evolutionary processes can all change genome size.</p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/aphonopelma-genome-repetitive-dna.webp" alt="Of the approximately 6.5 billion bases assembled for the tarantula, 78.8 percent were identified as repetitive sequence." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>The assembled genome was about 6.5 billion bases long. Roughly four-fifths of that sequence was identified as repetitive DNA. <a href="/assets/research/aphonopelma-genome-repetitive-dna.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>What the comparison suggests</h2>
 
 <p>The authors compared the new assembly with 20 published spider genomes from 15 families. Across that sample, mygalomorphs—tarantulas, many trapdoor spiders, and their relatives—generally had larger, more repeat-rich genomes than araneomorph spiders.</p>

@@ -33,6 +33,11 @@ source_name: Biology Letters
   The inheritance pattern was consistent with the somersault being controlled by a single X-linked genetic locus. The abdominal constriction did not follow the same pattern and appears to have a more complex genetic basis.
 </p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/redback-mating-cross-results.webp" alt="The redback-style mating somersault fit a single-locus X-linked pattern in the crosses. Abdominal constriction followed a more complex pattern." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>The crosses point to a single region on the X chromosome for the somersault. The abdominal constriction followed a different inheritance pattern. <a href="/assets/research/redback-mating-cross-results.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>What makes that interesting</h2>
 
 <p>

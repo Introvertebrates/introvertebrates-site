@@ -15,6 +15,11 @@ source_name: Zoological Journal of the Linnean Society
 
 <p>When those observations were mapped onto an evolutionary tree, maternal and paternal care did not follow identical routes. In the analysis, maternal care arose from ancestors without care, while paternal care could arise either from no care or from lineages in which maternal care was already present.</p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/harvestmen-parental-care-transitions.webp" alt="In the evolutionary analysis, maternal egg care arose from no care. Paternal care arose from either no care or maternal care. These routes are inferences from the study." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>These arrows show the inferred origins of care. The study found that male guarding could arise from no guarding or from lineages with maternal care. <a href="/assets/research/harvestmen-parental-care-transitions.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>Why that is interesting</h2>
 
 <p>Parental care is often discussed using birds and mammals, but arachnids offer very different ways to examine the same evolutionary problem. Harvestmen include species in which females guard eggs, species in which males do it, and species with no parental guarding at all.</p>

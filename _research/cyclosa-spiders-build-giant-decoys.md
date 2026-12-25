@@ -15,6 +15,11 @@ source_name: Ecology and Evolution
 
 <p>Some spiders sat within or near the construction and vibrated the web, causing the decoy to move. The result can look less like a pile of debris and more like a giant spider occupying the web.</p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/cyclosa-web-decoy-schematic.webp" alt="Schematic of an orb web with debris arranged in a large spider-like shape and a much smaller living spider near its centre." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>The large outline represents silk and gathered debris. The living spider is much smaller. The shape and size are schematic. <a href="/assets/research/cyclosa-web-decoy-schematic.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>What makes that interesting</h2>
 
 <p>Many <em>Cyclosa</em> decorate their webs, but these structures have a striking spider-like outline. They are a vivid example of an animal extending its apparent body into the environment using materials it gathers and arranges.</p>

@@ -81,6 +81,11 @@ related_links:
   Circadian control, state-dependent responsiveness and rebound are separate lines of evidence. Their agreement is what turns the case from “these spiders look as though they may have REM-like sleep” into a behavioural demonstration that they sleep in two stages.
 </p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/jumping-spider-sleep-evidence.webp" alt="Four findings in Portia fimbriata: a rest-activity rhythm persisted under constant conditions, quiet and REM-like stages alternated, responsiveness was reduced during REM-like periods, and sleep rebounded after disruption." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>Timing, repeated stages, responsiveness and rebound give four separate ways to test whether the resting behaviour qualifies as sleep. <a href="/assets/research/jumping-spider-sleep-evidence.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>REM-like does not mean human REM</h2>
 
 <p>

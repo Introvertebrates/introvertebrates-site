@@ -15,6 +15,11 @@ source_name: Zoosystematics and Evolution
 
 <p>The paper describes males and females and includes dietary observations. The spiders captured a varied assortment of urban arthropods, including ants, flies, mosquitoes, beetles, and prey considerably larger than themselves.</p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/pikelinia-wall-crevice-retreat.webp" alt="Schematic of a crevice-weaver sheltered in a narrow gap in a wall, with silk reaching onto the nearby surface." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>This schematic shows the kind of setting in which the researchers found <em>Pikelinia floydmuraria</em>, tucked into crevices in buildings. <a href="/assets/research/pikelinia-wall-crevice-retreat.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>What makes that interesting</h2>
 
 <p>The catchy name earned attention, but the ecology is the better story. Artificial lights and built structures may concentrate prey around the webs, allowing a tiny, easily overlooked predator to thrive alongside people.</p>

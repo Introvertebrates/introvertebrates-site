@@ -24,6 +24,11 @@ related_links:
 
 <p>The team reduced expression of the gene for tyrosine hydroxylase and tested the spiders with prey. In the lab, treated males took about 114 seconds on average to find prey, compared with about 71 seconds for controls. They also ate less early in the trial. The experiment gives researchers a way to connect a change in gene activity to something a spider actually does: finding and eating its next meal.</p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/wolf-spider-prey-search-time.webp" alt="Male control wolf spiders took about 71 seconds on average to find prey. Males with reduced tyrosine hydroxylase gene expression took about 114 seconds." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>The bars show group averages. Males with reduced activity of the tyrosine hydroxylase gene took longer to find prey in the lab. <a href="/assets/research/wolf-spider-prey-search-time.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>How much of this is down to the body clock?</h2>
 
 <p>The daily patterns suggest a link between the spider's internal clock and the chemistry involved in hunting. The experiment directly tested the role of the enzyme's gene. Establishing whether the clock controls that gene would take a direct test of the clock itself. A lab difference in search time also leaves an open question for rice fields: whether the time of day makes a meaningful difference to how many pests these spiders catch.</p>

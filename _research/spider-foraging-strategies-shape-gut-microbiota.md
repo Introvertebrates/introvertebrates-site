@@ -15,6 +15,11 @@ source_name: Communications Biology
 
 <p>Wandering and ambushing spiders showed higher microbial diversity in this dataset, while web-building spiders had the lowest diversity and the highest endosymbiont infection rates. Spiders collected closer together also tended to have more similar diversity levels.</p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/spider-hunting-styles-gut-diversity.webp" alt="In the sampled spiders, wandering and ambush hunters had higher gut-microbial diversity than web-builders. The comparison shows direction only." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>Wandering and ambush hunters had higher gut-microbe diversity in this survey. Hunting style, geography, lineage and other influences may overlap. <a href="/assets/research/spider-hunting-styles-gut-diversity.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>What the study does not prove</h2>
 
 <p>The correlations do not show that a particular hunting style directly causes a particular microbiome. Diet, habitat exposure, geography, host lineage, and chance can overlap. The authors found that stochastic processes were the main drivers of community assembly and explicitly limited the environmental conclusions to the sampled region.</p>

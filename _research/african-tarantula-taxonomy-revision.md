@@ -19,6 +19,11 @@ related_links:
 
 <p>The authors reviewed seven genera of eumenophorine tarantulas from Central and West Africa. Their work brings together several kinds of taxonomic change. They redescribed known species, revised which genera some species belong to, designated reference specimens from historical material and described four species new to science.</p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/african-tarantula-synonyms.webp" alt="Three historical names, Hysterocrates crassipes, Hysterocrates maximus and Hysterocrates robustus sulcifera, converge on the accepted name Hysterocrates gigas." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>The revision treats these three names as synonyms of <em>Hysterocrates gigas</em>. That lets readers connect old records to the accepted name. <a href="/assets/research/african-tarantula-synonyms.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>An old genus returns</h2>
 
 <p>The revision restores <em>Harpaxotheria</em> as a distinct genus. Three of the newly described species belong there: <em>H. cornucopia</em>, <em>H. flagella</em> and <em>H. styla</em>. The fourth is <em>Hysterocrates pococki</em>, described from both sexes. The authors also describe the female of <em>Hysterocrates celerierae</em> for the first time. Adding a description of the previously unknown sex gives future workers another way to recognize the species.</p>

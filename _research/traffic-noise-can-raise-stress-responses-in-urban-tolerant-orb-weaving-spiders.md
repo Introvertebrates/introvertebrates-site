@@ -15,6 +15,11 @@ source_name: Physiological Entomology
 
 <p>Jorō spiders with previous exposure to loud traffic showed the strongest heart-rate increase. Golden silk spiders responded differently, with changes more closely related to their baseline heart rate than to prior noise exposure.</p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/orb-weaver-traffic-noise-heart-responses.webp" alt="The Jorō response was associated with prior traffic exposure. In the golden silk spider, the response depended more on its starting heart rate." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>The strongest increase in Jorō spiders was seen in spiders previously exposed to loud traffic. The golden silk spiders’ change was more closely related to their starting heart rate. <a href="/assets/research/orb-weaver-traffic-noise-heart-responses.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>What makes that interesting</h2>
 
 <p>Presence alone can make a species look unaffected by an urban environment. Physiology can reveal subtler effects, but the scale matters: the cardiac responses here were mild compared with those caused by severe stress.</p>

@@ -15,6 +15,11 @@ source_name: Scientific Reports
 
 <p>Genome-wide diversity declined as urbanization increased. Urban populations were also more genetically differentiated from one another than rural populations, consistent with roads and built areas reducing movement and gene flow.</p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/lynx-spider-urban-genetic-patterns.webp" alt="As urbanization increased, genome-wide diversity declined, and urban populations differed more from each other. The study did not find fully separate genetic groups." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>The study found lower genetic diversity at more urban sites and greater genetic differences between urban populations. The symbols show the pattern schematically. <a href="/assets/research/lynx-spider-urban-genetic-patterns.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>A barrier, not complete isolation</h2>
 
 <p>Population-structure analyses did not separate the spiders into fully distinct genetic clusters, so dispersal has not stopped entirely. The result is therefore not “city spiders are a different species,” but evidence of rapid erosion and redistribution of genetic variation across a fragmented landscape.</p>

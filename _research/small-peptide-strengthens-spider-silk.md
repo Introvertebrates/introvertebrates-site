@@ -26,6 +26,11 @@ related_links:
 
 <p>In laboratory wet-spinning tests, the conserved peptide region increased beta-sheet content and improved the strength, extensibility, or toughness of the experimental fibres, depending on the mixture. These were manufactured fibres made with silkworm fibroin or spidroin-expressing silkworm material, not intact natural webs.</p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/spider-silk-peptide-wet-spinning.webp" alt="Researchers added the conserved core of SpiCE-DS8 to silk-protein mixtures and wet-spun experimental fibres. The additive increased beta-sheet ordering and improved some mechanical properties." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>These were lab-spun fibres. The researchers added the peptide’s conserved core to mixtures and measured how it changed the structure and properties of the fibres. <a href="/assets/research/spider-silk-peptide-wet-spinning.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>Why the distinction matters</h2>
 
 <p>The work complements research on the nanoscale packing of natural silk. It suggests that both fibre architecture and small accessory molecules can matter, while further work is needed to measure the peptide’s contribution inside living spiders and across other lineages.</p>

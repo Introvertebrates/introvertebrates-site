@@ -30,6 +30,11 @@ related_links:
   Spiders given useful red cues directed their attacks toward edible prey more accurately, consumed more palatable termites and tended to waste fewer attacks on bitter prey. During the following 60 days, these females also laid their first egg sac sooner.
 </p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/jumping-spider-useful-colour-cues.webp" alt="A treatment comparison. When red reliably indicated bitter prey, jumping spiders ate more edible prey and laid their first egg sac sooner. In the comparison treatment, colour did not identify edible prey." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>The researchers controlled whether red gave the spiders useful information. Females in the reliable-cue treatment ate more edible prey and laid their first egg sac sooner. <a href="/assets/research/jumping-spider-useful-colour-cues.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>Why it matters</h2>
 
 <p>

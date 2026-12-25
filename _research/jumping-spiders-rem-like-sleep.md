@@ -32,6 +32,11 @@ related_links:
   Researchers used that brief window to observe young <em>Evarcha arcuata</em> through the night. The spiders were not simply motionless. During otherwise quiet periods, their retinas moved in repeated bouts, often accompanied by twitching limbs, spinnerets or the abdomen and by a distinctive curling of the legs.
 </p>
 
+<figure class="article-feature-photo article-diagram">
+  <img src="/assets/research/jumping-spider-retinal-motion.webp" alt="Two schematics of a spiderling’s principal eye show the same lens fixed at the front and the retinal tube angled in a different direction behind it." width="1200" height="650" loading="lazy" decoding="async">
+  <figcaption>In young <em>Evarcha arcuata</em>, the translucent covering let the researchers see movements of the retinal tubes behind the fixed lenses. <a href="/assets/research/jumping-spider-retinal-motion.webp">View the full-size illustration</a>.</figcaption>
+</figure>
+
 <h2>Regular bouts through the night</h2>
 
 <p>

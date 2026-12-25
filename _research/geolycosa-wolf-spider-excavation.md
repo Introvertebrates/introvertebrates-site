@@ -25,7 +25,7 @@ related_links:
 
 <h2>What does the digging?</h2>
 
-<p>I filmed Siuzi, my <em>Theraphosa apophysis</em>, carrying soil out of her burrow. The clip shows what she does at the entrance. To see how she loosened the soil, you’d need a view from deeper in the burrow. Robert B. Suter, Gail E. Stratton and Patricia R. Miller followed the whole digging sequence in three wolf spider species, <em>Geolycosa fatifera</em>, <em>G. missouriensis</em> and <em>G. rogersi</em>.</p>
+<p>I filmed Siuzi, my <em>Theraphosa apophysis</em>, <a href="https://www.youtube.com/shorts/hlUmMUpgghw" target="_blank" rel="noopener noreferrer">carrying soil out of her burrow</a>. The clip shows what she does at the entrance. To see how she loosened the soil, you’d need a view from deeper in the burrow. Robert B. Suter, Gail E. Stratton and Patricia R. Miller followed the whole digging sequence in three wolf spider species, <em>Geolycosa fatifera</em>, <em>G. missouriensis</em> and <em>G. rogersi</em>.</p>
 
 <p>The wolf spiders braced their legs against the sides of the burrow and scraped soil with the <strong>outer curves of their paired fangs</strong>. Microscopy revealed wear in the same region. The front legs helped gather and pack loose soil into a pellet. The short appendages beside the mouth, called pedipalps, held the pellet against the chelicerae as the spider walked it to the entrance.</p>
 

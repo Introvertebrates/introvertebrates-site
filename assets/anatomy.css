@@ -938,7 +938,7 @@
   100% { opacity: 0; stroke-dashoffset: -60; }
 }
 
-.silk-schematic > p:last-child {
+.silk-schematic > p:last-of-type {
   margin: 12px 0 0;
   color: var(--anatomy-muted);
   font-size: 0.84rem;
@@ -1118,14 +1118,190 @@
   text-anchor: middle;
 }
 
-.side-cutaway-key,
 .side-cutaway-marker {
   display: none;
 }
 
+.side-cutaway[data-active-organ] svg [data-organ] {
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+
+.side-cutaway[data-active-organ]:not([data-active-organ="whole"]) svg > [data-organ]:not(.is-active) {
+  opacity: 0.22;
+}
+
+.side-cutaway[data-active-organ] svg > [data-organ].is-active {
+  filter: drop-shadow(0 0 5px currentColor);
+}
+
+.side-cutaway-callouts .is-active > path {
+  stroke-width: 2;
+  stroke-opacity: 1;
+}
+
+.side-cutaway-callouts .is-active .side-cutaway-label,
+.side-cutaway-callouts [data-organ]:hover .side-cutaway-label {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.side-cutaway-key:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 18px;
+}
+
+.side-cutaway-key button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 7px;
+  border: 1px solid var(--anatomy-line);
+  border-radius: 10px;
+  background: rgba(3, 11, 18, 0.65);
+  color: var(--anatomy-ink);
+  font: 560 0.92rem/1.35 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.side-cutaway-key button span {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--cutaway-color);
+  font-size: 0;
+}
+
+.side-cutaway-key button[aria-pressed="true"] {
+  border-color: var(--cutaway-color, var(--anatomy-teal));
+  color: var(--cutaway-color, var(--anatomy-teal));
+  background: #102532;
+}
+
+.side-cutaway-key button:focus-visible {
+  outline-offset: 1px;
+}
+
+@media (hover: hover) {
+  .side-cutaway-key button:hover {
+    border-color: var(--cutaway-color, var(--anatomy-teal));
+  }
+
+  .side-cutaway[data-active-organ] svg > [data-organ]:hover {
+    filter: drop-shadow(0 0 4px currentColor);
+  }
+}
+
+.side-cutaway-notes {
+  margin: 14px auto;
+  max-width: 69ch;
+  color: #bcd0d9;
+  line-height: 1.55;
+}
+
+.side-cutaway-notes strong {
+  display: block;
+  color: var(--cutaway-color, var(--anatomy-ink));
+  font-size: 1.12rem;
+}
+
+.side-cutaway-notes li::marker {
+  color: var(--cutaway-color);
+}
+
+.side-cutaway-notes a {
+  color: var(--anatomy-teal);
+  text-underline-offset: 3px;
+}
+
+.side-cutaway-notes a::before {
+  content: "▶ " / "YouTube Short. ";
+  font-size: 0.76em;
+}
+
+/* Keep the controls still when a longer reading replaces a shorter one. */
+.side-cutaway[data-active-organ] .side-cutaway-notes {
+  display: grid;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+}
+
+.side-cutaway[data-active-organ] .side-cutaway-notes li {
+  grid-area: 1 / 1;
+  visibility: hidden;
+  text-align: center;
+  text-wrap: pretty;
+}
+
+.side-cutaway[data-active-organ] .side-cutaway-notes li.is-active {
+  visibility: visible;
+}
+
+@media (max-width: 950px) {
+  .side-cutaway-key:not([hidden]) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .side-cutaway-label {
+    display: none;
+  }
+
+  .side-cutaway-marker {
+    display: inline;
+  }
+
+  .side-cutaway-marker circle:nth-child(2) {
+    fill: #0b1720;
+    stroke: currentColor;
+    stroke-width: 3;
+  }
+
+  .side-cutaway-marker text {
+    fill: currentColor;
+    font-size: 44px;
+    font-weight: 760;
+    text-anchor: middle;
+  }
+
+  .is-active > .side-cutaway-marker circle:nth-child(2) {
+    fill: currentColor;
+  }
+
+  .is-active > .side-cutaway-marker text {
+    fill: #030b12;
+  }
+
+  .side-cutaway-key button {
+    justify-content: start;
+    text-align: left;
+    font-size: 0.875rem;
+  }
+
+  .side-cutaway-key button span {
+    width: 1.45em;
+    height: auto;
+    background: none;
+    color: var(--cutaway-color);
+    font-size: 1em;
+    text-align: center;
+    font-weight: 760;
+  }
+
+  .side-cutaway-key button[data-organ="whole"] {
+    justify-content: center;
+  }
+}
+
 .side-cutaway figcaption {
   max-width: 70ch;
-  margin: 8px auto 0;
+  margin: 18px auto 0;
   color: var(--anatomy-muted);
   font-size: 0.84rem;
   line-height: 1.55;
@@ -1891,41 +2067,23 @@
     padding-inline: 10px;
   }
 
-  .side-cutaway-label {
-    display: none;
+  .side-cutaway {
+    padding: 15px 12px;
+    border-radius: 20px;
   }
 
-  .side-cutaway-marker {
-    display: inline;
+  .side-cutaway-key:not([hidden]) {
+    margin-top: 10px;
+    gap: 4px;
   }
 
-  .side-cutaway-marker circle {
-    fill: #0b1720;
-    stroke: currentColor;
-    stroke-width: 3;
+  .side-cutaway-key button {
+    gap: 4px;
+    padding-inline: 5px;
   }
 
-  .side-cutaway-marker text {
-    fill: currentColor;
-    font-size: 42px;
-    font-weight: 760;
-    text-anchor: middle;
-  }
-
-  .side-cutaway-key {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 5px 20px;
-    margin: 12px 0 16px;
-    padding-inline-start: 1.45em;
-    color: var(--anatomy-ink);
-    font-size: 0.84rem;
-    line-height: 1.5;
-  }
-
-  .side-cutaway-key li::marker {
-    color: var(--cutaway-color);
-    font-weight: 760;
+  .side-cutaway[data-active-organ] .side-cutaway-notes li {
+    text-align: left;
   }
 
   .side-cutaway figcaption {
@@ -2047,6 +2205,7 @@
   .lung-route,
   .lung-air-particles circle,
   .internal-system,
+  .side-cutaway[data-active-organ] svg [data-organ],
   .related-anatomy-grid > a {
     animation: none;
     transition: none;

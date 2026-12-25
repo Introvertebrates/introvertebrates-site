@@ -34,3 +34,5 @@ related_links:
 <h2>Texture depends on the scale you look at</h2>
 
 <p>The spiders got much of their grip back on some rougher surfaces. Look at how the flat tips sit in the drawing. Very fine bumps can leave less of each tip touching the resin. The researchers measured the pull of a whole spider, so this is their explanation for what might be happening at the individual tips.</p>
+
+<p>I’ve filmed a couple of my own spiders up close. Can you spot the tiny claws on <a href="https://www.youtube.com/shorts/yfMHXo_TlGc" target="_blank" rel="noopener noreferrer">Clara’s and Ruby’s feet</a>? Both are tarantulas, so you can compare their feet with the drawing of the running crab spider’s foot above.</p>

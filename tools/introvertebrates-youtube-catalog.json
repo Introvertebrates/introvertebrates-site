@@ -1,4 +1,12 @@
 {
+  "vIsGdrODQ8Y": {
+    "kind": "short",
+    "summary": "Watch the spinnerets at the back of a tarantula’s abdomen as it lays down silk."
+  },
+  "VLf5ceSdyA4": {
+    "kind": "short",
+    "summary": "Look closely at the roach. There’s a tiny assassin bug nymph feeding alongside the others."
+  },
   "XoLoRWyscwI": {
     "summary": "A look at spider longevity, from female tarantulas that can live for decades to Number 16, the Australian trapdoor spider recorded at 43 years old.",
     "kind": "short",
@@ -18,7 +26,7 @@
     "image_alt": "Thumbnail showing the wolf spider featured in the grooming Short"
   },
   "hlUmMUpgghw": {
-    "summary": "Siuzi steps out of her burrow carrying what looks like a clump of soil: a small observation of how a burrowing tarantula works on her home.",
+    "summary": "I filmed Siuzi carrying soil out of her burrow.",
     "kind": "short",
     "image": "/assets/media/youtube-hlUmMUpgghw.jpg",
     "image_alt": "Thumbnail showing Siuzi emerging from her burrow"
@@ -52,5 +60,15 @@
     "kind": "video",
     "image": "/assets/media/whats-next-video-thumbnail.jpg",
     "image_alt": "Introvertebrates video thumbnail reading What's next? with Erlend, a planted vivarium, the Introvertebrates Codex, and tarantulas"
+  },
+  "50SdhnTD8CE": {
+    "kind": "short"
+  },
+  "OITj4VbUqTE": {
+    "kind": "short"
+  },
+  "ZLVfP3GRFzE": {
+    "kind": "short",
+    "summary": "Watch my Chilobrachys fimbriatus strike at full speed and then in slow motion."
   }
 }

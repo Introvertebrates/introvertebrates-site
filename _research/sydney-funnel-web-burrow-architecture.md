@@ -63,6 +63,8 @@ social_image_alt: "Two cutaways show Sydney funnel-web burrows following sandsto
   Those explanations remain hypotheses. The researchers did not experimentally test whether anchored burrows are cooler, safer or more successful. What the casts demonstrate directly is that the spider does not merely dig beside the structure—the structure helps determine the burrow's architecture.
 </p>
 
+<p>A <a href="/research/desert-wolf-spider-burrow-climate/">separate experiment on desert wolf spiders</a> put sensors at the bottom of burrows to see how much closing the entrance changes the air down there.</p>
+
 <h2>Not every funnel-web builds an obvious funnel</h2>
 
 <p>

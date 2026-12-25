@@ -1338,6 +1338,7 @@
   const researchConnections = {
     "siuzi-theraphosa-apophysis": [
       { slug: "tarantula-navigation", title: "Tarantulas may navigate more flexibly than we assumed", note: "Field observations of wild tarantulas, not a navigation experiment involving Siuzi." },
+      { slug: "geolycosa-wolf-spider-excavation", title: "How burrowing wolf spiders dig with their fangs", note: "You can see Siuzi carrying soil in my clip. High-speed footage shows how burrowing wolf spiders loosen the soil before they carry it out." },
       { slug: "tarantulas-urticating-hairs-against-ants", title: "Tarantulas actively use urticating hairs against ants", note: "An experimental tarantula defence study, not evidence of Siuzi behaving this way." }
     ],
     "ruby-chromatopelma-cyaneopubescens": [

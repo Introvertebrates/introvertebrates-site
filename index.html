@@ -1,6 +1,6 @@
 ---
 ---
-{% assign latest_research = site.research | sort: "posted_date" | reverse | first %}
+{% assign latest_research = site.research | where_exp: "post", "post.guide_companion != true" | sort: "posted_date" | reverse | first %}
 {% assign latest_kryp_entries = site.kryp_weekly | sort: "date" | reverse %}
 {% assign latest_kryp = latest_kryp_entries | first %}
 {% assign homepage_updates = site.data.homepage_updates | sort: "date" | reverse %}

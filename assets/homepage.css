@@ -34,6 +34,17 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+:where(main) {
+  line-height: 1.65;
+}
+
+:where(main p, main li, main dd, main blockquote, main figcaption) :where(a[href]:not([class])) {
+  color: #8fdecf;
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.17em;
+}
+
 a,
 button {
   -webkit-tap-highlight-color: transparent;

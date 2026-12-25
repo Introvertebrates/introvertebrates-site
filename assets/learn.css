@@ -60,6 +60,14 @@
   line-height: 1.5;
 }
 
+:where(.learn-hero-copy, .anatomy-hero-copy) > p:not([class]) {
+  max-inline-size: 60ch;
+  margin: 16px 0 0;
+  color: #cbd9e2;
+  font-size: clamp(1.0625rem, 1.4vw, 1.1875rem);
+  line-height: 1.65;
+}
+
 .learn-actions {
   display: flex;
   flex-wrap: wrap;

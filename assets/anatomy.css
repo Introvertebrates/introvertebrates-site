@@ -1219,7 +1219,7 @@
   text-underline-offset: 3px;
 }
 
-.side-cutaway-notes a::before {
+.side-cutaway-notes a[href^="https://www.youtube.com/shorts/"]::before {
   content: "▶ " / "YouTube Short. ";
   font-size: 0.76em;
 }

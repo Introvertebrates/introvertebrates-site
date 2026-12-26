@@ -15,6 +15,29 @@ the catalog never adds an unpublished video. Editorial announcements remain in
 `_data/homepage_updates.yml`. Precise species-profile associations still require
 editorial review and are not guessed from upload titles.
 
+## English video library
+
+The English library at `/videos.html` uses the same public feed. Jekyll renders
+each upload once, including links from profiles and guides that predate the
+feed. Without JavaScript the entire list is visible. For a new upload, the
+feed provides the title, link and date. An unclassified upload appears under
+All until its format is reviewed. Add a Short to the channel catalog as usual.
+For a confirmed longer video set `kind` to `video` in its library note.
+
+In `_data/video_library.json`, `notes` enriches videos by ID with a short
+display title, description, topics, groups, local cover photo, relevant animal
+profiles and an optional guide link. A note alone cannot add a video. Keep
+profile keys specific to the animal or species covered, even when a general
+video appears as related viewing on a profile.
+
+Reserve `archive` for previously published links outside the feed. Each needs
+the matching public profile or guide as its source. Only add a date when
+verified. If retiring a historic link, remove it from both the source and
+this list. Never import a schedule or add upcoming uploads to the archive.
+Run `node --test tools/video-library.test.mjs` after edits.
+
+## Norwegian films
+
 The website's home section, film library, Norwegian Siuzi profile and English
 species profiles share `assets/data/kryp-youtube.json`. New videos must first
 appear in the public feed, with a publication time in the past. The curated

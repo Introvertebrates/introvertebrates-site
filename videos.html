@@ -1,0 +1,151 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarantula, Spider and Insect Videos &amp; Shorts | Introvertebrates</title>
+  <meta name="description" content="Watch Helle open her trapdoor, Siuzi carry soil and my assassin bugs share a meal. Search my YouTube videos and Shorts by animal, species or behaviour.">
+  <meta name="robots" content="max-image-preview:large">
+  <link rel="canonical" href="https://introvertebrates.com/videos.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Introvertebrates">
+  <meta property="og:url" content="https://introvertebrates.com/videos.html">
+  <meta property="og:title" content="Videos &amp; Shorts | Introvertebrates">
+  <meta property="og:description" content="How does Helle open her trapdoor? Find my close-ups, feeding clips and enclosure builds by animal or topic.">
+  <meta property="og:image" content="https://introvertebrates.com/assets/collection/helle-idiothele-mira.jpg">
+  <meta property="og:image:alt" content="Close-up of Helle, my Idiothele mira tarantula">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#040a12">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"CollectionPage","name":"Videos & Shorts","url":"https://introvertebrates.com/videos.html","description":"Introvertebrates videos and Shorts about spiders, insects and other animals in my care.","isPartOf":{"@type":"WebSite","name":"Introvertebrates","url":"https://introvertebrates.com/"}}
+  </script>
+  <link rel="stylesheet" href="assets/homepage.css">
+  <link rel="stylesheet" href="assets/videos.css">
+  <script src="assets/videos.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#browse">Skip to videos</a>
+<header class="site-header">
+  <div class="header-inner shell">
+    <a class="brand" href="index.html" aria-label="Introvertebrates home"><img src="Only spider.png" alt="" width="500" height="500"><span>Introvertebrates</span></a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="collection.html">Collection</a><a href="learn.html">Learn</a><a href="conservation.html">Conservation</a><a href="research.html">Research</a><a href="community.html">Community</a><a href="kryp-og-krabater.html" aria-label="Kryp &amp; Krabater">Kryp</a>
+    </nav>
+  </div>
+</header>
+{% assign library = site.data.video_library %}
+{% assign videos = library.archive %}
+{% if site.data.youtube_videos.channelId == 'UCrp8P3zfV0TC9FiGnvEbgkg' %}
+  {% assign videos = site.data.youtube_videos.items | concat: library.archive %}
+{% endif %}
+<main class="shell films" id="main-content">
+  <header class="film-intro">
+    <div>
+      <p class="eyebrow">Introvertebrates on YouTube</p>
+      <h1>Videos &amp; Shorts.</h1>
+      <p>I can spend quite a bit of time filming a hole in the ground. In my defence, every now and then Helle opens it.</p>
+      <a class="film-channel" href="https://www.youtube.com/@Introvertebrates" target="_blank" rel="noopener noreferrer">Visit my YouTube channel <span aria-hidden="true">↗</span></a>
+    </div>
+    <a class="film-cover" href="species/helle-idiothele-mira.html#collection-record">
+      <img src="assets/collection/helle-idiothele-mira.jpg" width="1280" height="720" alt="Helle with her front legs against the glass, showing the markings on her carapace" fetchpriority="high">
+      <span>Meet Helle <i>Idiothele mira</i> <b aria-hidden="true">→</b></span>
+    </a>
+  </header>
+  <section id="browse" aria-label="Video library" tabindex="-1">
+    <form role="search" aria-label="Find a video" id="video-filters" hidden>
+      <div class="film-fields">
+        <label for="video-search">Search my videos
+          <input id="video-search" name="q" type="search" placeholder="Siuzi, balfouri or slow motion" maxlength="100" spellcheck="false" autocomplete="off" enterkeyhint="search" aria-controls="video-list">
+        </label>
+        <label for="video-animal">Animal
+          <select id="video-animal" name="animal" aria-controls="video-list">
+            <option value="">All animals</option>
+            <optgroup label="Groups">
+              {% for group in library.groups %}<option value="{{ group[0] }}">{{ group[1] | escape }}</option>{% endfor %}
+            </optgroup>
+            <optgroup label="From the collection">
+              {% for profile in library.profiles %}<option value="{{ profile[0] }}">{{ profile[1].name | escape }}</option>{% endfor %}
+            </optgroup>
+          </select>
+        </label>
+        <label for="video-topic">Topic
+          <select id="video-topic" name="topic" aria-controls="video-list">
+            <option value="">All topics</option>
+            {% for topic in library.topics %}<option value="{{ topic[0] }}">{{ topic[1] | escape }}</option>{% endfor %}
+          </select>
+        </label>
+      </div>
+      <div class="film-options">
+        <div class="film-formats" role="group" aria-label="Format">
+          <button type="button" data-format="" aria-pressed="true">All</button>
+          <button type="button" data-format="short" aria-pressed="false">Shorts</button>
+          <button type="button" data-format="video" aria-pressed="false">Longer videos</button>
+        </div>
+        <button type="reset" class="film-reset" hidden>Clear filters</button>
+      </div>
+    </form>
+    <div class="film-tally">
+      <h2><span id="video-count" role="status" aria-atomic="true">My videos on YouTube</span></h2>
+      <span>Videos open on YouTube <span aria-hidden="true">↗</span></span>
+    </div>
+    <div id="video-empty" hidden>
+      <p>No videos match those filters. Try a species name or a broader topic.</p>
+      <button form="video-filters" type="reset" class="home-button home-button-primary">Show all videos</button>
+    </div>
+    <div id="video-list">
+      {% assign seen = '|' %}
+      {% for video in videos %}
+        {% assign token = video.id | prepend: '|' | append: '|' %}
+        {% if seen contains token %}{% continue %}{% endif %}
+        {% assign seen = seen | append: video.id | append: '|' %}
+        {% assign note = library.notes[video.id] %}
+        {% assign title = note.title | default: video.title %}
+        {% assign summary = note.summary | default: video.summary %}
+        {% assign format = note.kind | default: 'upload' %}
+        {% if video.source or video.kind == 'short' %}{% assign format = video.kind %}{% endif %}
+        {% assign route = 'watch?v=' %}
+        {% if format == 'short' %}{% assign route = 'shorts/' %}{% endif %}
+        {% capture terms %}{{ video.title }} {{ note.keywords }}
+          {% for tag in note.topics %} {{ library.topics[tag] }} {% endfor %}
+          {% for key in note.animals %}{% assign animal = library.profiles[key] %} {{ animal.name }} {{ animal.species }} {{ animal.common }} {% endfor %}
+        {% endcapture %}
+        <article id="clip-{{ video.id }}" class="film" data-kind="{{ format }}" data-animals="{{ note.animals | join: ' ' }} {{ note.groups | join: ' ' }}" data-topics="{{ note.topics | join: ' ' }}" data-search="{{ terms | strip_newlines | strip | escape }}">
+          <a class="film-watch" href="https://www.youtube.com/{{ route }}{{ video.id }}" target="_blank" rel="noopener noreferrer">
+            <div class="film-media{% unless note.image %} film-placeholder{% endunless %}">
+              {% if note.image %}<img src="{{ note.image | escape }}" alt="" width="640" height="360" loading="lazy" decoding="async">{% endif %}
+              <span class="film-play" aria-hidden="true"></span>
+              <span class="film-badge">{% case format %}{% when 'short' %}Short{% when 'video' %}Longer video{% else %}YouTube{% endcase %}</span>
+            </div>
+            <div class="film-copy">
+              <h3>{{ title | escape }}</h3>
+              {% if summary != empty %}<p>{{ summary | escape }}</p>{% endif %}
+            </div>
+            <div class="film-action"><span>Watch on YouTube <span aria-hidden="true">↗</span></span>
+              {% if video.date_label %}<time datetime="{{ video.published }}">{{ video.date_label | escape }}</time>
+              {% elsif video.published %}<time datetime="{{ video.published }}">{{ video.published | date: "%-d %B %Y" }}</time>{% endif %}
+            </div>
+          </a>
+          {% if note.animals or note.guide %}
+            <div class="film-links">
+              {% for key in note.animals %}{% assign animal = library.profiles[key] %}
+                <a href="{{ animal.url }}"><span class="film-sr">Profile of </span>{% if animal.name == animal.species %}<i>{{ animal.name | escape }}</i>{% else %}{{ animal.name | escape }}{% endif %} <span aria-hidden="true">→</span></a>
+              {% endfor %}
+              {% if note.guide %}<a href="{{ note.guide.url }}">{{ note.guide.label | escape }} <span aria-hidden="true">→</span></a>{% endif %}
+            </div>
+          {% endif %}
+        </article>
+      {% endfor %}
+    </div>
+    <div class="film-end">
+      <button id="more-videos" type="button" class="home-button home-button-primary" aria-controls="video-list" hidden>Show more videos</button>
+      <a href="#browse">Back to the top <span aria-hidden="true">↑</span></a>
+    </div>
+  </section>
+  <p class="film-note">Looking for my Norwegian videos for children? <a href="kryp-filmer.html" lang="no">Kryp &amp; Krabater →</a></p>
+</main>
+<footer class="site-footer"><div class="footer-inner shell"><span>© 2026 Introvertebrates</span><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="collection.html">Collection</a><a href="learn.html">Learn</a><a href="research.html">Research</a><a href="updates.html">Latest updates</a><a href="image-use.html">Photos &amp; video</a><a href="mailto:erlend@introvertebrates.com">Contact</a></nav></div></footer>
+<script src="assets/analytics.js" defer></script>
+</body>
+</html>

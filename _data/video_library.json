@@ -1,0 +1,1102 @@
+{
+  "topics": {
+    "feeding": "Hunting & feeding",
+    "silk": "Silk & webs",
+    "burrows": "Burrows & trapdoors",
+    "anatomy": "Anatomy & senses",
+    "behaviour": "Behaviour",
+    "enclosures": "Builds & rehousing",
+    "care": "Care & life cycles",
+    "animals": "Meet the animals",
+    "channel": "Channel & Codex"
+  },
+  "groups": {
+    "spiders": "Spiders",
+    "tarantulas": "Tarantulas",
+    "insects": "Insects",
+    "turtles": "Turtles"
+  },
+  "profiles": {
+    "assassin-bugs": {
+      "name": "Assassin bugs",
+      "species": "Psyttala horrida",
+      "common": "Assassin bugs",
+      "url": "species/psyttala-horrida.html"
+    },
+    "belinda": {
+      "name": "Belinda",
+      "species": "Monocentropus balfouri",
+      "common": "Socotra Island blue tarantula",
+      "url": "species/belinda-monocentropus-balfouri.html"
+    },
+    "bella": {
+      "name": "Bella",
+      "species": "Monocentropus balfouri",
+      "common": "Socotra Island blue tarantula",
+      "url": "species/bella-monocentropus-balfouri.html"
+    },
+    "chilobrachys-fimbriatus": {
+      "name": "Chilobrachys fimbriatus",
+      "species": "Chilobrachys fimbriatus",
+      "common": "Indian violet tarantula",
+      "url": "species/chilobrachys-fimbriatus.html"
+    },
+    "chilobrachys-kaeng-krachan": {
+      "name": "Chilobrachys sp. “Kaeng Krachan”",
+      "species": "Chilobrachys sp. “Kaeng Krachan”",
+      "common": "Tarantula",
+      "url": "species/chilobrachys-kaeng-krachan.html"
+    },
+    "clara": {
+      "name": "Clara",
+      "species": "Psalmopoeus irminia",
+      "common": "Venezuelan suntiger",
+      "url": "species/clara-psalmopoeus-irminia.html"
+    },
+    "elvira": {
+      "name": "Elvira",
+      "species": "Chilobrachys natanicharum",
+      "common": "Electric blue tarantula",
+      "url": "species/elvira-chilobrachys-natanicharum.html"
+    },
+    "gunnar": {
+      "name": "Gunnar",
+      "species": "Ceratogyrus darlingi",
+      "common": "Rear-horned baboon spider",
+      "url": "species/ceratogyrus-darlingi.html"
+    },
+    "helle": {
+      "name": "Helle",
+      "species": "Idiothele mira",
+      "common": "Blue-foot baboon tarantula",
+      "url": "species/helle-idiothele-mira.html"
+    },
+    "lasiodora-klugi": {
+      "name": "Lasiodora klugi",
+      "species": "Lasiodora klugi",
+      "common": "Bahia scarlet tarantula",
+      "url": "species/lasiodora-klugi.html"
+    },
+    "linothele-fallax": {
+      "name": "Linothele fallax",
+      "species": "Linothele fallax",
+      "common": "Tiger curtain-web spider",
+      "url": "species/linothele-fallax.html"
+    },
+    "morgana": {
+      "name": "Morgana",
+      "species": "Ephebopus murinus",
+      "common": "Skeleton tarantula",
+      "url": "species/morgana-ephebopus-murinus.html"
+    },
+    "orion": {
+      "name": "Orion",
+      "species": "Omothymus violaceopes",
+      "common": "Singapore blue tarantula",
+      "url": "species/omothymus-violaceopes.html"
+    },
+    "ruby": {
+      "name": "Ruby",
+      "species": "Chromatopelma cyaneopubescens",
+      "common": "Greenbottle blue tarantula",
+      "url": "species/ruby-chromatopelma-cyaneopubescens.html"
+    },
+    "runa": {
+      "name": "Runa",
+      "species": "Grammostola pulchripes",
+      "common": "Chaco golden-knee tarantula",
+      "url": "species/grammostola-pulchripes.html"
+    },
+    "sabrina": {
+      "name": "Sabrina",
+      "species": "Brachypelma hamorii",
+      "common": "Mexican red-knee tarantula",
+      "url": "species/sabrina-brachypelma-hamorii.html"
+    },
+    "siuzi": {
+      "name": "Siuzi",
+      "species": "Theraphosa apophysis",
+      "common": "Pinkfoot Goliath birdeater",
+      "url": "species/siuzi-theraphosa-apophysis.html"
+    },
+    "sonja": {
+      "name": "Sonja",
+      "species": "Mauremys reevesii",
+      "common": "Reeves’s turtle",
+      "url": "species/sonja-mauremys-reevesii.html"
+    },
+    "sun-beetles": {
+      "name": "Sun beetles",
+      "species": "Pachnoda marginata",
+      "common": "Sun beetles",
+      "url": "species/pachnoda-marginata.html"
+    }
+  },
+  "archive": [
+    {
+      "id": "2UgmTqdbPwI",
+      "kind": "video",
+      "source": "species/sonja-mauremys-reevesii.html",
+      "published": "2025-12-18"
+    },
+    {
+      "id": "h-SCQ6Xon2A",
+      "kind": "short",
+      "source": "species/psyttala-horrida.html",
+      "published": "2025-12-14"
+    },
+    {
+      "id": "yfMHXo_TlGc",
+      "kind": "short",
+      "source": "species/clara-psalmopoeus-irminia.html",
+      "published": "2025-12-07"
+    },
+    {
+      "id": "BsemPEq5f2Y",
+      "kind": "video",
+      "source": "species/acanthoscurria-geniculata.html"
+    },
+    {
+      "id": "ghR2QufL78U",
+      "kind": "video",
+      "source": "species/belinda-monocentropus-balfouri.html"
+    },
+    {
+      "id": "fjac-dh_wAQ",
+      "kind": "short",
+      "source": "species/bella-monocentropus-balfouri.html"
+    },
+    {
+      "id": "WvyBlNpTxQI",
+      "kind": "video",
+      "source": "species/ceratogyrus-darlingi.html"
+    },
+    {
+      "id": "-axko1BGf0s",
+      "kind": "video",
+      "source": "species/chilobrachys-kaeng-krachan.html"
+    },
+    {
+      "id": "F8HVJVy4PdE",
+      "kind": "video",
+      "source": "species/clara-psalmopoeus-irminia.html"
+    },
+    {
+      "id": "V_QQOjU2T28",
+      "kind": "video",
+      "source": "species/elvira-chilobrachys-natanicharum.html"
+    },
+    {
+      "id": "Uveo9KLDKro",
+      "kind": "video",
+      "source": "species/grammostola-pulchripes.html"
+    },
+    {
+      "id": "6yuCc4-XAwU",
+      "kind": "short",
+      "source": "species/linothele-fallax.html"
+    },
+    {
+      "id": "UPEjF670oIA",
+      "kind": "video",
+      "source": "species/omothymus-violaceopes.html"
+    },
+    {
+      "id": "o7Ja1Ro3jDo",
+      "kind": "video",
+      "source": "species/pachnoda-marginata.html"
+    },
+    {
+      "id": "sr930b5ycrg",
+      "kind": "video",
+      "source": "species/psyttala-horrida.html"
+    },
+    {
+      "id": "SYVBvfz9fh8",
+      "kind": "short",
+      "source": "species/ruby-chromatopelma-cyaneopubescens.html"
+    },
+    {
+      "id": "IXY2w7nUmoA",
+      "kind": "short",
+      "source": "species/sabrina-brachypelma-hamorii.html"
+    },
+    {
+      "id": "lEVuJhaAlNY",
+      "kind": "video",
+      "source": "species/sonja-mauremys-reevesii.html"
+    },
+    {
+      "id": "R5oV8I6PyuU",
+      "kind": "short",
+      "source": "learn.html"
+    },
+    {
+      "id": "kiWHQJeJaBc",
+      "kind": "short",
+      "source": "learn.html"
+    },
+    {
+      "id": "KwdpiGIfqQA",
+      "kind": "short",
+      "source": "learn.html"
+    },
+    {
+      "id": "nKWWqV85Vbg",
+      "kind": "short",
+      "source": "spider-anatomy.html"
+    },
+    {
+      "id": "-e5hNmUrtLE",
+      "kind": "short",
+      "source": "spider-anatomy.html"
+    },
+    {
+      "id": "jC8Iv5vZF2I",
+      "kind": "short",
+      "source": "spider-anatomy.html"
+    },
+    {
+      "id": "cOVykbQTANw",
+      "kind": "short",
+      "source": "spider-anatomy.html"
+    },
+    {
+      "id": "uYOaXhuCcKI",
+      "kind": "short",
+      "source": "spider-anatomy.html"
+    },
+    {
+      "id": "HDKe-BpfQZ4",
+      "kind": "short",
+      "source": "spider-anatomy.html"
+    },
+    {
+      "id": "9JT_HjQs2tY",
+      "kind": "short",
+      "source": "spider-anatomy.html"
+    },
+    {
+      "id": "_VKffaqS8dU",
+      "kind": "short",
+      "source": "spider-anatomy.html"
+    },
+    {
+      "id": "DApW84e-apY",
+      "kind": "short",
+      "source": "spider-behaviour.html"
+    }
+  ],
+  "notes": {
+    "vIsGdrODQ8Y": {
+      "title": "How do tarantulas spin silk?",
+      "summary": "I filmed the spinnerets at the back of the abdomen as the tarantula laid down silk.",
+      "topics": [
+        "silk",
+        "anatomy",
+        "behaviour"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "keywords": "spinning webs webbing",
+      "image": "assets/anatomy/silk-webbing-kaeng-krachan.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#silk",
+        "label": "Spinnerets & silk"
+      }
+    },
+    "VLf5ceSdyA4": {
+      "title": "Even assassins can share",
+      "summary": "That tiny nymph is feeding on the same roach as the other assassin bugs. Quite the size difference!",
+      "topics": [
+        "feeding",
+        "behaviour"
+      ],
+      "groups": [
+        "insects"
+      ],
+      "animals": [
+        "assassin-bugs"
+      ],
+      "keywords": "nymphs sharing cockroach communal",
+      "image": "assets/species/psyttala-horrida/psyttala-nymph.jpg"
+    },
+    "XoLoRWyscwI": {
+      "title": "How long can a spider live?",
+      "summary": "I had to include Number 16 in this one. She was a trapdoor spider in Australia and lived to the age of 43.",
+      "topics": [
+        "care"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "keywords": "lifespan longevity age years trap door",
+      "image": "assets/media/youtube-XoLoRWyscwI.jpg",
+      "guide": {
+        "url": "spider-facts.html#more-facts-title",
+        "label": "Spider facts"
+      }
+    },
+    "kc8b3SVuTds": {
+      "title": "Why does a spider need muscles if it uses hydraulics?",
+      "summary": "I used footage of Siuzi walking to explain how muscles and fluid pressure work together in her legs.",
+      "topics": [
+        "anatomy",
+        "behaviour"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "siuzi"
+      ],
+      "keywords": "movement haemolymph blood joints",
+      "image": "assets/media/youtube-kc8b3SVuTds.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#legs",
+        "label": "How spider legs work"
+      }
+    },
+    "meypxfefYzM": {
+      "title": "How a wolf spider cleans its legs",
+      "summary": "The wolf spider I filmed here draws a leg up to its mouthparts to clean it.",
+      "topics": [
+        "behaviour"
+      ],
+      "groups": [
+        "spiders"
+      ],
+      "keywords": "grooming cleaning wolf spiders",
+      "image": "assets/learn/behaviour/wolf-spider-grooming-frame.webp",
+      "guide": {
+        "url": "spider-behaviour.html#grooming",
+        "label": "Grooming"
+      }
+    },
+    "hlUmMUpgghw": {
+      "title": "What’s Siuzi carrying in her mouth?",
+      "summary": "I filmed Siuzi carrying soil out of her burrow.",
+      "topics": [
+        "burrows",
+        "behaviour"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "siuzi"
+      ],
+      "keywords": "digging excavating excavation dirt substrate burrowing",
+      "image": "assets/learn/behaviour/siuzi-carrying-soil.webp",
+      "guide": {
+        "url": "spider-behaviour.html#burrowing",
+        "label": "Burrowing"
+      }
+    },
+    "HsXclIsdbiE": {
+      "title": "Tarantulas drink their dinner",
+      "summary": "My Chilobrachys sp. “Kaeng Krachan” catches a dubia roach in slow motion. Getting it down is a different matter.",
+      "topics": [
+        "feeding",
+        "behaviour",
+        "anatomy"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "chilobrachys-kaeng-krachan"
+      ],
+      "keywords": "digestion liquid meal strike prey eating",
+      "image": "assets/media/youtube-HsXclIsdbiE.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#tarantula-cutaway",
+        "label": "Inside a tarantula"
+      }
+    },
+    "93NbTdoMkYI": {
+      "title": "A spider’s web as an alarm system",
+      "summary": "I slowed down the footage of my Linothele fallax catching a roach on its web.",
+      "topics": [
+        "silk",
+        "behaviour",
+        "feeding",
+        "anatomy"
+      ],
+      "groups": [
+        "spiders"
+      ],
+      "animals": [
+        "linothele-fallax"
+      ],
+      "keywords": "webbing slow motion vibrations sensing strike prey",
+      "image": "assets/collection/linothele-fallax.jpg",
+      "guide": {
+        "url": "spider-behaviour.html#senses",
+        "label": "Sensing vibrations"
+      }
+    },
+    "OSbbMSWjZMU": {
+      "title": "Helle has a trapdoor",
+      "summary": "The entrance to Helle’s burrow is surprisingly easy to miss. Until she opens it, of course.",
+      "topics": [
+        "burrows",
+        "behaviour",
+        "silk"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "helle"
+      ],
+      "keywords": "trap door lid hiding blue feet",
+      "image": "assets/research/helle-idiothele-mira-trapdoor.jpg",
+      "guide": {
+        "url": "spider-behaviour.html#silk",
+        "label": "Silk & retreats"
+      }
+    },
+    "50SdhnTD8CE": {
+      "title": "Testing Introvertebrates Codex",
+      "summary": "I asked for help testing the app I’ve been working on to keep track of my animals.",
+      "topics": [
+        "channel"
+      ],
+      "groups": [],
+      "keywords": "beta testing app records",
+      "image": "assets/media/codex-beta-poster.jpg",
+      "guide": {
+        "url": "index.html#codex",
+        "label": "Introvertebrates Codex"
+      }
+    },
+    "QEOpwJFTqX0": {
+      "title": "Three new tarantulas",
+      "summary": "Helle, Morgana and my Lasiodora klugi all joined the collection at the same time.",
+      "topics": [
+        "animals"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "helle",
+        "lasiodora-klugi",
+        "morgana"
+      ],
+      "keywords": "new arrivals introductions",
+      "image": "assets/collection/lasiodora-klugi-portrait-2026.jpg"
+    },
+    "b17sor4XiPE": {
+      "title": "A new house and a new animal room",
+      "summary": "Quite a bit had happened since my last video. I caught up on the move, Siuzi and Codex while building a paludarium.",
+      "topics": [
+        "channel",
+        "enclosures"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "siuzi"
+      ],
+      "keywords": "vivarium update",
+      "image": "assets/media/whats-next-video-thumbnail.jpg",
+      "guide": {
+        "url": "index.html#codex",
+        "label": "Introvertebrates Codex"
+      },
+      "kind": "video"
+    },
+    "OITj4VbUqTE": {
+      "title": "Moving Siuzi into her new home",
+      "summary": "Rehousing a rather large Theraphosa apophysis. Or Siuzi, as you might know her.",
+      "topics": [
+        "enclosures",
+        "care"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "siuzi"
+      ],
+      "keywords": "moving transfer giant",
+      "image": "assets/species/siuzi-theraphosa-apophysis/siuzi-habitat.jpg"
+    },
+    "f3f4iNm1e7k": {
+      "title": "When I found mould on Siuzi",
+      "summary": "I went through what I noticed on Siuzi and how things developed in her case.",
+      "topics": [
+        "care"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "siuzi"
+      ],
+      "keywords": "mold fungus fungal growth health",
+      "image": "assets/species/siuzi-theraphosa-apophysis/siuzi-face.jpg",
+      "guide": {
+        "url": "spider-health.html#vet-notes",
+        "label": "Keeping health records"
+      },
+      "kind": "video"
+    },
+    "ZLVfP3GRFzE": {
+      "title": "One strike at two speeds",
+      "summary": "My Chilobrachys fimbriatus catching prey at normal speed, then the same strike in slow motion.",
+      "topics": [
+        "feeding",
+        "behaviour"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "chilobrachys-fimbriatus"
+      ],
+      "keywords": "eating slowmo attack",
+      "image": "assets/species/chilobrachys-fimbriatus/fimbriatus-detail.jpg",
+      "guide": {
+        "url": "learn.html#path-hunting",
+        "label": "How spiders hunt"
+      }
+    },
+    "iPIhIsNKUaY": {
+      "title": "Rehousing my Chilobrachys fimbriatus",
+      "summary": "This time it’s my Indian violet tarantula moving into a new enclosure.",
+      "topics": [
+        "enclosures",
+        "care"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "chilobrachys-fimbriatus"
+      ],
+      "keywords": "moving house transfer",
+      "image": "assets/species/chilobrachys-fimbriatus/fimbriatus-retreat.jpg",
+      "kind": "video"
+    },
+    "BsemPEq5f2Y": {
+      "title": "Why I think tarantulas make great pets",
+      "summary": "Of all the animals I could keep, why on earth would I choose tarantulas?",
+      "topics": [
+        "care"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "keywords": "keeping husbandry beginners",
+      "image": "assets/collection/alma-acanthoscurria-geniculata.jpg",
+      "guide": {
+        "url": "collection.html",
+        "label": "My collection"
+      }
+    },
+    "ghR2QufL78U": {
+      "title": "Building Belinda’s vivarium",
+      "summary": "There’s quite a bit to consider before Belinda can move in. This is how I put her enclosure together and why.",
+      "topics": [
+        "enclosures",
+        "care"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "belinda"
+      ],
+      "keywords": "setup habitat science substrate build",
+      "image": "assets/collection/belinda-monocentropus-balfouri.jpg"
+    },
+    "fjac-dh_wAQ": {
+      "title": "Meet Bella",
+      "summary": "Bella is one of my two Monocentropus balfouri. I have a soft spot for that combination of blue and cream.",
+      "topics": [
+        "animals"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "bella"
+      ],
+      "keywords": "blue cream colours",
+      "image": "assets/species/bella-monocentropus-balfouri/bella-close.jpg"
+    },
+    "WvyBlNpTxQI": {
+      "title": "Meet Gunnar",
+      "summary": "Gunnar is my Ceratogyrus darlingi. The common name makes quite a bit of sense once you’ve seen the horn on his carapace.",
+      "topics": [
+        "animals",
+        "anatomy"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "gunnar"
+      ],
+      "keywords": "horned baboon",
+      "image": "assets/species/ceratogyrus-darlingi/darlingi-overhead.jpg"
+    },
+    "-axko1BGf0s": {
+      "title": "Building a jungle paludarium",
+      "summary": "I built this enclosure for my Chilobrachys sp. “Kaeng Krachan”.",
+      "topics": [
+        "enclosures",
+        "care"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "chilobrachys-kaeng-krachan"
+      ],
+      "keywords": "setup water habitat build",
+      "image": "assets/species/chilobrachys-kaeng-krachan/kaeng-paludarium.jpg"
+    },
+    "yfMHXo_TlGc": {
+      "title": "Tarantulas have retractable claws",
+      "summary": "I filmed the tips of Clara’s and Ruby’s feet. Among all those hairs are some very small claws.",
+      "topics": [
+        "anatomy"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "clara",
+        "ruby"
+      ],
+      "keywords": "tarsus grip climbing legs toe pads",
+      "image": "assets/species/clara-psalmopoeus-irminia/clara-climbing.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#leg-grip",
+        "label": "Claws, hairs & grip"
+      }
+    },
+    "F8HVJVy4PdE": {
+      "title": "Meet Clara",
+      "summary": "My Venezuelan sun tiger, Psalmopoeus irminia, with those lovely orange markings on her legs.",
+      "topics": [
+        "animals"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "clara"
+      ],
+      "keywords": "sun tiger",
+      "image": "assets/collection/clara-psalmopoeus-irminia.jpg"
+    },
+    "V_QQOjU2T28": {
+      "title": "The electric blue tarantula",
+      "summary": "Is Chilobrachys natanicharum the most beautiful tarantula? I’d be hard pressed to pick just one.",
+      "topics": [
+        "animals"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "elvira"
+      ],
+      "keywords": "colour blue legs",
+      "image": "assets/collection/elvira-chilobrachys-natanicharum.jpg"
+    },
+    "Uveo9KLDKro": {
+      "title": "The Chaco golden-knee up close",
+      "summary": "Those golden bands across the legs give Grammostola pulchripes its common name.",
+      "topics": [
+        "animals"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "runa"
+      ],
+      "keywords": "golden knee markings",
+      "image": "assets/species/grammostola-pulchripes/pulchripes-close.jpg"
+    },
+    "6yuCc4-XAwU": {
+      "title": "A closer look at Linothele fallax",
+      "summary": "A brief introduction to my tiger curtain-web spider and all that silk.",
+      "topics": [
+        "animals",
+        "silk"
+      ],
+      "groups": [
+        "spiders"
+      ],
+      "animals": [
+        "linothele-fallax"
+      ],
+      "keywords": "webbing snapshot",
+      "image": "assets/collection/linothele-fallax-portrait-2026.jpg"
+    },
+    "UPEjF670oIA": {
+      "title": "The Singapore blue tarantula",
+      "summary": "Omothymus violaceopes is the species I used to keep. Some of you might remember Orion.",
+      "topics": [
+        "animals"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "orion"
+      ],
+      "keywords": "colour",
+      "image": "assets/species/omothymus-violaceopes/violaceopes-colour.jpg"
+    },
+    "o7Ja1Ro3jDo": {
+      "title": "The lives of my sun beetles",
+      "summary": "From larvae to adult beetles, I go through their life cycle and how I keep them.",
+      "topics": [
+        "animals",
+        "care",
+        "behaviour",
+        "enclosures"
+      ],
+      "groups": [
+        "insects"
+      ],
+      "animals": [
+        "sun-beetles"
+      ],
+      "keywords": "larva grubs metamorphosis",
+      "image": "assets/species/pachnoda-marginata/pachnoda-pair.jpg"
+    },
+    "h-SCQ6Xon2A": {
+      "title": "How an assassin bug hunts",
+      "summary": "I filmed one of my Psyttala horrida catching prey. Eight legs would be two too many for this one.",
+      "topics": [
+        "feeding",
+        "behaviour"
+      ],
+      "groups": [
+        "insects"
+      ],
+      "animals": [
+        "assassin-bugs"
+      ],
+      "keywords": "prey attack hunting",
+      "image": "assets/species/psyttala-horrida/psyttala-on-bark-2026.jpg"
+    },
+    "sr930b5ycrg": {
+      "title": "Building a home for my assassin bugs",
+      "summary": "I put together an enclosure for my colony of Psyttala horrida.",
+      "topics": [
+        "enclosures",
+        "care"
+      ],
+      "groups": [
+        "insects"
+      ],
+      "animals": [
+        "assassin-bugs"
+      ],
+      "keywords": "vivarium habitat setup build",
+      "image": "assets/species/psyttala-horrida/psyttala-foliage.jpg"
+    },
+    "SYVBvfz9fh8": {
+      "title": "Ruby’s feeding strikes",
+      "summary": "I went back through my footage and put together a few of Ruby’s strikes, starting with her early days here.",
+      "topics": [
+        "feeding",
+        "behaviour"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "ruby"
+      ],
+      "keywords": "gbb green bottle blue hunting prey",
+      "image": "assets/species/ruby-chromatopelma-cyaneopubescens/ruby-feeding.jpg"
+    },
+    "IXY2w7nUmoA": {
+      "title": "Meet Sabrina",
+      "summary": "Sabrina is my Mexican red-knee tarantula, Brachypelma hamorii.",
+      "topics": [
+        "animals"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "animals": [
+        "sabrina"
+      ],
+      "keywords": "red knee",
+      "image": "assets/collection/sabrina-brachypelma-hamorii.jpg"
+    },
+    "2UgmTqdbPwI": {
+      "title": "Sonja meets her new tankmates",
+      "summary": "What happens when I introduce fish to my turtle’s tank?",
+      "topics": [
+        "animals",
+        "behaviour",
+        "enclosures"
+      ],
+      "groups": [
+        "turtles"
+      ],
+      "animals": [
+        "sonja"
+      ],
+      "keywords": "fish aquarium tank mates chinese pond turtle",
+      "image": "assets/species/sonja-mauremys-reevesii/sonja-wave.jpg"
+    },
+    "lEVuJhaAlNY": {
+      "title": "Sonja’s new home",
+      "summary": "I put this setup together for Sonja, my Reeves’s turtle.",
+      "topics": [
+        "enclosures",
+        "care"
+      ],
+      "groups": [
+        "turtles"
+      ],
+      "animals": [
+        "sonja"
+      ],
+      "keywords": "aquarium pond habitat tank chinese pond turtle",
+      "image": "assets/collection/sonja-basking-portrait-2026.jpg"
+    },
+    "R5oV8I6PyuU": {
+      "title": "Why are tarantulas so hairy?",
+      "summary": "Some of those hairs help a spider sense what’s happening around it.",
+      "topics": [
+        "anatomy"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "keywords": "setae touch sensory hairs vibrations",
+      "image": "assets/anatomy/sensory-hairs-kaeng-krachan.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#senses",
+        "label": "Sensory hairs"
+      }
+    },
+    "kiWHQJeJaBc": {
+      "title": "Do spiders have bones?",
+      "summary": "A spider has to climb out of its old skeleton to grow. Quite a way to go up a size.",
+      "topics": [
+        "anatomy",
+        "care"
+      ],
+      "groups": [
+        "spiders"
+      ],
+      "keywords": "moulting exoskeleton growth shedding",
+      "image": "assets/anatomy/brachypelma-auratum-molting.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#molting",
+        "label": "Moulting"
+      }
+    },
+    "KwdpiGIfqQA": {
+      "title": "Why are so many tarantulas blue?",
+      "summary": "There’s more than one way to produce a colour. In this case it has quite a bit to do with the structure of the hairs.",
+      "topics": [
+        "anatomy"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "keywords": "structural colour evolution blue setae",
+      "image": "assets/species/elvira-chilobrachys-natanicharum/elvira-blue-detail.jpg",
+      "guide": {
+        "url": "learn.html#path-evolution",
+        "label": "How spiders get their colours"
+      }
+    },
+    "nKWWqV85Vbg": {
+      "title": "How well can a tarantula see?",
+      "summary": "Eight eyes sounds rather impressive. How much can a tarantula actually see with them?",
+      "topics": [
+        "anatomy"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "keywords": "vision sight eyesight",
+      "image": "assets/species/clara-psalmopoeus-irminia/clara-eye-cluster.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#eyes",
+        "label": "Spider eyes"
+      }
+    },
+    "-e5hNmUrtLE": {
+      "title": "How big are a Goliath birdeater’s fangs?",
+      "summary": "It’s easy to get caught up in the leg span of a Goliath birdeater. The fangs are rather impressive as well.",
+      "topics": [
+        "anatomy"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "keywords": "chelicerae mouthparts size",
+      "image": "assets/anatomy/chelicerae-and-fangs.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#fangs",
+        "label": "Fangs & chelicerae"
+      }
+    },
+    "jC8Iv5vZF2I": {
+      "title": "Rolling dinner into a ball",
+      "summary": "A tarantula turning its prey over and over between its mouthparts and pedipalps.",
+      "topics": [
+        "feeding",
+        "anatomy",
+        "behaviour"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "keywords": "food eating rolling bolus",
+      "image": "assets/anatomy/pedipalps-chromatopelma-cyaneopubescens.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#pedipalps",
+        "label": "Pedipalps"
+      }
+    },
+    "cOVykbQTANw": {
+      "title": "How do spiders taste with their feet?",
+      "summary": "Imagine being able to taste something simply by stepping on it.",
+      "topics": [
+        "anatomy"
+      ],
+      "groups": [
+        "spiders"
+      ],
+      "keywords": "chemoreception smell sensory legs hairs",
+      "image": "assets/anatomy/sensory-setae-chromatopelma-cyaneopubescens.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#senses",
+        "label": "Spider senses"
+      }
+    },
+    "uYOaXhuCcKI": {
+      "title": "Why are they called book lungs?",
+      "summary": "The name makes a lot more sense once you see how the layers inside are arranged.",
+      "topics": [
+        "anatomy"
+      ],
+      "groups": [
+        "spiders"
+      ],
+      "keywords": "respiration breathing oxygen",
+      "image": "assets/anatomy/ventral-book-lung-region.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#respiration",
+        "label": "How spiders breathe"
+      }
+    },
+    "HDKe-BpfQZ4": {
+      "title": "What does a tarantula use its venom for?",
+      "summary": "What role does venom play in subduing prey?",
+      "topics": [
+        "feeding",
+        "anatomy"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "keywords": "bite fangs venom glands",
+      "image": "assets/species/chilobrachys-kaeng-krachan/kaeng-full-body.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#tarantula-cutaway",
+        "label": "Inside a tarantula"
+      }
+    },
+    "9JT_HjQs2tY": {
+      "title": "What is haemolymph?",
+      "summary": "The fluid circulating inside a spider does more than one job. For one thing, it helps the spider extend its legs.",
+      "topics": [
+        "anatomy"
+      ],
+      "groups": [
+        "spiders"
+      ],
+      "keywords": "blood heart circulation hydraulics",
+      "image": "assets/anatomy/tarantula-internal-organs.png",
+      "guide": {
+        "url": "spider-anatomy.html#internal-anatomy",
+        "label": "Internal anatomy"
+      }
+    },
+    "_VKffaqS8dU": {
+      "title": "Why do a tarantula’s fangs point down?",
+      "summary": "How a tarantula moves its fangs compared with a garden spider.",
+      "topics": [
+        "anatomy"
+      ],
+      "groups": [
+        "spiders",
+        "tarantulas"
+      ],
+      "keywords": "chelicerae jaws bite",
+      "image": "assets/anatomy/chelicerae-fangs-grammostola-pulchripes.jpg",
+      "guide": {
+        "url": "spider-anatomy.html#lineages",
+        "label": "Compare fang movements"
+      }
+    },
+    "DApW84e-apY": {
+      "title": "Can you spot the crab spider?",
+      "summary": "This one gives you an idea of just how effective camouflage can be.",
+      "topics": [
+        "behaviour"
+      ],
+      "groups": [
+        "spiders"
+      ],
+      "keywords": "defence hiding camouflage crab spiders",
+      "guide": {
+        "url": "spider-behaviour.html#defence",
+        "label": "Defence & escape"
+      }
+    }
+  }
+}

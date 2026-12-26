@@ -5,28 +5,28 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Spider &amp; Invertebrate Species Profiles | Introvertebrates</title>
-  <meta name="description" content="Explore spider, tarantula and invertebrate species profiles with natural history, taxonomy, original photographs and observations from Introvertebrates.">
+  <meta name="description" content="Find spiders, tarantulas, insects and a turtle by name, species or behaviour. Explore my collection through photographs, videos, personal stories and natural history.">
   <meta name="robots" content="max-image-preview:large">
   <link rel="canonical" href="https://introvertebrates.com/collection.html">
-  <meta property="og:title" content="Current Collection | Introvertebrates">
-  <meta property="og:description" content="Meet the current residents and the feeder colonies documented separately from the featured collection.">
+  <meta property="og:title" content="Meet the Animals | Introvertebrates">
+  <meta property="og:description" content="Meet the animals I keep and the ones I used to keep. Search their profiles, see my photos and find the stories behind them.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://introvertebrates.com/collection.html">
   <meta property="og:image" content="https://introvertebrates.com/assets/collection/alma-acanthoscurria-geniculata.jpg">
   <meta property="og:image:alt" content="Macro portrait of Alma, an Acanthoscurria geniculata tarantula">
   <meta property="og:site_name" content="Introvertebrates">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Current Collection | Introvertebrates">
-  <meta name="twitter:description" content="Meet the spiders, invertebrates, and turtle currently in the Introvertebrates collection.">
+  <meta name="twitter:title" content="Meet the Animals | Introvertebrates">
+  <meta name="twitter:description" content="Find my photos, clips and stories about spiders, insects and a turtle called Sonja.">
   <meta name="twitter:image" content="https://introvertebrates.com/assets/collection/alma-acanthoscurria-geniculata.jpg">
   <meta name="twitter:image:alt" content="Macro portrait of Alma, an Acanthoscurria geniculata tarantula">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      "name": "Current Animal Collection | Introvertebrates",
+      "name": "Animal Collection | Introvertebrates",
       "url": "https://introvertebrates.com/collection.html",
-      "description": "Meet the current spiders, invertebrates, turtle, and separately documented feeder colonies in the Introvertebrates collection.",
+      "description": "Browse profiles of animals I keep and have kept, with original photographs, video and personal observations.",
       "inLanguage": "en",
       "image": "https://introvertebrates.com/assets/collection/alma-acanthoscurria-geniculata.jpg",
       "isPartOf": {
@@ -46,7 +46,7 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Current collection"
+            "name": "Collection"
           }
         ]
       }
@@ -96,7 +96,7 @@
       color: inherit;
     }
 
-    button {
+    button, select, input {
       font: inherit;
     }
 
@@ -203,136 +203,173 @@
     }
 
     .collection-hero {
-      max-width: 920px;
-      padding-block: clamp(82px, 11vw, 150px) clamp(70px, 9vw, 112px);
+      padding-block: clamp(44px, 6vw, 76px) clamp(32px, 4vw, 48px);
     }
 
     .eyebrow {
-      margin: 0 0 18px;
+      margin: 0 0 14px;
       color: var(--gold);
-      font-size: 0.72rem;
+      font-size: .75rem;
       font-weight: 760;
-      letter-spacing: 0.19em;
+      letter-spacing: .18em;
       text-transform: uppercase;
     }
 
     .collection-hero h1 {
       margin: 0;
-      font-size: clamp(3.3rem, 9vw, 7.4rem);
+      font-size: clamp(3rem, 6.8vw, 5.6rem);
       font-weight: 650;
-      letter-spacing: -0.06em;
-      line-height: 0.94;
+      letter-spacing: -.055em;
+      line-height: 1.04;
       text-wrap: balance;
     }
 
     .collection-hero > p:last-child {
-      max-width: 700px;
-      margin: 30px 0 0;
-      color: var(--muted);
-      font-size: clamp(1rem, 1.7vw, 1.16rem);
+      max-width: 64ch;
+      margin: 20px 0 0;
+      color: #b4cbd5;
+      font-size: clamp(1rem, 1.5vw, 1.16rem);
       line-height: 1.75;
     }
 
-    .collection-section {
-      padding-bottom: clamp(90px, 12vw, 150px);
+    .collection-hero a,
+    .collection-heading a {
+      color: var(--teal);
+      text-underline-offset: .22em;
+      text-decoration-thickness: 1px;
     }
 
+    .collection-hero a:hover,
+    .collection-heading a:hover { color: var(--text); }
+
+    .collection-section { padding-bottom: clamp(70px, 9vw, 116px); }
+
     .collection-toolbar {
-      position: sticky;
-      z-index: 10;
-      top: 82px;
+      padding: 16px 20px 4px;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+    }
+
+    .collection-fields {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(240px, .45fr);
+      gap: 18px;
+    }
+
+    .collection-fields label {
+      display: block;
+      margin-bottom: 7px;
+      color: #cedee5;
+      font-size: .94rem;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
+    .collection-fields input,
+    .collection-fields select {
+      width: 100%;
+      min-width: 0;
+      min-height: 48px;
+      padding: 9px 12px;
+      border: 1px solid #3e5a68;
+      border-radius: 10px;
+      background-color: var(--bg);
+      color: var(--text);
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    .collection-fields input::placeholder { color: #91aab7; opacity: 1; }
+    .collection-fields select { cursor: pointer; }
+
+    .collection-summary,
+    .collection-heading {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 24px;
-      margin-bottom: 34px;
-      padding: 13px 14px 13px 20px;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      background: rgba(7, 19, 31, 0.9);
-      backdrop-filter: blur(16px);
+      flex-wrap: wrap;
+      gap: 0 12px;
     }
 
-    .collection-count {
-      color: #7895a4;
-      font-size: 0.76rem;
-      white-space: nowrap;
+    .collection-summary {
+      min-height: 48px;
+      color: #b0c5cf;
+      font-size: .93rem;
     }
 
-    .collection-photo-note {
-      max-width: 860px;
-      margin: -12px 0 28px;
-      color: #7895a4;
-      font-size: 0.78rem;
-      line-height: 1.65;
-    }
-
-    .collection-photo-note a {
-      color: var(--teal);
-      text-underline-offset: 3px;
-    }
-
-    .filters {
-      display: flex;
+    .reset-filters,
+    .collection-heading a {
+      display: inline-flex;
       align-items: center;
-      justify-content: flex-end;
-      gap: 5px;
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-
-    .filters::-webkit-scrollbar {
-      display: none;
-    }
-
-    .filter-button {
+      gap: 6px;
+      padding: 0;
       min-height: 44px;
-      padding: 0 14px;
       border: 0;
-      border-radius: 999px;
-      background: transparent;
-      color: #8fa8b5;
-      font-size: 0.77rem;
-      font-weight: 650;
+      background: none;
+      color: var(--teal);
+      font-weight: 600;
       cursor: pointer;
-      white-space: nowrap;
     }
 
-    .filter-button:hover,
-    .filter-button[aria-pressed="true"] {
-      background: rgba(20, 241, 196, 0.1);
-      color: var(--text);
+    .reset-filters:hover { text-decoration: underline; }
+    .empty-results { margin: 22px 0 0; color: #c7d7e0; }
+
+    .collection-heading { margin-block: 32px 20px; }
+    .collection-heading h2 {
+      margin: 0;
+      font-size: clamp(1.85rem, 3.2vw, 2.6rem);
+      letter-spacing: -.04em;
+      line-height: 1.15;
+    }
+
+    #current-profiles:not([hidden]) + #former-profiles {
+      margin-top: clamp(44px, 6vw, 76px);
+      border-top: 1px solid var(--line);
     }
 
     .resident-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
+      gap: 20px;
     }
 
     .resident-card {
-      position: relative;
+      display: flex;
+      flex-direction: column;
       min-width: 0;
       overflow: hidden;
       border: 1px solid var(--line);
       border-radius: 20px;
       background: var(--surface);
-      scroll-margin-top: 160px;
+      overflow-wrap: anywhere;
     }
 
-    .resident-card[hidden] {
-      display: none;
-    }
+    .resident-card:target { border-color: var(--teal); }
 
     .resident-card-link {
+      flex: 1 0 auto;
       display: block;
-      border-radius: inherit;
-      color: inherit;
       text-decoration: none;
     }
 
-    .resident-card-link:focus-visible {
-      outline-offset: -4px;
+    .resident-card-link:focus-visible,
+    .story-link:focus-visible { outline-offset: -4px; }
+
+    .photo-note {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      max-width: calc(100% - 24px);
+      z-index: 1;
+      background: rgba(2, 9, 16, .92);
+      border: 1px solid rgba(207, 175, 112, .35);
+      border-radius: 12px;
+      padding: 6px 10px;
+      color: #f1d5a6;
+      font-size: .83rem;
+      font-weight: 600;
+      line-height: 1.45;
     }
 
     .resident-photo {
@@ -385,7 +422,7 @@
       text-transform: uppercase;
     }
 
-    .resident-card:hover .resident-photo img {
+    .resident-card-link:hover .resident-photo img {
       filter: saturate(1.07);
       transform: scale(1.025);
     }
@@ -394,64 +431,73 @@
     .resident-card[data-resident="fimbriatus"] img { object-position: 46% 50%; }
     .resident-card[data-resident="elvira"] img { object-position: 57% 50%; }
     .resident-card[data-resident="sonja"] img { object-position: 51% 42%; }
-    .resident-card[data-resident="omothymus"] img { object-position: 55% 48%; filter: brightness(1.1); }
+    .resident-photo .paired-portrait { object-fit: contain; }
 
     .resident-copy {
-      min-height: 150px;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      justify-content: center;
-      padding: 22px;
+      padding: 19px 21px;
     }
 
     .resident-type {
-      margin: 0 0 9px;
+      margin: 0 0 8px;
       color: var(--gold);
-      font-size: 0.64rem;
-      font-weight: 750;
-      letter-spacing: 0.15em;
+      font-size: .75rem;
+      font-weight: 720;
+      letter-spacing: .1em;
+      line-height: 1.5;
       text-transform: uppercase;
     }
 
-    .resident-copy h2 {
+    .resident-copy h3 {
       margin: 0;
-      font-size: 1.45rem;
+      font-size: 1.52rem;
       font-weight: 670;
-      letter-spacing: -0.03em;
-      line-height: 1.15;
+      letter-spacing: -.025em;
+      line-height: 1.22;
     }
 
-    .resident-species {
-      margin: 7px 0 0;
-      color: #9bb2bd;
-      font-size: 0.84rem;
-      font-style: italic;
-      line-height: 1.4;
-    }
-
-    .resident-copy h2.scientific-name {
-      font-size: 1.24rem;
+    .resident-copy h3.scientific-name {
+      font-size: 1.28rem;
       font-style: italic;
       line-height: 1.3;
     }
 
-    .resident-copy::after {
-      display: inline-flex;
+    .resident-card-link:is(:hover, :focus-visible) h3 {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: .2em;
+    }
+
+    .resident-species {
+      margin: 6px 0 0;
+      color: #b0c6d0;
+      font-size: .98rem;
+      font-style: italic;
+      line-height: 1.5;
+    }
+
+    .story-link {
+      display: flex;
       align-items: center;
-      margin-top: 14px;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 58px;
+      padding: 13px 21px;
+      border-top: 1px solid var(--line);
+      background: rgba(20, 241, 196, .024);
+      font-size: .96rem;
+      font-weight: 550;
+      line-height: 1.55;
       color: var(--teal);
-      font-size: 0.75rem;
-      font-weight: 700;
-      content: "View profile →";
+      text-decoration: none;
     }
 
-    .resident-card[data-profile-status="forthcoming"] .resident-copy::after {
-      color: #7895a4;
-      content: "Profile forthcoming";
+    .story-link > span:last-child {
+      font-size: 1.24rem;
+      line-height: 1;
     }
 
-    .resident-card:hover .resident-copy::after {
+    .story-link:is(:hover, :focus-visible) {
+      background: rgba(20, 241, 196, .085);
       color: var(--text);
     }
 
@@ -524,136 +570,6 @@
       line-height: 1.65;
     }
 
-    .archive-note {
-      display: grid;
-      grid-template-columns: minmax(0, 0.8fr) minmax(360px, 1.2fr);
-      gap: clamp(40px, 8vw, 100px);
-      margin-top: clamp(78px, 10vw, 130px);
-      padding-top: clamp(60px, 8vw, 90px);
-      border-top: 1px solid var(--line);
-    }
-
-    .archive-note h2 {
-      margin: 0;
-      font-size: clamp(2rem, 5vw, 4rem);
-      font-weight: 650;
-      letter-spacing: -0.05em;
-      line-height: 1;
-    }
-
-    .archive-note > p {
-      margin: 0;
-      color: var(--muted);
-      line-height: 1.8;
-    }
-
-    .archive-gallery {
-      margin-top: clamp(40px, 6vw, 70px);
-    }
-
-    .archive-gallery-heading {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 28px;
-      margin-bottom: 24px;
-    }
-
-    .archive-gallery-heading h2 {
-      margin: 0;
-      font-size: clamp(2rem, 5vw, 4rem);
-      font-weight: 650;
-      letter-spacing: -0.05em;
-      line-height: 1;
-    }
-
-    .archive-gallery-heading p {
-      max-width: 540px;
-      margin: 0;
-      color: var(--muted);
-      line-height: 1.75;
-    }
-
-    .archive-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 16px;
-    }
-
-    .archive-card {
-      position: relative;
-      min-height: 430px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      background: var(--surface);
-    }
-
-    .archive-card a {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      align-items: flex-end;
-      padding: 26px;
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .archive-card img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      display: block;
-      object-fit: cover;
-      transition: transform 500ms ease;
-    }
-
-    .archive-card::after {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(3, 9, 15, 0.97), rgba(3, 9, 15, 0.08) 70%);
-      content: "";
-      pointer-events: none;
-    }
-
-    .archive-card:hover img {
-      transform: scale(1.025);
-    }
-
-    .archive-card-copy {
-      position: relative;
-      z-index: 1;
-    }
-
-    .archive-status {
-      display: inline-flex;
-      margin-bottom: 12px;
-      padding: 7px 10px;
-      border: 1px solid rgba(207, 175, 112, 0.28);
-      border-radius: 999px;
-      background: rgba(4, 10, 18, 0.72);
-      color: var(--gold);
-      font-size: 0.64rem;
-      font-weight: 760;
-      letter-spacing: 0.13em;
-      text-transform: uppercase;
-    }
-
-    .archive-card h3 {
-      margin: 0;
-      font-size: clamp(1.55rem, 3vw, 2.35rem);
-      font-weight: 650;
-      font-style: italic;
-      letter-spacing: -0.035em;
-    }
-
-    .archive-card p {
-      margin: 10px 0 0;
-      color: #9db4c0;
-      line-height: 1.6;
-    }
-
     .site-footer {
       border-top: 1px solid var(--line);
       color: #607d8c;
@@ -693,18 +609,15 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
-      .archive-note {
-        grid-template-columns: 1fr;
-      }
-
       .feeder-support {
         grid-template-columns: 1fr;
       }
+    }
 
-      .archive-gallery-heading {
-        align-items: start;
-        flex-direction: column;
-      }
+    @media (min-width: 701px) and (max-width: 960px) {
+      .header-inner { gap: 12px; }
+      .site-nav { gap: 0; overflow-x: auto; justify-content: flex-start; }
+      .site-nav a { padding-inline: 7px; }
     }
 
     @media (max-width: 700px) {
@@ -743,32 +656,19 @@
         font-size: 0.76rem;
       }
 
-      .collection-toolbar {
-        position: static;
-        display: block;
-        padding: 12px;
-      }
-
-      .collection-count {
-        display: block;
-        padding: 4px 8px 10px;
-      }
-
-      .filters {
-        justify-content: flex-start;
-      }
-
-      .resident-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .archive-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .archive-card {
-        min-height: 390px;
-      }
+      .collection-fields { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+      .group-field { display: flex; align-items: center; gap: 12px; }
+      .group-field label { margin: 0; }
+      .collection-summary { font-size: .88rem; }
+      .resident-grid { grid-template-columns: minmax(0, 1fr); }
+      .collection-heading { gap: 8px; margin-bottom: 16px; }
+      .collection-hero { padding-block: 32px 24px; }
+      .collection-hero h1 { font-size: clamp(2.4rem, 10vw, 3.6rem); }
+      .collection-hero .eyebrow { margin-bottom: 10px; }
+      .collection-hero > p:last-child { margin-top: 15px; }
+      .collection-toolbar { padding-inline: 13px; }
+      .collection-heading h2 { font-size: 1.75rem; }
+      .collection-heading a { font-size: .9rem; }
 
       .feeder-support-card {
         grid-template-columns: 1fr;
@@ -828,222 +728,388 @@
 
   <main id="main-content">
     <header class="collection-hero shell">
-      <p class="eyebrow">The living collection</p>
-      <h1>Current collection.</h1>
-      <p>
-        These are the animals currently behind Introvertebrates — tarantulas and other spiders, a colony of <em>Psyttala horrida</em> assassin bugs, sun beetles, and Sonja, a Reeves’s turtle. Every photograph here comes from my own collection. Each species profile also explores natural history, taxonomy, habitat, and what makes the animal distinctive — beyond the individual pictured.
-      </p>
+      <p class="eyebrow">My collection</p>
+      <h1>Meet the animals.</h1>
+      <p>I’ve filmed <a href="species/siuzi-theraphosa-apophysis.html#collection-record">Siuzi carrying soil out of her burrow</a> and <a href="species/helle-idiothele-mira.html#collection-record">Helle opening her trapdoor</a>. Pick a photo to meet one of my animals, or go straight to the story underneath it.</p>
     </header>
 
-    <section class="collection-section shell" aria-labelledby="residents-title">
-      <h2 id="residents-title" class="sr-only">All current residents</h2>
-      <div class="collection-toolbar">
-        <span class="collection-count" data-filter-status aria-live="polite">Showing all 19 collection entries</span>
-        <div class="filters" data-filters aria-label="Filter the collection" hidden>
-          <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter-button" type="button" data-filter="tarantula" aria-pressed="false">Tarantulas</button>
-          <button class="filter-button" type="button" data-filter="other-spider" aria-pressed="false">Other spiders</button>
-          <button class="filter-button" type="button" data-filter="other-invertebrate" aria-pressed="false">Other invertebrates</button>
-          <button class="filter-button" type="button" data-filter="turtle" aria-pressed="false">Turtle</button>
+    <div class="collection-section shell">
+      <div id="find-an-animal" class="collection-toolbar" tabindex="-1" role="search" aria-label="Find an animal" hidden>
+        <div class="collection-fields">
+          <div class="search-field">
+            <label for="animal-search">Search by name, species or behaviour</label>
+            <input type="search" id="animal-search" placeholder="Ruby, balfouri or moulting" autocomplete="off" enterkeyhint="search" spellcheck="false" maxlength="100" aria-controls="current-profiles former-profiles">
+          </div>
+          <div class="group-field">
+            <label for="animal-group">Show</label>
+            <select id="animal-group" aria-controls="current-profiles former-profiles">
+              <option value="all">All profiles</option>
+              <optgroup label="Collection status">
+                <option value="current">In my care</option>
+                <option value="former">Previously kept</option>
+              </optgroup>
+              <optgroup label="Animal group">
+                <option value="tarantula">Tarantulas</option>
+                <option value="other-spider">Other spiders</option>
+                <option value="other-invertebrate">Other invertebrates</option>
+                <option value="turtle">Turtle</option>
+              </optgroup>
+            </select>
+          </div>
+        </div>
+        <div class="collection-summary">
+          <span role="status" aria-atomic="true" data-filter-status></span>
+          <button type="button" class="reset-filters" hidden>Clear filters</button>
         </div>
       </div>
+      <p class="empty-results" hidden>Try a shorter name, a different spelling or a broader animal group.</p>
 
-      <p class="collection-photo-note">Further down you’ll find <a href="#archive-gallery-title">some of the animals I used to keep</a>. I’d like you to meet them as well.</p>
+      <section id="current-profiles" data-collection="current" aria-labelledby="residents-title">
+        <header class="collection-heading">
+          <h2 id="residents-title">In my care.</h2>
+          <a href="#archive-gallery-title" class="archive-jump">Previously kept <span aria-hidden="true">↓</span></a>
+        </header>
+        <div class="resident-grid" data-resident-grid>
+          <article class="resident-card" id="alma" data-category="tarantula" data-resident="alma" data-keywords="whiteknee white knees retreat moss bands legs">
+            <a class="resident-card-link" href="species/acanthoscurria-geniculata.html" aria-label="View Alma’s profile, Acanthoscurria geniculata · Brazilian white-knee tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/alma-acanthoscurria-geniculata.jpg" alt="Macro portrait of Alma, an Acanthoscurria geniculata tarantula" width="1600" height="898" loading="eager" fetchpriority="high">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Brazilian white-knee tarantula</p>
+                <h3>Alma</h3>
+                <p class="resident-species">Acanthoscurria geniculata</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/acanthoscurria-geniculata.html#collection-record"><span><span class="sr-only">Read the story about Alma. </span>Three photos of Alma in 2025</span><span aria-hidden="true">→</span></a>
+          </article>
 
-      <div class="resident-grid" data-resident-grid>
-        <article class="resident-card" id="alma" data-category="tarantula" data-resident="alma">
-          <a class="resident-card-link" href="species/acanthoscurria-geniculata.html" aria-label="Read Alma’s Acanthoscurria geniculata profile">
-          <div class="resident-photo"><img src="assets/collection/alma-acanthoscurria-geniculata.jpg" alt="Macro portrait of Alma, an Acanthoscurria geniculata tarantula" width="1600" height="898" loading="eager" fetchpriority="high"></div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2>Alma</h2><p class="resident-species">Acanthoscurria geniculata</p></div>
-          </a>
-        </article>
+          <article class="resident-card" id="sabrina" data-category="tarantula" data-resident="sabrina" data-keywords="redknee red knees walking legs orange movement bark">
+            <a class="resident-card-link" href="species/sabrina-brachypelma-hamorii.html" aria-label="View Sabrina’s profile, Brachypelma hamorii · Mexican red-knee tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/sabrina-brachypelma-hamorii.jpg" alt="Sabrina, a Brachypelma hamorii tarantula with vivid orange knee markings" width="1600" height="898" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Mexican red-knee tarantula</p>
+                <h3>Sabrina</h3>
+                <p class="resident-species">Brachypelma hamorii</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/sabrina-brachypelma-hamorii.html#collection-record"><span><span class="sr-only">Read the story about Sabrina. </span>Follow one knee as Sabrina walks</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="sabrina" data-category="tarantula" data-resident="sabrina">
-          <a class="resident-card-link" href="species/sabrina-brachypelma-hamorii.html" aria-label="Read Sabrina’s Brachypelma hamorii profile">
-          <div class="resident-photo"><img src="assets/collection/sabrina-brachypelma-hamorii.jpg" alt="Sabrina, a Brachypelma hamorii tarantula with vivid orange knee markings" width="1600" height="898" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2>Sabrina</h2><p class="resident-species">Brachypelma hamorii</p></div>
-          </a>
-        </article>
+          <article class="resident-card" id="ceratogyrus-darlingi" data-category="tarantula" data-resident="ceratogyrus" data-keywords="horned tarantula burrow sand hiding">
+            <a class="resident-card-link" href="species/ceratogyrus-darlingi.html" aria-label="View Gunnar’s profile, Ceratogyrus darlingi · Rear-horned baboon spider">
+              <div class="resident-photo">
+                <img src="assets/collection/ceratogyrus-darlingi.jpg" alt="Gunnar, a Ceratogyrus darlingi tarantula, fully visible on pale sandy substrate" width="1600" height="900" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Rear-horned baboon spider</p>
+                <h3>Gunnar</h3>
+                <p class="resident-species">Ceratogyrus darlingi</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/ceratogyrus-darlingi.html#collection-record"><span><span class="sr-only">Read the story about Gunnar. </span>Can you spot Gunnar in his retreat?</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="ceratogyrus-darlingi" data-category="tarantula" data-resident="ceratogyrus">
-          <a class="resident-card-link" href="species/ceratogyrus-darlingi.html" aria-label="Read Gunnar’s Ceratogyrus darlingi profile">
-          <div class="resident-photo"><img src="assets/collection/ceratogyrus-darlingi.jpg" alt="Gunnar, a Ceratogyrus darlingi tarantula, fully visible on pale sandy substrate" width="1600" height="900" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2>Gunnar</h2><p class="resident-species">Ceratogyrus darlingi</p></div>
-          </a>
-        </article>
+          <article class="resident-card" id="chilobrachys-fimbriatus" data-category="tarantula" data-resident="fimbriatus" data-keywords="rehousing silk webbing prey hunting">
+            <a class="resident-card-link" href="species/chilobrachys-fimbriatus.html" aria-label="View the Chilobrachys fimbriatus profile · Indian violet tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/chilobrachys-fimbriatus.jpg" alt="Chilobrachys fimbriatus emerging from a mossy, silk-lined retreat" width="1600" height="1067" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Indian violet tarantula</p>
+                <h3 class="scientific-name">Chilobrachys fimbriatus</h3>
+              </div>
+            </a>
+            <a class="story-link" href="species/chilobrachys-fimbriatus.html#collection-record"><span><span class="sr-only">Read the story about Chilobrachys fimbriatus. </span>A feeding strike in slow motion</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="chilobrachys-fimbriatus" data-category="tarantula" data-resident="fimbriatus">
-          <a class="resident-card-link" href="species/chilobrachys-fimbriatus.html" aria-label="Read the Chilobrachys fimbriatus profile">
-          <div class="resident-photo"><img src="assets/collection/chilobrachys-fimbriatus.jpg" alt="Chilobrachys fimbriatus emerging from a mossy, silk-lined retreat" width="1600" height="1067" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2 class="scientific-name">Chilobrachys fimbriatus</h2></div>
-          </a>
-        </article>
+          <article class="resident-card" id="chilobrachys-kaeng-krachan" data-category="tarantula" data-resident="kaeng-krachan" data-keywords="web silk webbing feeding hunting roach jungle dubia">
+            <a class="resident-card-link" href="species/chilobrachys-kaeng-krachan.html" aria-label="View the Chilobrachys sp. “Kaeng Krachan” profile · Tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/chilobrachys-kaeng-krachan-portrait-2026.jpg" alt="Close portrait of Chilobrachys sp. Kaeng Krachan showing its eyes, warm brown carapace and legs against silk webbing" width="1024" height="758" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Tarantula</p>
+                <h3><i>Chilobrachys</i> sp. “Kaeng Krachan”</h3>
+              </div>
+            </a>
+            <a class="story-link" href="species/chilobrachys-kaeng-krachan.html#collection-record"><span><span class="sr-only">Read the story about Chilobrachys sp. “Kaeng Krachan”. </span>My paludarium after a few alterations</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="chilobrachys-kaeng-krachan" data-category="tarantula" data-resident="kaeng-krachan">
-          <a class="resident-card-link" href="species/chilobrachys-kaeng-krachan.html" aria-label="Read the Chilobrachys sp. Kaeng Krachan profile">
-          <div class="resident-photo"><img src="assets/collection/chilobrachys-kaeng-krachan-portrait-2026.jpg" alt="Close portrait of Chilobrachys sp. Kaeng Krachan showing its eyes, warm brown carapace and legs against silk webbing" width="1024" height="758" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2 class="scientific-name">Chilobrachys sp. “Kaeng Krachan”</h2></div>
-          </a>
-        </article>
+          <article class="resident-card" id="elvira" data-category="tarantula" data-resident="elvira" data-keywords="colour color retreat silk webbing web">
+            <a class="resident-card-link" href="species/elvira-chilobrachys-natanicharum.html" aria-label="View Elvira’s profile, Chilobrachys natanicharum · Electric blue tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/elvira-chilobrachys-natanicharum.jpg" alt="Close portrait of Elvira, a Chilobrachys natanicharum tarantula" width="1600" height="898" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Electric blue tarantula</p>
+                <h3>Elvira</h3>
+                <p class="resident-species">Chilobrachys natanicharum</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/elvira-chilobrachys-natanicharum.html#collection-record"><span><span class="sr-only">Read the story about Elvira. </span>Are Elvira’s legs blue or purple?</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="elvira" data-category="tarantula" data-resident="elvira">
-          <a class="resident-card-link" href="species/elvira-chilobrachys-natanicharum.html" aria-label="Read Elvira’s Chilobrachys natanicharum profile">
-          <div class="resident-photo"><img src="assets/collection/elvira-chilobrachys-natanicharum.jpg" alt="Close portrait of Elvira, a Chilobrachys natanicharum tarantula" width="1600" height="898" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2>Elvira</h2><p class="resident-species">Chilobrachys natanicharum</p></div>
-          </a>
-        </article>
+          <article class="resident-card" id="ruby" data-category="tarantula" data-resident="ruby" data-keywords="gbb green bottle feeding hunting prey silk webbing turning">
+            <a class="resident-card-link" href="species/ruby-chromatopelma-cyaneopubescens.html" aria-label="View Ruby’s profile, Chromatopelma cyaneopubescens · Greenbottle blue tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/ruby-frontal-portrait-2026.jpg" alt="Ruby facing the camera between rocks, with her blue legs visible" width="1600" height="900" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Greenbottle blue tarantula</p>
+                <h3>Ruby</h3>
+                <p class="resident-species">Chromatopelma cyaneopubescens</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/ruby-chromatopelma-cyaneopubescens.html#collection-record"><span><span class="sr-only">Read the story about Ruby. </span>Ruby’s little dance after the catch</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="ruby" data-category="tarantula" data-resident="ruby">
-          <a class="resident-card-link" href="species/ruby-chromatopelma-cyaneopubescens.html" aria-label="Read Ruby’s Chromatopelma cyaneopubescens profile">
-          <div class="resident-photo"><img src="assets/collection/ruby-frontal-portrait-2026.jpg" alt="Ruby, a Chromatopelma cyaneopubescens tarantula showing cobalt-blue legs and an orange abdomen" width="1600" height="900" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2>Ruby</h2><p class="resident-species">Chromatopelma cyaneopubescens</p></div>
-          </a>
-        </article>
+          <article class="resident-card" id="morgana" data-category="tarantula" data-resident="morgana" data-keywords="legs markings introduction">
+            <a class="resident-card-link" href="species/morgana-ephebopus-murinus.html" aria-label="View Morgana’s profile, Ephebopus murinus (the photo shows another individual) · Skeleton tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/morgana-ephebopus-murinus-archive-edited.jpg" alt="A different Ephebopus murinus showing the pale leg markings of the species" width="1445" height="1088" loading="lazy" decoding="async">
+                <span class="photo-note">Another <i>Ephebopus murinus</i></span>
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Skeleton tarantula</p>
+                <h3>Morgana</h3>
+                <p class="resident-species">Ephebopus murinus</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/morgana-ephebopus-murinus.html#collection-record"><span><span class="sr-only">Read the story about Morgana. </span>Meet Morgana in my video</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="morgana" data-category="tarantula" data-resident="morgana">
-          <a class="resident-card-link" href="species/morgana-ephebopus-murinus.html" aria-label="Read the Ephebopus murinus profile">
-          <div class="resident-photo">
-            <img src="assets/collection/morgana-ephebopus-murinus-archive-edited.jpg" alt="Ephebopus murinus showing pale leg markings on dark legs" width="1445" height="1088" loading="lazy" decoding="async">
-          </div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2>Morgana</h2><p class="resident-species">Ephebopus murinus</p></div>
-          </a>
-        </article>
+          <article class="resident-card" id="grammostola-pulchripes" data-category="tarantula" data-resident="grammostola" data-keywords="goldenknee golden knees gold hairs bands legs">
+            <a class="resident-card-link" href="species/grammostola-pulchripes.html" aria-label="View Runa’s profile, Grammostola pulchripes · Chaco golden-knee tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/runa-dorsal-portrait-2026.jpg" alt="Dorsal portrait of Runa, a Grammostola pulchripes, showing the carapace, golden leg bands and dense setae" width="1600" height="1445" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Chaco golden-knee tarantula</p>
+                <h3>Runa</h3>
+                <p class="resident-species">Grammostola pulchripes</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/grammostola-pulchripes.html#collection-record"><span><span class="sr-only">Read the story about Runa. </span>A closer look at Runa’s carapace</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="grammostola-pulchripes" data-category="tarantula" data-resident="grammostola">
-          <a class="resident-card-link" href="species/grammostola-pulchripes.html" aria-label="Read Runa’s Grammostola pulchripes profile">
-          <div class="resident-photo"><img src="assets/collection/runa-dorsal-portrait-2026.jpg" alt="Dorsal portrait of Runa, a Grammostola pulchripes, showing the carapace, golden leg bands and dense setae" width="1600" height="1445" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2>Runa</h2><p class="resident-species">Grammostola pulchripes</p></div>
-          </a>
-        </article>
+          <article class="resident-card" id="helle" data-category="tarantula" data-resident="helle" data-keywords="trap door bluefoot silk burrow lid blue feet">
+            <a class="resident-card-link" href="species/helle-idiothele-mira.html" aria-label="View Helle’s profile, Idiothele mira · Blue-foot baboon tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/helle-idiothele-mira.jpg" alt="Close portrait of Helle, an Idiothele mira, showing a gold-and-dark patterned carapace and surrounding legs" width="1280" height="720" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Blue-foot baboon tarantula</p>
+                <h3>Helle</h3>
+                <p class="resident-species">Idiothele mira</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/helle-idiothele-mira.html#collection-record"><span><span class="sr-only">Read the story about Helle. </span>Watch Helle open her trapdoor</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="helle" data-category="tarantula" data-resident="helle">
-          <a class="resident-card-link" href="species/helle-idiothele-mira.html" aria-label="Read the Idiothele mira profile">
-          <div class="resident-photo">
-            <img src="assets/collection/helle-idiothele-mira.jpg" alt="Close portrait of Helle, an Idiothele mira, showing a gold-and-dark patterned carapace and surrounding legs" width="1280" height="720" loading="lazy" decoding="async">
-          </div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2>Helle</h2><p class="resident-species">Idiothele mira</p></div>
-          </a>
-        </article>
+          <article class="resident-card" id="lasiodora-klugi" data-category="tarantula" data-resident="lasiodora" data-keywords="red hair adult youngster colour color">
+            <a class="resident-card-link" href="species/lasiodora-klugi.html" aria-label="View the Lasiodora klugi profile · Bahia scarlet tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/lasiodora-klugi-portrait-2026.jpg" alt="Close portrait of the current Lasiodora klugi showing its eyes, dark carapace and reddish abdominal hairs on soil" width="893" height="853" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Bahia scarlet tarantula</p>
+                <h3 class="scientific-name">Lasiodora klugi</h3>
+              </div>
+            </a>
+            <a class="story-link" href="species/lasiodora-klugi.html#collection-record"><span><span class="sr-only">Read the story about Lasiodora klugi. </span>Two spiders, one species</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="lasiodora-klugi" data-category="tarantula" data-resident="lasiodora">
-          <a class="resident-card-link" href="species/lasiodora-klugi.html" aria-label="Read the Lasiodora klugi profile">
-          <div class="resident-photo">
-            <img src="assets/collection/lasiodora-klugi-portrait-2026.jpg" alt="Close portrait of the current Lasiodora klugi showing its eyes, dark carapace and reddish abdominal hairs on soil" width="893" height="853" loading="lazy" decoding="async">
-          </div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2 class="scientific-name">Lasiodora klugi</h2></div>
-          </a>
-        </article>
+          <article class="resident-card" id="linothele-fallax" data-category="other-spider" data-resident="linothele" data-keywords="curtainweb webbing alarm system feeding vibrations hunting prey">
+            <a class="resident-card-link" href="species/linothele-fallax.html" aria-label="View the Linothele fallax profile · Tiger curtain-web spider">
+              <div class="resident-photo">
+                <img src="assets/collection/linothele-fallax-portrait-2026.jpg" alt="Linothele fallax showing an orange carapace, banded abdomen and long legs over a silk-lined retreat" width="1600" height="1221" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Tiger curtain-web spider</p>
+                <h3 class="scientific-name">Linothele fallax</h3>
+              </div>
+            </a>
+            <a class="story-link" href="species/linothele-fallax.html#collection-record"><span><span class="sr-only">Read the story about Linothele fallax. </span>What happens when a roach touches the silk?</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="linothele-fallax" data-category="other-spider" data-resident="linothele">
-          <a class="resident-card-link" href="species/linothele-fallax.html" aria-label="Read the Linothele fallax profile">
-          <div class="resident-photo"><img src="assets/collection/linothele-fallax-portrait-2026.jpg" alt="Linothele fallax showing an orange carapace, banded abdomen and long legs over a silk-lined retreat" width="1600" height="1221" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Curtain-web spider</p><h2 class="scientific-name">Linothele fallax</h2></div>
-          </a>
-        </article>
+          <article class="resident-card" id="sonja" data-category="turtle" data-resident="sonja" data-keywords="fish shell pond turtle basking stripes">
+            <a class="resident-card-link" href="species/sonja-mauremys-reevesii.html" aria-label="View Sonja’s profile, Mauremys reevesii · Reeves’s turtle">
+              <div class="resident-photo">
+                <img src="assets/collection/sonja-basking-portrait-2026.jpg" alt="Sonja, a Mauremys reevesii turtle, resting on a basking ledge with her head, forelimbs and shell visible" width="1600" height="900" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Reeves’s turtle</p>
+                <h3>Sonja</h3>
+                <p class="resident-species">Mauremys reevesii</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/sonja-mauremys-reevesii.html#collection-record"><span><span class="sr-only">Read the story about Sonja. </span>Sonja meets her new tankmates</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="sonja" data-category="turtle" data-resident="sonja">
-          <a class="resident-card-link" href="species/sonja-mauremys-reevesii.html" aria-label="Read Sonja’s Mauremys reevesii profile">
-          <div class="resident-photo"><img src="assets/collection/sonja-basking-portrait-2026.jpg" alt="Sonja, a Mauremys reevesii turtle, resting on a basking ledge with her head, forelimbs and shell visible" width="1600" height="900" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Reeves’s turtle</p><h2>Sonja</h2><p class="resident-species">Mauremys reevesii</p></div>
-          </a>
-        </article>
+          <article class="resident-card" id="bella" data-category="tarantula" data-resident="bella" data-keywords="blue baboon web webbing burrow">
+            <a class="resident-card-link" href="species/bella-monocentropus-balfouri.html" aria-label="View Bella’s profile, Monocentropus balfouri · Socotra Island blue tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/bella-monocentropus-balfouri.jpg" alt="Bella, a blue and cream Monocentropus balfouri tarantula" width="1600" height="898" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Socotra Island blue tarantula</p>
+                <h3>Bella</h3>
+                <p class="resident-species">Monocentropus balfouri</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/bella-monocentropus-balfouri.html#collection-record"><span><span class="sr-only">Read the story about Bella. </span>Follow the silk back to Bella’s retreat</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="bella" data-category="tarantula" data-resident="bella">
-          <a class="resident-card-link" href="species/bella-monocentropus-balfouri.html" aria-label="Read Bella’s Monocentropus balfouri profile">
-          <div class="resident-photo"><img src="assets/collection/bella-monocentropus-balfouri.jpg" alt="Bella, a blue and cream Monocentropus balfouri tarantula" width="1600" height="898" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2>Bella</h2><p class="resident-species">Monocentropus balfouri</p></div>
-          </a>
-        </article>
+          <article class="resident-card" id="belinda" data-category="tarantula" data-resident="belinda" data-keywords="blue baboon web webbing vivarium build cork">
+            <a class="resident-card-link" href="species/belinda-monocentropus-balfouri.html" aria-label="View Belinda’s profile, Monocentropus balfouri · Socotra Island blue tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/belinda-monocentropus-balfouri.jpg" alt="Close portrait of Belinda, a Monocentropus balfouri tarantula, showing blue legs and cream markings among webbed cork" width="1600" height="898" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Socotra Island blue tarantula</p>
+                <h3>Belinda</h3>
+                <p class="resident-species">Monocentropus balfouri</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/belinda-monocentropus-balfouri.html#collection-record"><span><span class="sr-only">Read the story about Belinda. </span>Belinda’s home before the silk</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="belinda" data-category="tarantula" data-resident="belinda">
-          <a class="resident-card-link" href="species/belinda-monocentropus-balfouri.html" aria-label="Read Belinda’s Monocentropus balfouri profile">
-          <div class="resident-photo"><img src="assets/collection/belinda-monocentropus-balfouri.jpg" alt="Close portrait of Belinda, a Monocentropus balfouri tarantula, showing blue legs and cream markings among webbed cork" width="1600" height="898" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2>Belinda</h2><p class="resident-species">Monocentropus balfouri</p></div>
-          </a>
-        </article>
+          <article class="resident-card" id="clara" data-category="tarantula" data-resident="clara" data-keywords="sun tiger climbing retreat bark legs">
+            <a class="resident-card-link" href="species/clara-psalmopoeus-irminia.html" aria-label="View Clara’s profile, Psalmopoeus irminia · Venezuelan suntiger">
+              <div class="resident-photo">
+                <img src="assets/collection/clara-psalmopoeus-irminia.jpg" alt="Clara, a Psalmopoeus irminia tarantula, peering through green leaves" width="1600" height="898" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Venezuelan suntiger</p>
+                <h3>Clara</h3>
+                <p class="resident-species">Psalmopoeus irminia</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/clara-psalmopoeus-irminia.html#collection-record"><span><span class="sr-only">Read the story about Clara. </span>How many of Clara’s eyes can you see?</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="clara" data-category="tarantula" data-resident="clara">
-          <a class="resident-card-link" href="species/clara-psalmopoeus-irminia.html" aria-label="Read Clara’s Psalmopoeus irminia profile">
-          <div class="resident-photo"><img src="assets/collection/clara-psalmopoeus-irminia.jpg" alt="Clara, a Psalmopoeus irminia tarantula, peering through green leaves" width="1600" height="898" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2>Clara</h2><p class="resident-species">Psalmopoeus irminia</p></div>
-          </a>
-        </article>
+          <article class="resident-card" id="psyttala-horrida" data-category="other-invertebrate" data-resident="psyttala" data-keywords="colony insect roach feeding nymph adult prey hunting">
+            <a class="resident-card-link" href="species/psyttala-horrida.html" aria-label="View the Psyttala horrida profile · Assassin bugs">
+              <div class="resident-photo">
+                <img src="assets/collection/psyttala-horrida.jpg" alt="Adult Psyttala horrida assassin bug moving across the enclosure floor" width="1600" height="900" loading="lazy" decoding="async" data-placeholder="true-bug">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Assassin bugs</p>
+                <h3 class="scientific-name">Psyttala horrida</h3>
+              </div>
+            </a>
+            <a class="story-link" href="species/psyttala-horrida.html#collection-record"><span><span class="sr-only">Read the story about Psyttala horrida. </span>Even assassins can share</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="psyttala-horrida" data-category="other-invertebrate" data-resident="psyttala">
-          <a class="resident-card-link" href="species/psyttala-horrida.html" aria-label="Read the Psyttala horrida profile">
-          <div class="resident-photo"><img src="assets/collection/psyttala-horrida.jpg" alt="Adult Psyttala horrida assassin bug moving across the enclosure floor" width="1600" height="900" loading="lazy" decoding="async" data-placeholder="true-bug"></div>
-          <div class="resident-copy"><p class="resident-type">Assassin bug</p><h2 class="scientific-name">Psyttala horrida</h2></div>
-          </a>
-        </article>
+          <article class="resident-card" id="pachnoda-marginata" data-category="other-invertebrate" data-resident="pachnoda" data-keywords="colony insect antennae branch">
+            <a class="resident-card-link" href="species/pachnoda-marginata.html" aria-label="View the Pachnoda marginata profile · Sun beetles">
+              <div class="resident-photo">
+                <img src="assets/collection/pachnoda-marginata.jpg" alt="Two adult Pachnoda marginata sun beetles on a branch" width="1600" height="898" loading="lazy" decoding="async" data-placeholder="beetle">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Sun beetles</p>
+                <h3 class="scientific-name">Pachnoda marginata</h3>
+              </div>
+            </a>
+            <a class="story-link" href="species/pachnoda-marginata.html#collection-record"><span><span class="sr-only">Read the story about Pachnoda marginata. </span>Down at beetle level</span><span aria-hidden="true">→</span></a>
+          </article>
 
-        <article class="resident-card" id="pachnoda-marginata" data-category="other-invertebrate" data-resident="pachnoda">
-          <a class="resident-card-link" href="species/pachnoda-marginata.html" aria-label="Read the Pachnoda marginata profile">
-          <div class="resident-photo"><img src="assets/collection/pachnoda-marginata.jpg" alt="Two adult Pachnoda marginata sun beetles on a branch" width="1600" height="898" loading="lazy" decoding="async" data-placeholder="beetle"></div>
-          <div class="resident-copy"><p class="resident-type">Sun beetles</p><h2 class="scientific-name">Pachnoda marginata</h2></div>
-          </a>
-        </article>
+          <article class="resident-card" id="siuzi" data-category="tarantula" data-resident="siuzi" data-keywords="pink foot goliath bird eater digging excavation feeding roach walking">
+            <a class="resident-card-link" href="species/siuzi-theraphosa-apophysis.html" aria-label="View Siuzi’s profile, Theraphosa apophysis · Pinkfoot Goliath birdeater">
+              <div class="resident-photo">
+                <img src="assets/collection/siuzi-theraphosa-apophysis.jpg" alt="Siuzi, a Theraphosa apophysis tarantula, moving among grass and cork" width="1600" height="898" loading="lazy" decoding="async">
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Pinkfoot Goliath birdeater</p>
+                <h3>Siuzi</h3>
+                <p class="resident-species">Theraphosa apophysis</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/siuzi-theraphosa-apophysis.html#collection-record"><span><span class="sr-only">Read the story about Siuzi. </span>Siuzi carrying soil out of her burrow</span><span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </section>
 
-        <article class="resident-card" id="siuzi" data-category="tarantula" data-resident="siuzi">
-          <a class="resident-card-link" href="species/siuzi-theraphosa-apophysis.html" aria-label="Read Siuzi’s Theraphosa apophysis profile">
-          <div class="resident-photo"><img src="assets/collection/siuzi-theraphosa-apophysis.jpg" alt="Siuzi, a Theraphosa apophysis tarantula, moving among grass and cork" width="1600" height="898" loading="lazy" decoding="async"></div>
-          <div class="resident-copy"><p class="resident-type">Tarantula</p><h2>Siuzi</h2><p class="resident-species">Theraphosa apophysis</p></div>
-          </a>
-        </article>
-      </div>
+      <section id="former-profiles" data-collection="former" aria-labelledby="archive-gallery-title">
+        <header class="collection-heading" id="archive-title">
+          <h2 id="archive-gallery-title">Previously kept.</h2>
+          <a class="back-to-search" href="#find-an-animal" hidden>Back to search <span aria-hidden="true">↑</span></a>
+        </header>
+        <div class="resident-grid">
+          <article class="resident-card" id="brachypelma-auratum" data-category="tarantula" data-keywords="flameknee flame knees moulting exoskeleton legs">
+            <a class="resident-card-link" href="species/brachypelma-auratum.html" aria-label="View the Brachypelma auratum profile · Previously kept · Mexican flame-knee tarantula">
+              <div class="resident-photo">
+                <img src="assets/archive/brachypelma-auratum.jpg" alt="A Brachypelma auratum tarantula showing vivid red-orange flame markings across its knees" width="1600" height="1000" loading="lazy" decoding="async">
+                <span class="photo-note">Previously kept</span>
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Mexican flame-knee tarantula</p>
+                <h3 class="scientific-name">Brachypelma auratum</h3>
+              </div>
+            </a>
+            <a class="story-link" href="species/brachypelma-auratum.html#collection-record"><span><span class="sr-only">Read the story about Brachypelma auratum. </span>A tarantula halfway through a moult</span><span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="resident-card" id="caribena-versicolor" data-category="tarantula" data-keywords="pink toe colour color juvenile growth comparison">
+            <a class="resident-card-link" href="species/caribena-versicolor.html" aria-label="View the Caribena versicolor profile · Previously kept · Antilles pinktoe tarantula">
+              <div class="resident-photo">
+                <img class="paired-portrait" src="assets/archive/caribena-versicolor.jpg" alt="Adult and juvenile Caribena versicolor showing magenta and blue life-stage colours" width="1600" height="1000" loading="lazy" decoding="async">
+                <span class="photo-note">Previously kept</span>
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Antilles pinktoe tarantula</p>
+                <h3 class="scientific-name">Caribena versicolor</h3>
+              </div>
+            </a>
+            <a class="story-link" href="species/caribena-versicolor.html#collection-record"><span><span class="sr-only">Read the story about Caribena versicolor. </span>From a tiny blue pinktoe to an adult</span><span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="resident-card" id="orion" data-category="tarantula" data-keywords="male gold legs eyes colour color">
+            <a class="resident-card-link" href="species/omothymus-violaceopes.html" aria-label="View Orion’s profile, Omothymus violaceopes · Previously kept · Deceased · Singapore blue tarantula">
+              <div class="resident-photo">
+                <img src="assets/collection/omothymus-violaceopes.jpg" alt="Orion, an Omothymus violaceopes tarantula, standing vertically on bark" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="photo-note">Previously kept · Deceased</span>
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Singapore blue tarantula</p>
+                <h3>Orion</h3>
+                <p class="resident-species">Omothymus violaceopes</p>
+              </div>
+            </a>
+            <a class="story-link" href="species/omothymus-violaceopes.html#collection-record"><span><span class="sr-only">Read the story about Orion. </span>Remembering Orion</span><span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="resident-card" id="phormingochilus-hatihati" data-category="tarantula" data-keywords="moulting male colour color mature maturity">
+            <a class="resident-card-link" href="species/phormingochilus-hatihati.html" aria-label="View the Phormingochilus hatihati profile · Previously kept · Deceased · Sulawesi tarantula">
+              <div class="resident-photo">
+                <img src="assets/archive/phormingochilus-hatihati-after-full.jpg" alt="Mature male Phormingochilus hatihati resting on cork bark" width="1497" height="1536" loading="lazy" decoding="async">
+                <span class="photo-note">Previously kept · Deceased</span>
+              </div>
+              <div class="resident-copy">
+                <p class="resident-type">Sulawesi tarantula</p>
+                <h3 class="scientific-name">Phormingochilus hatihati</h3>
+              </div>
+            </a>
+            <a class="story-link" href="species/phormingochilus-hatihati.html#collection-record"><span><span class="sr-only">Read the story about Phormingochilus hatihati. </span>Before and after his final moult</span><span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </section>
 
       <section class="feeder-support" aria-labelledby="feeder-support-title">
         <div class="feeder-support-copy">
-          <p class="eyebrow">Support colonies · documented separately</p>
-          <h2 id="feeder-support-title">Feeders are part of responsible husbandry.</h2>
-          <p>I keep feeder colonies for the animals in my collection. They have their own section here, and their feeding, care and breeding are worth keeping track of too.</p>
+          <p class="eyebrow">Feeder colonies</p>
+          <h2 id="feeder-support-title">What about the cockroaches?</h2>
+          <p>I also keep colonies of cockroaches to feed some of the animals you’ve met here. I think they deserve a little space of their own.</p>
         </div>
         <article class="feeder-support-card">
           <img src="assets/kryp/cockroaches-on-cork.jpg" alt="Several feeder cockroaches gathered on cork bark" width="1800" height="1200" loading="lazy" decoding="async">
-          <div><span>Feeder colonies · Blattodea</span><h3>Cockroach feeders</h3><p>The public page stays at group level until each colony’s identification is documented. The Codex can retain feeding records without presenting feeder colonies as collection showpieces.</p></div>
+          <div><span>Feeder colonies · Blattodea</span><h3>Cockroach feeders</h3><p>I’ve grouped the cockroaches together here until I’ve confirmed which species I have in each one.</p></div>
         </article>
       </section>
-
-      <aside class="archive-note" aria-labelledby="archive-title">
-        <h2 id="archive-title">The archive has more stories.</h2>
-        <p>
-          Photographs of species I have kept previously will stay separate from the current collection. They can become the foundation for future species profiles, care notes, and research-led articles without implying that those animals are still in my care.
-        </p>
-      </aside>
-
-      <section class="archive-gallery" aria-labelledby="archive-gallery-title">
-        <header class="archive-gallery-heading">
-          <h2 id="archive-gallery-title">From the former collection.</h2>
-          <p>These profiles follow animals that were previously in my care.</p>
-        </header>
-        <div class="archive-grid">
-          <article class="archive-card">
-            <img src="assets/archive/brachypelma-auratum.jpg" alt="A Brachypelma auratum tarantula showing vivid red-orange flame markings across its knees" width="1600" height="1000" loading="lazy" decoding="async">
-            <a href="species/brachypelma-auratum.html" aria-label="Read the archived Brachypelma auratum species profile">
-              <span class="archive-card-copy"><span class="archive-status">Previously kept · Not currently in the collection</span><h3>Brachypelma auratum</h3><p>Mexican flame-knee tarantula</p></span>
-            </a>
-          </article>
-          <article class="archive-card">
-            <img src="assets/archive/caribena-versicolor.jpg" alt="Adult and juvenile Caribena versicolor showing magenta and blue life-stage colours" width="1600" height="1000" loading="lazy" decoding="async">
-            <a href="species/caribena-versicolor.html" aria-label="Read the archived Caribena versicolor species profile">
-              <span class="archive-card-copy"><span class="archive-status">Previously kept · Not currently in the collection</span><h3>Caribena versicolor</h3><p>Antilles pinktoe tarantula</p></span>
-            </a>
-          </article>
-          <article class="archive-card">
-            <img src="assets/collection/omothymus-violaceopes.jpg" alt="Orion, an Omothymus violaceopes tarantula, standing vertically on bark" width="1600" height="900" loading="lazy" decoding="async">
-            <a href="species/omothymus-violaceopes.html" aria-label="Read Orion’s archived Omothymus violaceopes profile">
-              <span class="archive-card-copy"><span class="archive-status">Previously kept - deceased</span><h3>Orion</h3><p><i>Omothymus violaceopes</i></p></span>
-            </a>
-          </article>
-          <article class="archive-card">
-            <img src="assets/archive/phormingochilus-hatihati-after-full.jpg" alt="Mature male Phormingochilus hatihati resting on cork bark" width="1497" height="1536" loading="lazy" decoding="async">
-            <a href="species/phormingochilus-hatihati.html" aria-label="Read the Phormingochilus hatihati profile">
-              <span class="archive-card-copy"><span class="archive-status">Previously kept · Deceased</span><h3>Phormingochilus hatihati</h3><p>Male · Photographs before and after his final molt</p></span>
-            </a>
-          </article>
-
-        </div>
-      </section>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -1064,42 +1130,6 @@
   </footer>
 
   <script src="assets/specimen-placeholders.js"></script>
-  <script>
-    (() => {
-      const filters = document.querySelector("[data-filters]");
-      const status = document.querySelector("[data-filter-status]");
-      const cards = Array.from(document.querySelectorAll("[data-category]"));
-      if (!filters || !status || cards.length === 0) return;
-
-      const buttons = Array.from(filters.querySelectorAll("[data-filter]"));
-      const labels = {
-        all: "collection entries",
-        tarantula: "tarantulas",
-        "other-spider": "other spiders",
-        "other-invertebrate": "other invertebrates",
-        turtle: "turtle"
-      };
-
-      filters.hidden = false;
-
-      buttons.forEach((button) => {
-        button.addEventListener("click", () => {
-          const selected = button.dataset.filter;
-          let visibleCount = 0;
-
-          buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
-          cards.forEach((card) => {
-            const visible = selected === "all" || card.dataset.category === selected;
-            card.hidden = !visible;
-            if (visible) visibleCount += 1;
-          });
-
-          status.textContent = selected === "all"
-            ? `Showing all ${visibleCount} collection entries`
-            : `Showing ${visibleCount} ${labels[selected]}`;
-        });
-      });
-    })();
-  </script>
+  <script src="assets/collection.js?v=20261226"></script>
 </body>
 </html>

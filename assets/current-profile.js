@@ -144,7 +144,7 @@
       imageWidth: 1600,
       imageHeight: 898,
       alt: "Close portrait of Elvira, a Chilobrachys natanicharum tarantula",
-      intro: "This is Elvira, my Chilobrachys natanicharum. Her common name is the electric blue tarantula. Have a look at the close-up of her legs further down, though. Would you call that blue or purple?",
+      intro: "This is Elvira, my Chilobrachys natanicharum. You’ll often see the species referred to as the electric blue tarantula. I’ll let you decide on the colour once you’ve seen her legs up close.",
       gallery: [
         { file: "elvira-blue-detail.jpg", alt: "Close portrait of Elvira showing violet-blue structural colour on her raised legs", caption: "Electric-blue detail · close view", width: 1600, height: 898 },
         { file: "elvira-retreat.jpg", alt: "Full-body view of Elvira against moss and dark substrate", caption: "Full-body view · 2024", width: 1600, height: 900 },
@@ -324,7 +324,7 @@
       imageWidth: 1600,
       imageHeight: 898,
       alt: "Close portrait of Belinda, a Monocentropus balfouri tarantula, showing blue legs and cream markings among webbed cork",
-      intro: "I keep two Monocentropus balfouri. This is Belinda. See how the silk follows the cork? Have a look at Bella’s entrance as well.",
+      intro: "I keep two Monocentropus balfouri. This is Belinda. Both she and Bella have done quite a bit of redecorating since I put their enclosures together.",
       video: { id: "ghR2QufL78U", title: "The science behind a vivarium: Belinda’s new setup", note: "A longer build and husbandry video centred on Belinda’s enclosure." }
     },
     "omothymus-violaceopes": {
@@ -466,6 +466,7 @@
       alt: "Siuzi, a Theraphosa apophysis tarantula, moving among grass and cork in her enclosure",
       intro: "This is Siuzi, my Theraphosa apophysis. Here she’s walking among cork and grass in her enclosure. In the video below, follow one leg and see where she places it.",
       gallery: [
+        { src: "../assets/learn/behaviour/siuzi-carrying-soil.webp", alt: "Siuzi holding a clump of soil between her mouthparts at the entrance to her burrow", caption: "Carrying soil out of her burrow · Video still", width: 404, height: 303 },
         { file: "siuzi-face.jpg", alt: "Extreme close view of Siuzi’s face and mouthparts", caption: "Face detail · 2025", width: 1600, height: 900 },
         { file: "siuzi-habitat.jpg", alt: "Siuzi holding a large roach after a feeding response", caption: "Feeding response · 2025", width: 1600, height: 898 },
         { file: "siuzi-retreat.jpg", alt: "Siuzi facing outward from beneath a cork retreat", caption: "At the retreat · 2024", width: 1600, height: 900 }
@@ -478,7 +479,7 @@
     "sabrina-brachypelma-hamorii": {
       lifestyle: "A ground-dwelling tarantula associated with terrestrial retreats in seasonally dry parts of western Mexico. Shelter and substrate are central to how the animal uses its space.",
       standout: "The orange bands across the leg joints are the most immediate visual cue. The abdomen also carries defensive urticating hairs, so observation is safer than handling.",
-      inCare: "Sabrina is given deep substrate, a secure retreat, and a dry surface with access to water. Her own feeding and molt records appear separately below."
+      inCare: "I’ve given Sabrina deep substrate, a retreat and access to water. I keep the surface dry and record her <a href=\"#codex-record\">feeds and moults in the Codex</a>."
     },
     "ceratogyrus-darlingi": {
       lifestyle: "A terrestrial southern African tarantula that uses a silk-lined retreat and can reshape the ground around it. The profile photographs show this resident using both shelter and open substrate.",
@@ -488,7 +489,7 @@
     "chilobrachys-fimbriatus": {
       lifestyle: "An Indian, retreat-oriented tarantula that spends much of its time in a burrow or behind dense silk. Its webbing can join substrate, leaves, and enclosure furniture into one structure.",
       standout: "The web is part of the animal's living space, not decoration. Watching how entrances and silk routes change can reveal more than a brief open view of the spider.",
-      inCare: "This resident has produced the layered webbed retreat shown here. Deep substrate, anchor points, and minimal disturbance let that structure remain intact."
+      inCare: "I’ve given my <i>Chilobrachys fimbriatus</i> plenty of substrate to dig in and places to attach the silk. I try to leave the webbing intact."
     },
     "chilobrachys-kaeng-krachan": {
       lifestyle: "This is a hobby locality form rather than a formally described species. The resident is strongly retreat-oriented and has built a broad web sheet around its doorway in the collection.",
@@ -498,7 +499,7 @@
     "elvira-chilobrachys-natanicharum": {
       lifestyle: "A recently described Thai tarantula associated with retreat-based life. Elvira is most often photographed at the boundary between darkness, silk, and the entrance to her shelter.",
       standout: "Electric-blue colour is central to the original description. The authors discuss structural colour in tarantulas, while formal identification rests on the species diagnosis rather than colour alone.",
-      inCare: "Elvira has a deep, secure retreat with web anchor points. See how spiders <a href=\"../spider-behaviour.html#burrowing\">construct and modify retreats</a>. Her personal molt and feeding history is drawn from the Codex rather than inferred from the species name."
+      inCare: "Elvira has a deep retreat and plenty of places to attach her silk. I’ve written more about <a href=\"../spider-behaviour.html#burrowing\">how spiders modify their retreats</a> in the behaviour guide."
     },
     "ruby-chromatopelma-cyaneopubescens": {
       lifestyle: "A terrestrial Venezuelan tarantula notable for laying extensive silk across the surface around its shelter. The species comes from a comparatively dry, exposed landscape.",
@@ -508,17 +509,17 @@
     "grammostola-pulchripes": {
       lifestyle: "A South American tarantula recorded in comparatively humid Argentine habitats, including wet Chaco, eastern Espinal and northern Yungas. The resident’s ground-level shelter and substrate use are documented separately in this collection.",
       standout: "Pale golden bands on the legs give the Chaco golden-knee its familiar common name. The markings remain readable from both overhead and lower viewing angles.",
-      inCare: "Runa has a hide, deep substrate and access to water. I keep track of her feeds and moults in the Codex."
+      inCare: "Runa has a hide, deep substrate and access to water. I keep track of her <a href=\"#codex-record\">feeds and moults in the Codex</a>."
     },
     "linothele-fallax": {
       lifestyle: "A South American curtain-web spider in Dipluridae, not a tarantula. It builds dense sheet and funnel-like silk that links a retreat to the surrounding hunting surface.",
       standout: "The orange carapace, patterned abdomen, and long spinnerets make the animal visually distinct. Its web architecture is an equally important part of the profile.",
-      inCare: "The enclosure provides a dark retreat and many points for silk attachment. Feeding is observed at the web rather than by exposing or handling the resident."
+      inCare: "I’ve given my <i>Linothele fallax</i> a dark retreat and plenty of places to attach silk. I can watch it feed without disturbing the retreat."
     },
     "sonja-mauremys-reevesii": {
       lifestyle: "Reeves's turtle is a freshwater turtle from East Asia. It moves between water and a dry basking area, so swimming, thermoregulation, and access to ultraviolet light all shape daily life.",
       standout: "The three raised keels on the shell are especially noticeable in younger animals. Facial markings and shell texture make Sonja easy to recognise across her photographs.",
-      inCare: "Sonja's record centres on clean water, a fully accessible basking area, heat and UVB, varied feeding, and tracked growth. She is the collection's only vertebrate."
+      inCare: "I keep track of Sonja’s growth and what she eats. She has somewhere to climb all the way out of the water to bask, with heat and UVB lighting."
     },
     "bella-monocentropus-balfouri": {
       lifestyle: "A terrestrial, burrow- and web-associated tarantula from the island of Socotra. Silk can connect the retreat, substrate, and nearby structures into a broad working area.",
@@ -528,7 +529,7 @@
     "belinda-monocentropus-balfouri": {
       lifestyle: "A terrestrial, burrow- and web-associated tarantula from the island of Socotra. Silk can connect the retreat, substrate, and nearby structures into a broad working area.",
       standout: "The blue-and-cream colour pattern is shared at species level, but posture, web placement, feeding, and molt history remain individual. That is why Belinda has her own page.",
-      inCare: "I left Belinda plenty of room around the cork to attach her silk. You can see what she’s done with it in the video."
+      inCare: "I left Belinda plenty of room around the cork to attach her silk. You can see what she’s done with it in the photo."
     },
     "omothymus-violaceopes": {
       lifestyle: "An arboreal Southeast Asian tarantula associated with elevated retreats in trees. A vertical profile, cover, and access routes matter more than open floor area alone.",
@@ -543,17 +544,17 @@
     "psyttala-horrida": {
       lifestyle: "A predatory assassin bug from tropical Africa. Like other reduviids, it uses a piercing-sucking rostrum to subdue prey and take in liquefied tissues.",
       standout: "The rough, sculpted body and long legs make the insects look almost plant-like at rest. Their predatory mouthparts also mean they should not be handled casually.",
-      inCare: "The colony includes multiple sexes and life stages. Ventilation, climbing structure, secure containment, and carefully sized live prey are tracked at colony level."
+      inCare: "I keep both adults and nymphs. I record feeds for the colony as a whole. I’d have quite a job keeping track of who ate what."
     },
     "pachnoda-marginata": {
       lifestyle: "A flower chafer whose adult and larval lives use very different resources. Adults visit fruit and flowers, while the grubs develop within rich, decomposing organic material.",
       standout: "The patterned wing covers are the obvious feature, but the complete life cycle—from buried grub to active adult—makes a colony especially useful for observation.",
-      inCare: "This mixed colony is tracked as a group. Adult feeding, substrate condition, larvae, pupation, and emerging beetles can all become part of the public record."
+      inCare: "I keep track of the colony as a whole, from the larvae down in the substrate to the adult beetles you can see here."
     },
     "siuzi-theraphosa-apophysis": {
       lifestyle: "A very large terrestrial tarantula from northern South America that uses ground shelter and excavated retreats. Its scale makes secure footing and deep substrate especially important.",
       standout: "Siuzi’s close portraits show the dense setae, eye cluster and mouthparts at a scale that wider photographs can hide. Explore the <a href=\"../spider-anatomy.html#front-end\">eyes, fangs and pedipalps</a> in the anatomy guide. These are visible features of the pictured animal.",
-      inCare: "Siuzi has a spacious terrestrial setup, deep substrate, a retreat, water, and close condition monitoring. Her care history includes a documented health case on the Introvertebrates channel."
+      inCare: "I’ve given Siuzi deep substrate to dig in and a retreat. I’ve also documented <a href=\"#watch-f3f4iNm1e7k\">what happened when I found mould on Siuzi</a> on the channel."
     }
   };
 
@@ -791,30 +792,146 @@
   };
 
   const collectionStories = {
-    "sabrina-brachypelma-hamorii": "You can see the orange markings quite well in the stills. In the video, try following just one of those knees as Sabrina makes her way between the pieces of bark.",
-    "ceratogyrus-darlingi": "In one photo you can see Gunnar out in the open. In another, he’s looking out of his retreat. How much of him can you see before you spot his eyes?",
-    "chilobrachys-fimbriatus": "I filmed the rehousing as well. Compare the space I gave this spider to work with and what it’s done with all that silk since.",
-    "chilobrachys-kaeng-krachan": "I use the name “Kaeng Krachan” for this spider. It’s the name you’ll hear in the hobby. I’ve kept it here as well so you can find the paludarium build and the feeding clips together.",
-    "elvira-chilobrachys-natanicharum": "Have a look at the close-up first, then at the photo of Elvira’s whole body. Where else can you see that colour?",
-    "ruby-chromatopelma-cyaneopubescens": "When I filmed Ruby here, she already had her prey. Try following just one of her feet as she turns on the silk.",
-    "grammostola-pulchripes": "Runa’s legs are probably what caught your eye first. Now have a look at her carapace. Can you see the fine hairs radiating out from the centre?",
-    "linothele-fallax": "My Linothele fallax gave me a pulse of 200 almost as soon as I unboxed it. In the photos here, look at how much silk surrounds its retreat. That’s where I watch it feed.",
-    "sonja-mauremys-reevesii": "Sonja is the only vertebrate in my collection. In the video you can see her home, and in the photos you can look for the stripes around her head and the three ridges along her shell. Her shell is part of her skeleton. Have a look at <a href=\"../spider-anatomy.html#molting\">what happens to a spider’s outer skeleton as it grows</a> and compare the two.",
-    "bella-monocentropus-balfouri": "Follow the silk towards the opening in Bella’s photos. Which part of her can you still see when she’s tucked away?",
-    "belinda-monocentropus-balfouri": "I filmed Belinda’s vivarium too. Look for the piece of cork and see how much of its surface you can still make out through the silk.",
-    "omothymus-violaceopes": "Orion was the individual behind this profile. His photographs, video, and collection record preserve his story while keeping the species’ accepted modern name and natural history clear.",
-    "clara-psalmopoeus-irminia": "You’ve seen Clara peeking through the leaves. In the photo of her climbing, have a look at where she puts the tips of her legs against the bark.",
-    "psyttala-horrida": "I’ve kept this Psyttala horrida colony for several years. Compare the young nymph with the adult in the photos. Their colour and shape change so much as they grow that you could easily mistake them for different insects.",
-    "pachnoda-marginata": "The photo I’d like you to look at here is the one taken from the front. How much of the beetle’s head can you actually see when you look down at it from above?",
-    "siuzi-theraphosa-apophysis": "I filmed Siuzi carrying soil out of her burrow. You can <a href=\"../spider-behaviour.html#burrowing\">watch her at the entrance</a> and compare that with the way she walks over the bark here."
+    "sabrina-brachypelma-hamorii": {
+      "heading": "One knee at a time.",
+      "paragraphs": [
+        "I photographed Sabrina at the entrance to her retreat in 2024. In the close-up from 2026 you can pick out individual hairs in those orange patches on her knees.",
+        "Now try following one knee as <a href=\"#observation-video\">Sabrina walks between the pieces of bark</a>. You’d think it would be fairly easy to keep track of one bright orange knee. Well, she does have eight of them."
+      ]
+    },
+    "ceratogyrus-darlingi": {
+      "heading": "Where’s Gunnar?",
+      "paragraphs": [
+        "Photographing the horn on Gunnar’s carapace sounds easy enough. It’s a bit trickier when all you can see is the front end of a tarantula sticking out of a hole.",
+        "I did manage to photograph him out on the sand as well. Compare that with the shot looking into his retreat. How much of Gunnar can you actually make out in there?"
+      ]
+    },
+    "chilobrachys-fimbriatus": {
+      "heading": "Blink and you’ll miss it.",
+      "paragraphs": [
+        "I filmed the whole process of <a href=\"#watch-iPIhIsNKUaY\">rehousing my <i>Chilobrachys fimbriatus</i></a>. I also filmed a feeding strike. One of those videos is considerably shorter than the other.",
+        "You can see <a href=\"#watch-ZLVfP3GRFzE\">the same strike twice</a>, first at normal speed and then in slow motion. If you missed the spider altogether the first time around, have a look at the webbing in the photos below."
+      ]
+    },
+    "chilobrachys-kaeng-krachan": {
+      "heading": "A few alterations.",
+      "paragraphs": [
+        "You can spend quite a bit of time putting together a paludarium. Then you add a <i>Chilobrachys</i> sp. “Kaeng Krachan” and watch it cover the place in silk.",
+        "I photographed the paludarium in 2025. In the 2026 photo you can see the spider on a sheet of webbing. And if you’re wondering what happens to a dubia roach on there, <a href=\"#watch-HsXclIsdbiE\">I filmed the catch and the meal that followed</a>."
+      ]
+    },
+    "elvira-chilobrachys-natanicharum": {
+      "heading": "Blue or purple?",
+      "paragraphs": [
+        "I could quite easily have filled this page with close-ups of Elvira’s legs. You can probably see why. I’ve included a photo of her whole body as well, so you can see just how little of her is actually that colour.",
+        "There’s something else I’ve photographed in her enclosure that I find just as fascinating. Have a look at <a href=\"../spider-anatomy.html#silk\">the amount of silk she’s put down around her retreat</a>."
+      ]
+    },
+    "ruby-chromatopelma-cyaneopubescens": {
+      "heading": "After the catch.",
+      "paragraphs": [
+        "I’ve put together <a href=\"#watch-SYVBvfz9fh8\">a video of Ruby’s feeding strikes</a>. It would be very easy to turn off the camera once she’s caught her prey. You’d miss the little dance that follows.",
+        "In <a href=\"#observation-video\">this clip</a> she’s already got hold of her meal. As she turns on the silk, try following her front legs. I’ve put the same clip in the anatomy guide so you can <a href=\"../spider-anatomy.html#ruby-in-motion\">slow it down</a> as well."
+      ]
+    },
+    "grammostola-pulchripes": {
+      "heading": "Beyond the gold.",
+      "paragraphs": [
+        "I took these three photos of Runa in 2024. Even in the widest shot, when you can see the cork and the plants around her, those golden bands are quite easy to pick out.",
+        "What I like about the view from above is all the detail you get on her carapace. Enlarge <a class=\"profile-photo-link\" href=\"../assets/collection/runa-dorsal-portrait-2026.jpg\">the photo at the top</a> and follow the fine hairs out from the middle. Can you see the pattern they make?"
+      ]
+    },
+    "linothele-fallax": {
+      "heading": "A rather lively arrival.",
+      "paragraphs": [
+        "My <i>Linothele fallax</i> gave me a pulse of 200 almost as soon as I unboxed it. I have to say, it’s a lot easier to appreciate just how fast this spider is when I can play the footage back in slow motion.",
+        "In the photos from 2025 you can see the web stretching out from the retreat. Now <a href=\"#watch-93NbTdoMkYI\">watch what happens when a roach touches it</a>. That’s the alarm system at work."
+      ]
+    },
+    "sonja-mauremys-reevesii": {
+      "heading": "Sonja gets company.",
+      "paragraphs": [
+        "I’ve filmed <a href=\"#watch-lEVuJhaAlNY\">Sonja’s new home</a> and, a little later, <a href=\"#watch-2UgmTqdbPwI\">what happened when I introduced her to her new tankmates</a>. Yes, there are fish on Introvertebrates as well.",
+        "In the close-up you can follow the stripes around her head. Further back you’ll find three ridges running along her shell. The shell is part of her skeleton, which makes it quite an interesting comparison with <a href=\"../spider-anatomy.html#molting\">what a spider leaves behind when it moults</a>."
+      ]
+    },
+    "bella-monocentropus-balfouri": {
+      "heading": "Finding Bella.",
+      "paragraphs": [
+        "In 2024 I photographed Bella up close, at the entrance to her retreat and out on the webbing. If I’d only shown you the close-up, you’d have missed quite a bit of her handiwork.",
+        "Start at the edge of the web and see if you can follow it back to her retreat. Then have a look at what <a href=\"./belinda-monocentropus-balfouri.html#collection-record\">Belinda, my other <i>Monocentropus balfouri</i></a>, has done with a piece of cork."
+      ]
+    },
+    "belinda-monocentropus-balfouri": {
+      "heading": "Before the silk.",
+      "paragraphs": [
+        "One of the advantages of filming a vivarium build is that I can go back and see what the enclosure looked like before the spider moved in. That comes in quite handy with a <i>Monocentropus balfouri</i>.",
+        "Pick out a piece of cork in <a href=\"#watch-ghR2QufL78U\">the video of me putting Belinda’s home together</a>. Then have another look at the photo of her. How much of the cork can you still see through the silk?"
+      ]
+    },
+    "omothymus-violaceopes": {
+      "heading": "Remembering Orion.",
+      "paragraphs": [
+        "Orion has since passed away. I’m glad I got these photos of him. In the one from 2024 you can see just how much space he took up with those long legs stretched out on the bark. In 2025 I got close enough to photograph his eyes.",
+        "For a spider I’d probably have described as blue, there’s an awful lot of gold in that last close-up. If you find the colours as fascinating as I do, have a look at <a href=\"./phormingochilus-hatihati.html#collection-record\">my male <i>Phormingochilus hatihati</i> before and after his final moult</a> as well."
+      ]
+    },
+    "clara-psalmopoeus-irminia": {
+      "heading": "Face to face.",
+      "paragraphs": [
+        "In the photo from 2024 Clara is tucked away in her retreat. A lot of leg fits in there. You get a much better idea of just how much in the photo I took of her climbing in 2025.",
+        "My close-up of her eyes ended up in <a href=\"../spider-anatomy.html#eyes\">the anatomy guide</a>. Even with the photo enlarged, I think you’ll find it a bit of a challenge to count all eight among those hairs."
+      ]
+    },
+    "psyttala-horrida": {
+      "heading": "Room for one more.",
+      "paragraphs": [
+        "I’ve kept this colony of <i>Psyttala horrida</i> for several years. When you <a href=\"#watch-VLf5ceSdyA4\">watch them feeding together</a>, keep an eye on the roach. There’s a tiny nymph in there helping itself as well.",
+        "That roach is absolutely massive compared to the little one. I’ve included a close-up of a nymph below so you can see what you’re looking for. Apparently even assassins can share."
+      ]
+    },
+    "pachnoda-marginata": {
+      "heading": "Down at beetle level.",
+      "paragraphs": [
+        "If I point the camera down into the enclosure I get a lovely shot of the backs of my sun beetles. It doesn’t tell you much about what’s going on at the other end, though.",
+        "Have a look at the photo taken head-on. Then <a href=\"#observation-video\">watch the beetle on the branch</a>. How much are the antennae moving compared with the front legs?"
+      ]
+    },
+    "siuzi-theraphosa-apophysis": {
+      "heading": "A bit of landscaping.",
+      "paragraphs": [
+        "In one of the photos below you can see Siuzi with a rather large roach. In the first one she’s got hold of something else entirely. Can you tell what it is?",
+        "I filmed Siuzi <a href=\"../spider-behaviour.html#burrowing\">carrying soil out of her burrow</a>. Apparently there’s always room for a few improvements once I’ve finished setting up an enclosure. You can also <a href=\"#observation-video\">watch her make her way over the bark</a>."
+      ]
+    },
+    "morgana-ephebopus-murinus": {
+      "heading": "Meeting Morgana.",
+      "paragraphs": [
+        "I introduced Morgana, <a href=\"./helle-idiothele-mira.html#collection-record\">Helle</a> and my <a href=\"./lasiodora-klugi.html#collection-record\"><i>Lasiodora klugi</i></a> in <a href=\"#watch-QEOpwJFTqX0\">the same video</a>. That’s where you’ll get to see Morgana herself.",
+        "The <i>Ephebopus murinus</i> in the photo at the top of this page is another individual. I’ve included it because it gives you such a good look at those pale markings. A skeleton tarantula is quite an appropriate name, don’t you think?"
+      ]
+    },
+    "helle-idiothele-mira": {
+      "heading": "Mind the gap.",
+      "paragraphs": [
+        "Of the three tarantulas I introduced in <a href=\"#watch-QEOpwJFTqX0\">this video</a>, Helle is the one with a front door. And a rather well camouflaged one at that.",
+        "In <a href=\"#watch-OSbbMSWjZMU\">the clip of her opening it</a>, look for the tips of her legs just underneath the lid. I used this close-up in my article about <a href=\"../research/mauritian-tidal-trapdoor-spider/\">a very different trapdoor spider on Mauritius</a> as well."
+      ]
+    },
+    "lasiodora-klugi": {
+      "heading": "Then and now.",
+      "paragraphs": [
+        "I’ve kept <i>Lasiodora klugi</i> before. If you scroll between the two photos you might think I’ve managed to document quite a growth spurt. There are actually two different spiders on this page.",
+        "The one at the top is the youngster I <a href=\"#watch-QEOpwJFTqX0\">introduced along with Morgana and Helle</a>. The adult below is one I used to keep. I picked that photo for <a href=\"../research/blue-tarantulas-may-be-easier-to-tell-apart-by-color-than-by-body-shape/\">my article on tarantula colour</a> because you can see those reddish hairs so well."
+      ]
+    }
   };
-
 
   // New resident profiles; captions describe the species and visible details.
   Object.assign(profiles, {
   "morgana-ephebopus-murinus": {
     "seoTitle": "Ephebopus murinus – Skeleton Tarantula | Introvertebrates",
-    "seoDescription": "Discover Ephebopus murinus, a South American burrowing tarantula with pale skeleton-like leg markings. Explore taxonomy, retreats and photos of Morgana.",
+    "seoDescription": "Meet Morgana in my video and see how the South American burrowing tarantula Ephebopus murinus got its common name, the skeleton tarantula.",
     "resident": "Morgana",
     "species": "Ephebopus murinus",
     "group": "Tarantula",
@@ -845,7 +962,7 @@
     "imageHeight": 1088,
     "alt": "Ephebopus murinus showing pale leg markings on dark legs",
     "intro": "Morgana is my Ephebopus murinus. Have a look at the pale markings on the legs in this species photo and you’ll probably see where the name skeleton tarantula comes from.",
-    "portraitCaption": "Ephebopus murinus · Pale leg markings",
+    "portraitCaption": "Another Ephebopus murinus · See Morgana in the video",
     "commonName": "Skeleton tarantula",
     "gallery": [],
     "video": null,
@@ -883,7 +1000,15 @@
     "intro": "This is Helle, my Idiothele mira. Can you spot her trapdoor? Try pausing the video before she opens it. It’s a lot easier to find once you know where to look.",
     "portraitCaption": "Helle",
     "commonName": "Blue-foot baboon tarantula",
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "../assets/research/helle-idiothele-mira-trapdoor.jpg",
+        "alt": "Helle’s front legs emerging from under the soil-covered lid of her burrow",
+        "caption": "Helle lifting her trapdoor",
+        "width": 1040,
+        "height": 924
+      }
+    ],
     "video": null,
     "hideInstagram": true,
     "conservationReview": "Taxonomy and linked literature reviewed 18 October 2026. A Red List category and international trade status are not asserted here without a verified assessment or listing.",
@@ -916,7 +1041,7 @@
     "imageWidth": 893,
     "imageHeight": 853,
     "alt": "Close portrait of the current Lasiodora klugi showing its eyes, dark carapace and reddish abdominal hairs on soil",
-    "intro": "This is the Lasiodora klugi I keep now. Look just behind the dark carapace and you’ll see the reddish hairs on the abdomen. Further down you’ll find the adult I used to keep as well.",
+    "intro": "This is my Lasiodora klugi. Can you spot the eyes among all those hairs? Have a look just above the mouthparts, right at the front of the carapace.",
     "portraitCaption": "Lasiodora klugi · Current resident",
     "commonName": "Bahia scarlet tarantula",
     "gallery": [
@@ -973,11 +1098,6 @@
     "defence": "Lasiodora possesses urticating setae. These defensive hairs are part of the biology reviewed in the genus revision. Defensive responses vary with context and should not be reduced to a fixed temperament label.",
     "inference": "A stable, substrate-focused enclosure and accessible shelter follow from a terrestrial body plan. Precise measurements and environmental observations should be recorded for the individual instead of copied from a generic care chart."
   }
-});
-  Object.assign(collectionStories, {
-  "morgana-ephebopus-murinus": "Morgana is the female I keep. The spider in the photo is another Ephebopus murinus. You can meet Morgana in the video below.",
-  "helle-idiothele-mira": "I’ve included a <a href=\"../research/mauritian-tidal-trapdoor-spider/\">close-up of Helle lifting the lid</a> in my article about another trapdoor spider. Can you spot her front legs underneath it?",
-  "lasiodora-klugi": "I’ve kept this species before. The <a href=\"../research/blue-tarantulas-may-be-easier-to-tell-apart-by-color-than-by-body-shape/\">adult in this article</a> was a different individual. Compare the reddish hairs on the abdomen in the two photos."
 });
   Object.assign(conservationProfiles, {
   "morgana-ephebopus-murinus": {
@@ -1082,7 +1202,7 @@
   };
 
   profiles["omothymus-violaceopes"].collectionLabel = "Previously kept - deceased";
-  collectionStories["omothymus-violaceopes"] = "Orion has since passed away. Here he is on the bark in 2024 and up close in 2025. If you’re curious about the change a male can go through at maturity, I photographed my <a href=\"./phormingochilus-hatihati.html#collection-record\">Phormingochilus hatihati before and after his final moult</a>.";
+
 
   for (const [profileKey, plan] of Object.entries(profileReferencePlans)) {
     const profile = profiles[profileKey];
@@ -1316,13 +1436,10 @@
   const namedResident = !profile.resident.startsWith("Current ");
   const title = namedResident ? profile.resident : profile.species;
   const subtitle = isFormerResident ? "Former collection resident" : namedResident ? `Meet ${profile.resident}` : profile.group;
-  const collectionHeading = isFormerResident
-    ? `${profile.resident}’s archive.`
-    : namedResident
-    ? `Meet ${profile.resident}.`
-    : profile.resident.toLowerCase().includes("colony")
-      ? "A living colony."
-      : "A living resident.";
+  const story = collectionStories[key];
+  const storyLabel = isFormerResident ? `Remembering ${profile.resident}`
+    : namedResident ? `Meet ${profile.resident}`
+    : profile.resident === "Current colony" ? "Meet the colony" : "In my collection";
   // Comparisons readers can make in the photographs and clips. Four profiles
   // are standalone HTML, so their card details live alongside the links.
   const otherProfiles = {
@@ -1427,7 +1544,10 @@
               </a>`;
   }).join("");
   const isSpider = profile.family === "Theraphosidae" || profile.family === "Dipluridae";
-  const gallery = Array.isArray(profile.gallery) ? profile.gallery : [];
+  const gallery = (profile.gallery || []).map((photo) => ({
+    ...photo,
+    src: photo.src || `../assets/species/${key}/${photo.file}`
+  }));
   const fieldGuide = fieldGuides[key];
   const deeperHistory = naturalHistorySections[key];
   const conservationProfile = conservationProfiles[key];
@@ -1515,13 +1635,13 @@
           <p class="species-lede">${profile.intro}</p>
           ${profile.collectionLabel ? `<p class="archive-profile-status">${profile.collectionLabel}</p>` : ""}
           <div class="hero-actions">
-            <a class="button button-primary" href="#natural-history">Explore the species</a>
-            <a class="button" href="#collection-record">${isFormerResident ? `View ${profile.resident}’s archive` : namedResident ? `Meet ${profile.resident}` : "Collection record"}</a>
+            <a class="button button-primary" href="#collection-record">${storyLabel}</a>
+            <a class="button" href="#natural-history">Explore the species</a>
             <a class="button" href="../collection.html">${isFormerResident ? "Back to collection" : "Back to all residents"}</a>
           </div>
         </div>
         <figure class="hero-portrait">
-          <img src="../assets/collection/${profile.image}" alt="${profile.alt}" width="${profile.imageWidth || 1600}" height="${profile.imageHeight || 898}" loading="eager" fetchpriority="high">
+          <a class="profile-photo" href="../assets/collection/${profile.image}"><img src="../assets/collection/${profile.image}" alt="${profile.alt}" width="${profile.imageWidth || 1600}" height="${profile.imageHeight || 898}" loading="eager" fetchpriority="high"></a>
           <figcaption>${profile.portraitCaption || `${profile.resident} · ${profile.species}`}${profile.portraitOriginal ? ` · <a href="../assets/collection/${profile.portraitOriginal}">View original photograph</a>` : ""}</figcaption>
         </figure>
       </section>
@@ -1532,6 +1652,25 @@
         <div class="fact"><span class="fact-label">Native range</span><span class="fact-value">${profile.range}</span></div>
         <div class="fact"><span class="fact-label">Taxonomy</span><span class="fact-value">${profile.taxonomicStatus}</span></div>
         <div class="fact"><span class="fact-label">Sex</span><span class="fact-value">${profile.sex}</span></div>
+      </section>
+
+      <section class="profile-section species-shell profile-story" id="collection-record" aria-labelledby="collection-record-title">
+        <header class="section-heading"><p class="section-kicker">${isFormerResident ? "From my former collection" : "Life in my collection"}</p><h2 id="collection-record-title">${story.heading}</h2></header>
+        <div class="section-copy">
+          <div class="keeper-story">
+            ${story.paragraphs.map((paragraph) => `<p>${paragraph}</p>`).join("\n            ")}
+          </div>
+          ${gallery.length > 0 ? `
+            <div class="photo-gallery" aria-label="Photographs of ${title}">
+              ${gallery.map((photo) => `
+                <figure class="photo-card">
+                  <a class="profile-photo" href="${photo.src}"><img src="${photo.src}" alt="${photo.alt}" width="${photo.width || 1600}" height="${photo.height || 898}" loading="lazy" decoding="async"></a>
+                  ${photo.caption ? `<figcaption>${photo.caption}</figcaption>` : ""}
+                </figure>
+              `).join("")}
+            </div>
+          ` : ""}
+        </div>
       </section>
 
       <section class="profile-section species-shell" id="natural-history" aria-labelledby="natural-history-title">
@@ -1608,23 +1747,6 @@
         </div>
       </section>
 
-      <section class="profile-section species-shell" id="collection-record" aria-labelledby="collection-record-title">
-        <header class="section-heading"><p class="section-kicker">${isFormerResident ? "Former collection record" : "Life in the collection"}</p><h2 id="collection-record-title">${collectionHeading}</h2></header>
-        <div class="section-copy">
-          <p class="alma-intro">${collectionStories[key]}</p>
-          ${gallery.length > 0 ? `
-            <div class="photo-gallery" aria-label="Photographs of ${title}">
-              ${gallery.map((photo) => `
-                <figure class="photo-card">
-                  <img src="${photo.src || `../assets/species/${key}/${photo.file}`}" alt="${photo.alt}" width="${photo.width || 1600}" height="${photo.height || 898}" loading="lazy" decoding="async">
-                  ${photo.caption ? `<figcaption>${photo.caption}</figcaption>` : ""}
-                </figure>
-              `).join("")}
-            </div>
-          ` : ""}
-        </div>
-      </section>
-
       ${!profile.hideInstagram ? `
       <section class="profile-section species-shell profile-instagram-section" id="instagram-posts" data-instagram-profile="${key}" hidden aria-labelledby="instagram-profile-title">
         <header class="section-heading"><p class="section-kicker">From Instagram</p><h2 id="instagram-profile-title">Posts &amp; reels.</h2></header>
@@ -1658,7 +1780,7 @@
         <div class="section-copy">
           <div class="related-profile-grid profile-youtube-grid">
             ${relatedChannelVideos.map((video) => `
-              <a class="related-profile-card profile-youtube-card" data-youtube-video="${video.id}" href="https://www.youtube.com/${video.kind === "short" ? "shorts/" : "watch?v="}${video.id}" target="_blank" rel="noopener noreferrer">
+              <a class="related-profile-card profile-youtube-card" id="watch-${video.id}" data-youtube-video="${video.id}" href="https://www.youtube.com/${video.kind === "short" ? "shorts/" : "watch?v="}${video.id}" target="_blank" rel="noopener noreferrer">
                 <span class="related-profile-copy">
                   <span class="profile-video-label">${video.kind === "short" ? "YouTube Short" : "YouTube video"}${video.published ? ` · <time datetime="${video.published}">${videoDate(video.published)}</time>` : ""}</span>
                   <strong>${escapeProfileHtml(video.title)}</strong>
@@ -1672,7 +1794,7 @@
       </section>
       ` : ""}
 
-      <section class="profile-section species-shell" aria-labelledby="codex-title">
+      <section class="profile-section species-shell" id="codex-record" aria-labelledby="codex-title">
         <header class="section-heading"><p class="section-kicker">Personal observations</p><h2 id="codex-title">From the Codex.</h2></header>
         <div class="section-copy">
           <div class="codex-panel" data-codex-profile="${key}">

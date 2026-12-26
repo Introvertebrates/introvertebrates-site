@@ -589,10 +589,6 @@ body[data-profile="lasiodora-klugi"] .hero-portrait img {
   background: rgba(207, 175, 112, 0.055);
 }
 
-.alma-intro {
-  max-width: 760px;
-}
-
 .photo-gallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -631,7 +627,8 @@ body[data-profile="lasiodora-klugi"] .hero-portrait img {
   padding: 16px 18px;
   overflow-wrap: anywhere;
   color: #c2d2da;
-  font-size: 0.73rem;
+  font-size: 0.87rem;
+  line-height: 1.55;
 }
 
 .profile-video-card {
@@ -1385,4 +1382,164 @@ body[data-profile="lasiodora-klugi"] .hero-portrait img {
 
 .profile-more-social li {
   margin-top: 10px;
+}
+
+/* The keeper's story and the species account have separate headings and anchors. */
+.profile-story .section-heading h2 {
+  font-size: clamp(2.1rem, 3.5vw, 3.3rem);
+  line-height: 1.09;
+  overflow-wrap: anywhere;
+}
+
+.keeper-story {
+  max-width: 65ch;
+  padding-inline-start: clamp(15px, 2.4vw, 28px);
+  border-left: 2px solid rgba(20, 241, 196, .55);
+}
+
+.keeper-story p {
+  margin: 0;
+  color: #d2e1e9;
+  font-size: clamp(1.04rem, 1.45vw, 1.16rem);
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+}
+
+.keeper-story p + p { margin-top: 1em; }
+
+.keeper-story a,
+.species-lede a {
+  color: var(--species-teal);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+
+.profile-youtube-card:target {
+  outline: 2px solid var(--species-teal);
+  outline-offset: 4px;
+}
+
+.profile-photo {
+  position: relative;
+  display: block;
+  cursor: zoom-in;
+}
+
+.profile-photo:focus-visible { outline-offset: -4px; }
+
+.profile-photo::after {
+  content: "";
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  border: 1px solid #ffffff52;
+  border-radius: 50%;
+  background: #03111cca url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15l6 6M7 10h6M10 7v6'/%3E%3C/svg%3E") center no-repeat;
+  pointer-events: none;
+}
+
+.profile-photo:hover::after,
+.profile-photo:focus-visible::after { border-color: var(--species-teal); }
+
+.hero-portrait figcaption { pointer-events: none; }
+.hero-portrait figcaption a { pointer-events: auto; }
+
+/* Keep both halves of the juvenile/adult comparison visible. */
+.hero-portrait.paired-portrait,
+.hero-portrait.paired-portrait img {
+  min-height: 0;
+  height: auto;
+}
+
+.paired-portrait::after { display: none; }
+.paired-portrait figcaption {
+  position: static;
+  padding: 14px 18px;
+}
+
+html:has(.profile-viewer[open]) { overflow: hidden; }
+.profile-viewer {
+  width: fit-content;
+  max-width: calc(100vw - 20px);
+  max-height: 96vh;
+  max-height: 96dvh;
+  padding: 0;
+  border: 1px solid var(--species-line);
+  border-radius: 20px;
+  background: var(--species-surface);
+  color: var(--species-text);
+  overscroll-behavior: contain;
+}
+
+.profile-viewer::backdrop { background: rgba(0, 5, 9, .92); }
+.profile-viewer figure { margin: 0; }
+
+.profile-viewer img {
+  display: block;
+  margin: auto;
+  max-width: 100%;
+  max-height: 70vh;
+  max-height: max(35dvh, 96dvh - 195px);
+  object-fit: contain;
+}
+
+.profile-viewer figcaption {
+  max-width: 64ch;
+  margin: auto;
+  padding: 12px 16px 0;
+  font-size: .95rem;
+  line-height: 1.5;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.profile-viewer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px;
+  font-size: .92rem;
+}
+
+.profile-viewer-bar:first-child {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding-left: 18px;
+  background: var(--species-surface);
+}
+
+.profile-viewer-bar [data-count] { color: #bcd5dd; }
+.profile-viewer-bar a {
+  margin-inline: auto;
+  padding-block: 14px;
+  color: var(--species-teal);
+}
+
+.profile-viewer-bar button {
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #34555e;
+  border-radius: 24px;
+  background: #10242e;
+  color: var(--species-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.profile-viewer-bar button:hover { border-color: var(--species-teal); }
+
+@media (max-width: 920px) {
+  .profile-story { gap: 22px; }
+}
+
+@media (max-width: 700px) {
+  .profile-story { padding-block: 48px; }
+  .profile-story .section-heading h2 { font-size: clamp(2rem, 8vw, 2.75rem); }
+  .profile-viewer-bar button { padding-inline: 9px; }
 }

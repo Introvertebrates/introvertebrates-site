@@ -445,8 +445,8 @@
     "siuzi-theraphosa-apophysis": {
       resident: "Siuzi",
       species: "Theraphosa apophysis",
-      seoTitle: "Theraphosa apophysis Tarantula (Siuzi) | Introvertebrates",
-      seoDescription: "Meet Siuzi, a female Theraphosa apophysis tarantula. Explore photographs, natural history, habitat, feeding observations, and evidence-based sources.",
+      seoTitle: "Siuzi, my Theraphosa apophysis tarantula | Introvertebrates",
+      seoDescription: "Watch Siuzi carry soil out of her burrow. I’ve put together my photos, feeding observations and video of this female Theraphosa apophysis.",
       group: "Tarantula",
       sex: "Confirmed female",
       family: "Theraphosidae",

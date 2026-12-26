@@ -9,7 +9,9 @@ if (main && !document.querySelector('.kk-reading-bar')) {
   bar.className = 'kk-reading-bar kk-wrap';
   bar.setAttribute('aria-label', 'Lesestøtte');
   bar.innerHTML = '<div class="kk-reading-options"><span>Les på din måte</span><button type="button" data-reading-size aria-pressed="false"><span aria-hidden="true">Aa</span> Større tekst</button><label>Lesetempo <select data-reading-rate><option value="0.75">Rolig</option><option value="0.9" selected>Vanlig</option><option value="1.1">Raskere</option></select></label></div><p data-reading-availability>Du kan velge større tekst og lytte til forklaringene.</p>';
-  main.before(bar);
+  const film = main.querySelector('.kk-watch');
+  if (film) film.after(bar);
+  else main.before(bar);
   const sizeButton = bar.querySelector('[data-reading-size]');
   const setSize = enlarged => {
     body.classList.toggle('kk-large-text', enlarged);

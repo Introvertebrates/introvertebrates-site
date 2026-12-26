@@ -1,12 +1,13 @@
 ---
 title: What happens when a jumping spider falls asleep?
-seo_title: Do Jumping Spiders Sleep? REM-Like Sleep Explained
-seo_description: Discover REM-like sleep in jumping spiders, from moving retinas and twitching legs to evidence for two-stage sleep. Could spiders dream?
+seo_title: "Do jumping spiders sleep with their eyes open?"
+seo_description: "Jumping spiders have no eyelids to close. So how did researchers spot signs of REM-like sleep? Have a look at what moves behind those big eyes."
 description: Translucent spiderlings revealed regular bouts of moving retinas, twitching limbs and curled legs—a striking pattern resembling REM sleep.
 category: Behaviour & cognition
 posted_date: 2026-10-16
+last_modified_at: 2026-12-26
 source_date: 2022-08-08
-summary: "How do you tell whether a spider’s eyes are moving when the lenses stay put? In very young jumping spiders you can actually see the retinas moving inside the head. Overnight footage of 34 Evarcha arcuata spiderlings caught repeated bouts of retinal movement, twitching and leg curling that resemble REM sleep."
+summary: "Jumping spiders sleep with their eyes open. They don’t have eyelids to close. What I find fascinating is that if you look at a spiderling at just the right age, you can actually see the retinas moving inside its head."
 why_it_matters: REM-like behaviour in a tiny, distantly related visual hunter could help researchers investigate how active sleep evolved and what it does. The observations are compelling, but they do not establish that spider sleep is physiologically identical to human REM sleep—or that spiders dream.
 social_image: "/assets/research/jumping-spider-retinal-motion.webp"
 social_image_alt: "Two schematics of a spiderling’s principal eye show the same lens fixed at the front and the retinal tube angled in a different direction behind it."
@@ -24,14 +25,14 @@ related_links:
     note: "Place the sleep discoveries in the wider context of spider behaviour."
 ---
 
-<h2>A window into a sleeping spider</h2>
+<h2>How can you tell when a jumping spider is asleep?</h2>
+
+<p>If I took a photo of a jumping spider sitting perfectly still, could you tell me whether it was asleep? I couldn’t. For that, I’d want to know what happened before and after I took the picture.</p>
+
+<p>In a jumping spider’s <a href="/spider-anatomy.html#front-end">two large front eyes</a>, the lenses stay put. The retinal tubes behind them can move. For a short time after a spiderling emerges, its outer covering is still translucent enough to film those movements.</p>
 
 <p>
-  Jumping spiders cannot move the lenses of their principal eyes. Instead, they aim their gaze by moving long retinal tubes inside the head. In newly emerged spiderlings, the exoskeleton is temporarily translucent—allowing those hidden movements to be filmed from outside. Our <a href="/spider-anatomy.html#front-end">spider anatomy guide</a> explains how eyes differ from other mouthpart and sensory structures.
-</p>
-
-<p>
-  Researchers used that brief window to observe young <em>Evarcha arcuata</em> through the night. The spiders were not simply motionless. During otherwise quiet periods, their retinas moved in repeated bouts, often accompanied by twitching limbs, spinnerets or the abdomen and by a distinctive curling of the legs.
+  In 2022, researchers filmed 34 <em>Evarcha arcuata</em> spiderlings through the night. The spiders were not simply motionless. During otherwise quiet periods, their retinas moved in repeated bouts, often accompanied by twitching limbs, spinnerets or the abdomen and by a distinctive curling of the legs.
 </p>
 
 <figure class="article-feature-photo article-diagram">
@@ -74,7 +75,7 @@ related_links:
 
 <div class="research-update">
   <p class="eyebrow">2026 follow-up</p>
-  <h2>The next experiments confirmed that this really is sleep</h2>
+  <h2>Testing for sleep in a second species</h2>
   <p>
     This 2022 study discovered the REM-like pattern, but it could not establish whether the spiders were truly asleep. A 2026 study tested that question in <em>Portia fimbriata</em> and found a circadian rhythm, organised two-stage sleep, reduced responsiveness during REM-like periods and rebound sleep after disruption.
   </p>
@@ -103,11 +104,11 @@ related_links:
   One small spider cannot settle that history. It can, however, give researchers an unusually clear view of an active resting state that would normally remain hidden behind an opaque exoskeleton.
 </p>
 
-<h2>Common questions about jumping spider sleep</h2>
+<h2>What can you tell from watching a jumping spider?</h2>
 
-<h3>Do jumping spiders close their eyes when they sleep?</h3>
+<h3>Can you see the retinas moving in an adult?</h3>
 
-<p>No. Jumping spiders do not have movable eyelids, so the visible eyes remain open during both wakefulness and sleep. What makes the 2022 observations remarkable is not that the eyes stay open, but that the retinas inside the principal eyes move in recurring bouts during rest.</p>
+<p>You lose that clear view through the top of the head as the spider develops. That’s why the researchers filmed such young spiderlings. The lenses you see from the front stay fixed even when the spider changes where it’s looking.</p>
 
 <h3>Do jumping spiders curl their legs when they sleep?</h3>
 

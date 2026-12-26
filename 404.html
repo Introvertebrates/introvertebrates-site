@@ -31,5 +31,16 @@
     </nav>
     <p lang="nb">Leter du etter <a href="/kryp-og-krabater.html">Kryp &amp; Krabater</a> eller <a href="/kryp-ukearkiv.html">Ukas dyr</a>?</p>
   </main>
+  <script>
+    if (/^\/research\/jumping-spiders-space\/?$/.test(location.pathname)) {
+      document.querySelector("h1").textContent = "Looking for the jumping spiders in space?";
+      const paragraph = document.querySelector("main p");
+      paragraph.textContent = "I’ve retired that article. You can still read about ";
+      const link = document.createElement("a");
+      link.href = "/research.html?q=jumping+spider#research-archive";
+      link.textContent = "jumping spider research";
+      paragraph.append(link, " on sleep, colour vision and how they find their way around.");
+    }
+  </script>
 </body>
 </html>

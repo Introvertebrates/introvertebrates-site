@@ -45,7 +45,7 @@
       {% if page.posted_date %}"datePublished": {{ page.posted_date | date_to_xmlschema | jsonify }},
       {% endif %}{% if page.last_modified_at %}"dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},{% endif %}
       "inLanguage": "en",
-      "editor": {"@type": "Person", "name": "Erlend Knudsen", "url": "https://introvertebrates.com/#about"},
+      "editor": {"@type": "Person", "name": "Erlend", "url": "https://introvertebrates.com/#about"},
       {% if page.category %}"articleSection": {{ page.category | jsonify }},{% endif %}
       "author": {
         "@type": "Organization",
@@ -315,7 +315,7 @@
 
     <header class="article-header">
       <div class="meta-row">
-        <span class="meta-item"><a href="/#about">Edited by Erlend Knudsen</a></span>
+        <span class="meta-item"><a href="/#about">Edited by Erlend</a></span>
         <span class="meta-item"><span class="meta-label">Posted:</span><span>{{ page.posted_date | date: "%-d %B %Y" }}</span></span>
         <span class="meta-item"><span class="meta-label">Source:</span><span>{{ page.source_date | date: "%-d %B %Y" }}</span></span>
       </div>

@@ -3,6 +3,7 @@ title: A spider and its web may work together like a gyroscope
 description: Experiments and simulations suggest that an orb-weaver’s body movements and web architecture together provide clues about where prey struck.
 category: Behaviour & cognition
 posted_date: 2026-08-28
+last_modified_at: 2026-12-26
 source_date: 2026-08-19
 summary: Experiments, mechanical tests and simulations involving adult female Argiope trifasciata found that prey impacts produce characteristic pitch-and-roll movements in the spider’s body. The web’s architecture may turn these whole-body motions into clues about impact location.
 why_it_matters: When something hits the web, the spider tilts and rolls. The movement varies with where the impact happened, which could give the spider a clue about where to find its prey.
@@ -23,6 +24,9 @@ related_links:
   - title: "Linothele fallax · a different web builder"
     url: "/species/linothele-fallax.html"
     note: "Compare an orb web with the silk retreats of a curtain-web spider."
+  - title: "The bigger spider in this web is made of debris"
+    url: "/research/cyclosa-spiders-build-giant-decoys/"
+    note: "Can you spot the little spider that built it?"
 ---
 
 <h2>A whole-body response to prey</h2>

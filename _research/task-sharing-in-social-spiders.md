@@ -1,5 +1,7 @@
 ---
 title: Who joins a hunt in a spider colony?
+seo_title: "Do the same social spiders join every hunt?"
+seo_description: "Do the same spiders keep coming out to hunt? Researchers followed individual spiders in colonies of Stegodyphus sarasinorum and Anelosimus eximius."
 description: Researchers watched two social spiders over three days to see who came out to hunt and who came out again.
 category: Behaviour & cognition
 posted_date: 2026-12-25

@@ -1,5 +1,6 @@
 ---
 title: This spider hears flying prey—and catches it with a net
+seo_title: "How ogre-faced spiders hear and catch flying insects"
 description: Ogre-faced spiders can detect airborne sound through their legs, using low-frequency cues to launch backward net-casting strikes at flying insects.
 category: Behaviour & cognition
 posted_date: 2026-10-23

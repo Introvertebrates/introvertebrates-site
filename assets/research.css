@@ -1245,3 +1245,24 @@ body.research-article-body .site-footer {
   .research-page .research-search { flex-direction: column; align-items: stretch; gap: 6px; }
   .research-page .controls .filter-row { max-width: 100%; }
 }
+
+.research-page .entry-title-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(20, 241, 196, 0.4);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.12em;
+}
+
+.research-page .research-schedule a,
+.research-page .entry-title-link:is(:hover, :focus-visible),
+.research-article-body .meta-item a {
+  color: #55ebd1;
+  text-underline-offset: 0.15em;
+}
+
+.research-page .entry-title-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 3px;
+}

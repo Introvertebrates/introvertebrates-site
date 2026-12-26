@@ -5,6 +5,7 @@ seo_description: A 2026 crossing study suggests the redback spider's mating some
 description: A 2026 crossing study suggests the redback spider's mating somersault follows a surprisingly simple X-linked inheritance pattern.
 category: Evolution & genetics
 posted_date: 2026-09-11
+last_modified_at: 2026-12-26
 source_date: 2026-08-12
 summary: "A male redback can somersault towards the female’s mouthparts during mating. What I found particularly interesting was how that behaviour reappeared in descendants of crosses between Australian redbacks and New Zealand katipō. The pattern suggests a single region on the X chromosome could be involved. A second behaviour, tightening the abdomen, proved harder to explain."
 why_it_matters: The study suggests that an extraordinary and apparently complex mating behaviour can evolve through a surprisingly simple genetic mechanism. It also shows that different parts of the redback's self-sacrificial mating strategy can be inherited independently rather than as one tightly linked package.
@@ -16,6 +17,9 @@ related_links:
   - title: "How spiders court, mate and care for their young"
     url: "/spider-behaviour.html#courtship"
     note: "See how other spiders approach a potential mate."
+  - title: "Why do some male scorpions sting a mate?"
+    url: "/research/scorpion-sexual-stings/"
+    note: "Courtship gets rather peculiar in other arachnids as well."
 ---
 <h2>What was found</h2>
 

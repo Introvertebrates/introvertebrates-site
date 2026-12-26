@@ -1,5 +1,6 @@
 ---
 title: "What helps a wolf spider hunt on schedule?"
+seo_title: "Dopamine and the daily hunting rhythm of a wolf spider"
 description: "A study of a rice-field wolf spider links daily patterns in gene activity to the brain chemistry that helps it find prey."
 category: Behaviour & cognition
 posted_date: 2026-12-11

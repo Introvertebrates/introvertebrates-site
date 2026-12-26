@@ -1,5 +1,6 @@
 ---
 title: These ancient trapdoor spiders are disappearing from their mountain refuges
+seo_title: "The decline of Cataxia trapdoor spiders in Western Australia"
 description: A 22-year comparison found estimated burrow abundance down by more than 98% across four Cataxia species in Western Australia's Stirling Range.
 category: Ecology & conservation
 posted_date: 2026-11-06

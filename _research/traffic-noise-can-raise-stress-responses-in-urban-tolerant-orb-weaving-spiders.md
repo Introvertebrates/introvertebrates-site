@@ -1,5 +1,6 @@
 ---
 title: Traffic noise produces mild cardiac responses in urban-tolerant orb-weaving spiders
+seo_title: "Does traffic noise affect a spider’s heart rate?"
 description: "Jorō and golden silk spiders showed small but measurable heart-rate responses to traffic noise."
 category: Ecology & conservation
 posted_date: 2026-04-25

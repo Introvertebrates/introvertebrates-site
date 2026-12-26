@@ -1,5 +1,6 @@
 ---
 title: Blue tarantulas may be easier to tell apart by color than by body shape
+seo_title: "Can colour help identify a blue tarantula?"
 description: "Can body measurements distinguish a blue Lasiocyano sazimai from a Lasiodora? The results show why identifying these tarantulas can be tricky."
 category: Taxonomy & discoveries
 posted_date: 2026-04-25

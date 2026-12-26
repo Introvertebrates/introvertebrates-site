@@ -1,5 +1,7 @@
 ---
 title: A tarantula's legs may filter vibration noise before the nervous system hears it
+seo_title: "How tarantula legs may filter out vibration noise"
+seo_description: "If a tarantula’s own body vibrates, how can it tell what’s moving nearby? Researchers used a laser to measure vibrations at 50 points on one spider."
 description: Laser measurements across a living Grammostola pulchra suggest that flexible legs dampen body resonance, helping sensors near the feet receive a cleaner external signal.
 category: Behaviour & cognition
 posted_date: 2026-11-27

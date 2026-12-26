@@ -1,5 +1,6 @@
 ---
 title: Tiny spiders build giant spider-shaped decoys
+seo_title: "How Cyclosa spiders build giant decoys in their webs"
 description: Two Cyclosa orb weavers arrange silk, debris, and prey remains into structures resembling spiders much larger than themselves.
 category: Behaviour & cognition
 posted_date: 2026-09-12

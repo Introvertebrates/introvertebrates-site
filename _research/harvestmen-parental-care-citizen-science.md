@@ -1,8 +1,10 @@
 ---
 title: Citizen-science records reshape the story of parental care in harvestmen
+seo_title: "Which harvestmen guard their eggs? Clues from photos"
 description: "Photographs taken by naturalists helped reveal how often mothers and fathers look after harvestman eggs."
 category: Behaviour & cognition
 posted_date: 2026-08-12
+last_modified_at: 2026-12-26
 source_date: 2026-06-15
 summary: "Imagine taking a photo of a harvestman guarding its eggs. Would you have thought to check whether it was the mother or the father? Adding observations from iNaturalist more than doubled the number of species in this group for which scientists could document parental care."
 why_it_matters: The study shows both how varied arachnid parental behaviour can be and how carefully verified public observations can answer evolutionary questions that would be extremely difficult to sample through fieldwork alone.
@@ -14,6 +16,9 @@ related_links:
   - title: "How long do young spiders stay with their mother?"
     url: "/research/spider-mothers-and-subsociality/"
     note: "Compare guarding eggs with looking after young that have already hatched."
+  - title: "A harvestman preserved in amber"
+    url: "/research/amber-arachnid-fossil/"
+    note: "How much can you tell about a harvestman that lived some 35 million years ago?"
 ---
 <h2>What the researchers found</h2>
 

@@ -1,8 +1,10 @@
 ---
 title: What’s a wolf spider doing when it stops walking?
+seo_title: "How wolf spider grooming changed in captivity"
 description: Marie Trabalon tracked movement and grooming in 50 adult wolf spiders (Pardosa saltans) over their first two weeks in captivity.
 category: Behaviour & cognition
 posted_date: 2026-12-26
+last_modified_at: 2026-12-26
 source_date: 2022-01-27
 guide_companion: true
 summary: "If you watch my clip of this wolf spider, try following the tip of the leg that curls up over its head. It’s quite busy for an animal that’s hardly going anywhere. When a researcher followed 50 wolf spiders over two weeks, she found they moved around less in their terraria but groomed more often."
@@ -21,6 +23,9 @@ related_links:
   - title: "How spiders sense their surroundings"
     url: "/spider-anatomy.html#senses"
     note: "Take a closer look at the sensory structures on a spider’s legs."
+  - title: "Timing a wolf spider’s hunt"
+    url: "/research/wolf-spider-foraging-dopamine-rhythm/"
+    note: "In another experiment, researchers timed how long it took males to find prey."
 ---
 
 <figure class="article-feature-photo article-inset-photo">

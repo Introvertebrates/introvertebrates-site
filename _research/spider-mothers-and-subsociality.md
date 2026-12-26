@@ -1,8 +1,11 @@
 ---
 title: When spiderlings stay with their mother
+seo_title: "Maternal care in spiders that live in family groups"
+seo_description: "Some spider mothers feed their young and share a web with them. How long do the spiderlings stay, and when does a family become a colony?"
 description: A review of spider maternal care explores what can happen between hatching, leaving the family and breeding in a long-lived colony.
 category: Behaviour & cognition
 posted_date: 2026-12-25
+last_modified_at: 2026-12-26
 source_date: 2013-10-31
 guide_companion: true
 summary: Eric C. Yip and Linda S. Rayor reviewed how spider mothers care for their young and how families live together. Care can mean guarding, carrying or feeding young. In subsocial spiders, the family association is temporary and the young disperse to breed independently.
@@ -18,6 +21,9 @@ related_links:
   - title: "Social and communal behaviour"
     url: "/spider-behaviour.html#social"
     note: "Return to the Spider Behaviour guide."
+  - title: "Will a wolf spider accept another female’s egg sac?"
+    url: "/research/wolf-spiders-adopt-foreign-egg-sacs/"
+    note: "What if she can choose between that one and her own?"
 ---
 
 <h2>Baby spiders with a ride</h2>

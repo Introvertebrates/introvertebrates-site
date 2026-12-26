@@ -1,5 +1,6 @@
 ---
 title: Colour vision helps jumping spiders choose better prey and lay eggs sooner
+seo_title: "How colour vision helps jumping spiders choose prey"
 description: A 2026 experiment with Habronattus pyrrithrix links reliable red warning cues to more successful foraging and earlier egg laying.
 category: Behaviour & cognition
 posted_date: 2026-09-18

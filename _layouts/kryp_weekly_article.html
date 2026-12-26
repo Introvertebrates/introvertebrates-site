@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ page.title }} | Ukas dyr | Kryp &amp; Krabater</title>
+  <title>{{ page.title | escape }} | Ukas dyr | Kryp &amp; Krabater</title>
   <meta name="description" content="{{ page.description | default: page.intro | strip_html | escape }}">
+  <meta name="robots" content="max-image-preview:large">
+  <link rel="alternate" type="application/rss+xml" title="Ukas dyr | Kryp &amp; Krabater" href="/kryp-ukas-dyr.xml">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <meta property="og:title" content="{{ page.title | escape }} | Kryp &amp; Krabater">
   <meta property="og:description" content="{{ page.description | default: page.intro | strip_html | escape }}">
@@ -26,7 +28,7 @@
       "headline": {{ page.title | jsonify }},
       "description": {{ page.description | default: page.intro | strip_html | jsonify }},
       "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
-      "inLanguage": "no",
+      "inLanguage": "nb",
       "url": {{ page.url | absolute_url | jsonify }},
       "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
       "image": {{ page.image | absolute_url | jsonify }},
@@ -40,6 +42,31 @@
   <link rel="stylesheet" href="{{ '/assets/kryp-weekly.css?v=20261121related' | relative_url }}">
 <link rel="stylesheet" href="/assets/kryp-refined.css?v=20261018a">
 <link rel="stylesheet" href="/assets/kryp-reading.css?v=20261020a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Kryp & Krabater",
+      "item": "https://introvertebrates.com/kryp-og-krabater.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Ukas dyr",
+      "item": "https://introvertebrates.com/kryp-ukearkiv.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": {{ page.title | strip_html | jsonify }}
+    }
+  ]
+}
+</script>
 </head>
 <body class="kryp-refined">
 <a class="skip-link" href="#main-content">Hopp til innhold</a>

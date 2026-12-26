@@ -87,6 +87,7 @@ for (const [key, profile] of profileEntries) {
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}">
   <meta name="theme-color" content="#040a12">
+  <meta name="robots" content="max-image-preview:large">
   <link rel="canonical" href="${canonicalUrl}">
   <meta property="og:title" content="${escapeHtml(pageName)} | Introvertebrates">
   <meta property="og:description" content="${escapeHtml(description)}">

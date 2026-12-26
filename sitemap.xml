@@ -2,36 +2,293 @@
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://introvertebrates.com/</loc></url>
-  <url><loc>https://introvertebrates.com/collection.html</loc></url>
-  <url><loc>https://introvertebrates.com/learn.html</loc></url>
-  <url><loc>https://introvertebrates.com/research.html</loc></url>
-  <url><loc>https://introvertebrates.com/community.html</loc></url>
-  <url><loc>https://introvertebrates.com/conservation.html</loc></url>
+{% assign released_sheets = site.kryp_weekly | map: "colouring_release" %}
+  <url>
+    <loc>https://introvertebrates.com/</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/alma-acanthoscurria-geniculata.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/clara-psalmopoeus-irminia.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/psyttala-horrida.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sonja-basking-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/pachnoda-marginata.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/ruby-frontal-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/media/orb-weaver-web.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sabrina-homepage-close.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/linothele-fallax-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/bella-monocentropus-balfouri.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/elvira-chilobrachys-natanicharum.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/media/siuzi-stories-in-motion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/otter-water.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sabrina-brachypelma-hamorii.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/siuzi-theraphosa-apophysis.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/chilobrachys-kaeng-krachan-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/runa-dorsal-portrait-2026.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/collection.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/alma-acanthoscurria-geniculata.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sabrina-brachypelma-hamorii.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/ceratogyrus-darlingi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/chilobrachys-fimbriatus.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/chilobrachys-kaeng-krachan-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/elvira-chilobrachys-natanicharum.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/ruby-frontal-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/morgana-ephebopus-murinus-archive-edited.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/runa-dorsal-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/helle-idiothele-mira.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/lasiodora-klugi-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/linothele-fallax-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sonja-basking-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/bella-monocentropus-balfouri.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/belinda-monocentropus-balfouri.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/clara-psalmopoeus-irminia.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/psyttala-horrida.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/pachnoda-marginata.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/siuzi-theraphosa-apophysis.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/cockroaches-on-cork.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/archive/brachypelma-auratum.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/archive/caribena-versicolor.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/omothymus-violaceopes.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/archive/phormingochilus-hatihati-after-full.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/learn.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/ceratogyrus-darlingi/gunnar-retreat-portrait.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/alma-acanthoscurria-geniculata.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/linothele-fallax-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/brachypelma-auratum-molting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/siuzi-theraphosa-apophysis.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/elvira-chilobrachys-natanicharum.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/tarantula-internal-organs.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/lineages-pedipalps.webp</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/lineages-chelicerae.webp</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/archive/wolf-spider-with-young-panama.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/archive/parabuthus-villosus.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/archive/rhombodera-basalis.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/archive/orb-web-structure-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/archive/whip-spider-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/archive/centipede-body-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/otter-water.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/ruby-frontal-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/clara-psalmopoeus-irminia.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/psyttala-horrida.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sonja-basking-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sabrina-brachypelma-hamorii.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/research.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/elvira-chilobrachys-natanicharum.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/community.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/behaviour/siuzi-carrying-soil.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/conservation.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sabrina-brachypelma-hamorii.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/elvira-chilobrachys-natanicharum.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/omothymus-violaceopes.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sonja-basking-portrait-2026.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://introvertebrates.com/updates.html</loc></url>
   <url><loc>https://introvertebrates.com/image-use.html</loc></url>
   <url><loc>https://introvertebrates.com/privacy.html</loc></url>
-  <url><loc>https://introvertebrates.com/spider-anatomy.html</loc></url>
-  <url><loc>https://introvertebrates.com/spider-behaviour.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://introvertebrates.com/spider-facts.html</loc></url>
-  <url><loc>https://introvertebrates.com/spider-health.html</loc></url>
-  <url><loc>https://introvertebrates.com/kryp-og-krabater.html</loc></url>
-  <url><loc>https://introvertebrates.com/kryp-artsprofiler.html</loc></url>
-  <url><loc>https://introvertebrates.com/kryp-edderkoppens-kropp.html</loc></url>
-  <url><loc>https://introvertebrates.com/kryp-fargelegging.html</loc></url>
+  <url>
+    <loc>https://introvertebrates.com/spider-anatomy.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/alma-acanthoscurria-geniculata.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/runa-dorsal-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/clara-psalmopoeus-irminia/clara-eye-cluster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/chelicerae-fangs-grammostola-pulchripes.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/pedipalps-chromatopelma-cyaneopubescens.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/sensory-setae-chromatopelma-cyaneopubescens.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/silk-webbing-kaeng-krachan.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/silk-webbing-chilobrachys-natanicharum.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/ventral-book-lung-region.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/brachypelma-auratum-molting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/acanthoscurria-geniculata/alma-full-body.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/araniella-sp.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/lineages-chelicerae.webp</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/tarantula-internal-organs.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/spider-behaviour.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/ceratogyrus-darlingi/gunnar-retreat-portrait.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/siuzi-theraphosa-apophysis.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/chilobrachys-kaeng-krachan/kaeng-webbing.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/acanthoscurria-geniculata/alma-dorsal-detail.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sabrina-brachypelma-hamorii.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/archive/wolf-spider-with-young-panama.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/behaviour/wolf-spider-grooming-frame.webp</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/behaviour/siuzi-carrying-soil.webp</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/belinda-monocentropus-balfouri.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/spider-facts.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/ruby-frontal-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/media/orb-weaver-web.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/ruby-chromatopelma-cyaneopubescens/ruby-colour.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/elvira-chilobrachys-natanicharum/elvira-blue-detail.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/siuzi-theraphosa-apophysis.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/acanthoscurria-geniculata/alma-dorsal-detail.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/sabrina-brachypelma-hamorii/sabrina-close.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/chilobrachys-kaeng-krachan/kaeng-webbing.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/toxeus-milk-provisioning.webp</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/learn/argyroneta-diving-bell.webp?v=2</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/research/jumping-spider-retinal-motion.webp</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/linothele-fallax/fallax-webbing.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/spider-health.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/siuzi-theraphosa-apophysis/siuzi-face.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/species/siuzi-theraphosa-apophysis/siuzi-habitat.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/kryp-og-krabater.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/musk-ox-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/nuthatch-feeder.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/huggorm-norway.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/androctonus-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/ruby-frontal-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/puffin-archive-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sabrina-homepage-close.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/eagle-archive-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/gaupe-archive-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/lappugle-motion-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/ruby-chromatopelma-cyaneopubescens-original.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/kryp-artsprofiler.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/huggorm-norway.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/otter-water.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/musk-ox-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/nuthatch-feeder.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/ravens-in-flight.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/lappugle-archive-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/sidensvans-motion-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/gaupe-archive-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/puffin-archive-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/musk-ox-coat-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/musk-ox-norway.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/lunde-pair-archive-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sabrina-homepage-close.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/ruby-frontal-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sonja-basking-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/media/siuzi-stories-in-motion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/pachnoda-marginata.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/psyttala-2026/voksen.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/rhombodera-basalis.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/androctonus-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/cockroaches-on-cork.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/king-snake.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/argentine-tegu.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/psyttala-2026/nymfe-spiser.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/psyttala-2026/ung-nymfe.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/psyttala-2026/sen-nymfe.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/psyttala-2026/hudskifte.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/psyttala-2026/livssyklus.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/kryp-edderkoppens-kropp.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/eye-cluster-omothymus-violaceopes.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/media/siuzi-stories-in-motion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/chelicerae-fangs-grammostola-pulchripes.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/pedipalps-chromatopelma-cyaneopubescens.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/silk-webbing-chilobrachys-natanicharum.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/sensory-setae-chromatopelma-cyaneopubescens.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/brachypelma-auratum-molting.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/kryp-fargelegging.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/sonja-mauremys-reevesii-original.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/tina-original.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/tina-oppdagelse-v2.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/tina-tegn-v2.png</image:loc></image:image>
+    {% if released_sheets contains 'huggorm' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/huggorm-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'kakerlakker' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/kakerlakker-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'spettmeis' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/spettmeis-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'kneler' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/kneler-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'oter' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/oter-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'moskus' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/moskus-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'ravn' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/ravn-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'damon' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/damon-weekly.png?v=d7eac9280874</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'linothele' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/linothele-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'rosenbille' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/rosenbille-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'steinskorpion' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/steinskorpion-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'peruphasma' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/peruphasma-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'araniella' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/araniella-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'psyttala' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/psyttala-weekly.png</image:loc></image:image>{% endif %}
+    {% if released_sheets contains 'hundrebein' %}<image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/hundrebein-weekly.png</image:loc></image:image>{% endif %}
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/siuzi-theraphosa-apophysis.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/siuzi-theraphosa-apophysis-portrait.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/ruby-chromatopelma-cyaneopubescens.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/ruby-chromatopelma-cyaneopubescens-original.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/clara-psalmopoeus-irminia.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/sabrina-brachypelma-hamorii.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/elvira-chilobrachys-natanicharum.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/bella-monocentropus-balfouri.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/belinda-monocentropus-balfouri.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/gunnar-ceratogyrus-darlingi.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/runa-grammostola-pulchripes.png</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/colouring/orion-omothymus-violaceopes.png</image:loc></image:image>
+  </url>
   <url><loc>https://introvertebrates.com/kryp-filmer.html</loc></url>
-  <url><loc>https://introvertebrates.com/kryp-sporsmal.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://introvertebrates.com/kryp-film-ruby.html</loc><lastmod>2026-12-06</lastmod><video:video><video:thumbnail_loc>https://introvertebrates.com/assets/kryp/ruby-video-poster.jpg</video:thumbnail_loc><video:title>Ruby med et byttedyr</video:title><video:description>Se en fugleedderkopp holde et byttedyr og snu seg på silken.</video:description><video:content_loc>https://introvertebrates.com/assets/kryp/video/ruby.mp4</video:content_loc></video:video></url>
-  <url><loc>https://introvertebrates.com/kryp-film-spettmeis.html</loc><lastmod>2026-12-06</lastmod><video:video><video:thumbnail_loc>https://introvertebrates.com/assets/kryp/spettmeis-video-poster.jpg</video:thumbnail_loc><video:title>Spettmeisen ved treet og materen</video:title><video:description>Se spettmeisen ved et hull i treet og hengende med hodet ned ved en fuglemater.</video:description><video:content_loc>https://introvertebrates.com/assets/kryp/video/spettmeis.mp4</video:content_loc></video:video></url>
-  <url><loc>https://introvertebrates.com/kryp-film-oter.html</loc><lastmod>2026-12-06</lastmod><video:video><video:thumbnail_loc>https://introvertebrates.com/assets/kryp/oter-video-poster.jpg</video:thumbnail_loc><video:title>Oteren dukker under</video:title><video:description>Se en oter kikke opp fra vannet før den dykker.</video:description><video:content_loc>https://introvertebrates.com/assets/kryp/video/oter.mp4</video:content_loc></video:video></url>
+  <url>
+    <loc>https://introvertebrates.com/kryp-sporsmal.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://introvertebrates.com/assets/anatomy/eye-cluster-omothymus-violaceopes.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/spettmeis-video-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/oter-video-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/musk-ox-norway.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/ruby-video-poster.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://introvertebrates.com/kryp-film-ruby.html</loc><lastmod>2026-12-26</lastmod><video:video><video:thumbnail_loc>https://introvertebrates.com/assets/kryp/ruby-video-poster.jpg</video:thumbnail_loc><video:title>Ruby med et byttedyr</video:title><video:description>Se en fugleedderkopp holde et byttedyr og snu seg på silken.</video:description><video:content_loc>https://introvertebrates.com/assets/kryp/video/ruby.mp4</video:content_loc></video:video></url>
+  <url><loc>https://introvertebrates.com/kryp-film-spettmeis.html</loc><lastmod>2026-12-26</lastmod><video:video><video:thumbnail_loc>https://introvertebrates.com/assets/kryp/spettmeis-video-poster.jpg</video:thumbnail_loc><video:title>Spettmeisen ved treet og materen</video:title><video:description>Se spettmeisen ved et hull i treet og hengende med hodet ned ved en fuglemater.</video:description><video:content_loc>https://introvertebrates.com/assets/kryp/video/spettmeis.mp4</video:content_loc></video:video></url>
+  <url><loc>https://introvertebrates.com/kryp-film-oter.html</loc><lastmod>2026-12-26</lastmod><video:video><video:thumbnail_loc>https://introvertebrates.com/assets/kryp/oter-video-poster.jpg</video:thumbnail_loc><video:title>Oteren dukker under</video:title><video:description>Se en oter kikke opp fra vannet før den dykker.</video:description><video:content_loc>https://introvertebrates.com/assets/kryp/video/oter.mp4</video:content_loc></video:video></url>
   <url><loc>https://introvertebrates.com/kryp-om.html</loc></url>
   <url><loc>https://introvertebrates.com/kryp-ukearkiv.html</loc></url>
-  <url><loc>https://introvertebrates.com/kryp-spor-norsk-villmark.html</loc></url>
-  <url><loc>https://introvertebrates.com/kryp-spor-hav-og-himmel.html</loc></url>
-  <url><loc>https://introvertebrates.com/kryp-spor-reptiler.html</loc></url>
-  <url><loc>https://introvertebrates.com/kryp-spor-krypenes-verden.html</loc></url>
-  <url><loc>https://introvertebrates.com/kryp-spor-edderkoppenes-verden.html</loc></url>
-  <url><loc>https://introvertebrates.com/kryp-spor-hav-og-kyst.html</loc></url>
+  <url>
+    <loc>https://introvertebrates.com/kryp-spor-norsk-villmark.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/musk-ox-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/otter-water.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/gaupe-archive-2026.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/kryp-spor-hav-og-himmel.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/nuthatch-feeder.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/ravens-in-flight.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/lappugle-archive-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/sidensvans-motion-poster.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/kryp-spor-reptiler.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/huggorm-norway.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/king-snake.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/argentine-tegu.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sonja-basking-portrait-2026.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/kryp-spor-krypenes-verden.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/androctonus-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/rhombodera-basalis.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/cockroaches-on-cork.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/pachnoda-marginata.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/kryp-spor-edderkoppenes-verden.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/ruby-frontal-portrait-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/collection/sabrina-homepage-close.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/media/siuzi-stories-in-motion.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://introvertebrates.com/kryp-spor-hav-og-kyst.html</loc>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/puffin-archive-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/otter-water.jpg</image:loc></image:image>
+    <image:image><image:loc>https://introvertebrates.com/assets/kryp/lunde-pair-archive-2026.jpg</image:loc></image:image>
+  </url>
 
   <url>
     <loc>https://introvertebrates.com/species/acanthoscurria-geniculata.html</loc>
@@ -174,27 +431,39 @@
     <image:image><image:loc>https://introvertebrates.com/assets/archive/caribena-versicolor.jpg</image:loc></image:image>
   </url>
 
-{% assign research_items = site.research | sort: "source_date" | reverse %}
-{% for post in research_items %}
+{% for post in site.research %}
   <url>
-    <loc>{{ post.url | absolute_url }}</loc>
-    {% if post.posted_date %}<lastmod>{{ post.posted_date | date_to_xmlschema }}</lastmod>{% endif %}
+    <loc>{{ post.url | absolute_url | xml_escape }}</loc>
+    {% if post.last_modified_at %}<lastmod>{{ post.last_modified_at | date_to_xmlschema }}</lastmod>{% endif %}
+    {% comment %}Only images the reader can see. Some social cards differ from the illustrations in the article.{% endcomment %}
+    {% assign images = "" %}
     {% if post.feature_image and post.feature_image_alt %}
-    <image:image>
-      <image:loc>{{ post.feature_image | absolute_url }}</image:loc>
-    </image:image>
+      {% assign images = images | append: post.feature_image | append: "|" %}
     {% endif %}
+    {% assign image_tags = post.content | split: "<img" %}
+    {% for tag in image_tags offset:1 %}
+      {% assign attributes = tag | split: ">" | first | replace: "'", '"' | strip_newlines %}
+      {% if attributes contains 'src="' %}
+        {% assign src = attributes | split: 'src="' | last | split: '"' | first %}
+        {% assign prefix = src | slice: 0, 8 %}
+        {% if prefix == "/assets/" %}{% assign images = images | append: src | append: "|" %}{% endif %}
+      {% endif %}
+    {% endfor %}
+    {% assign photos = images | split: "|" | uniq %}
+    {% for photo in photos %}
+      {% if photo != empty %}<image:image><image:loc>{{ photo | absolute_url | xml_escape }}</image:loc></image:image>{% endif %}
+    {% endfor %}
   </url>
 {% endfor %}
-{% assign weekly_items = site.kryp_weekly | sort: "date" | reverse %}
-{% for post in weekly_items %}
+{% for post in site.kryp_weekly %}
   <url>
-    <loc>{{ post.url | absolute_url }}</loc>
-    {% if post.date %}<lastmod>{{ post.date | date_to_xmlschema }}</lastmod>{% endif %}
+    <loc>{{ post.url | absolute_url | xml_escape }}</loc>
+    {% if post.last_modified_at %}<lastmod>{{ post.last_modified_at | date_to_xmlschema }}</lastmod>{% endif %}
     {% if post.image and post.image_alt %}
-    <image:image>
-      <image:loc>{{ post.image | absolute_url | escape }}</image:loc>
-    </image:image>
+    <image:image><image:loc>{{ post.image | absolute_url | xml_escape }}</image:loc></image:image>
+    {% endif %}
+    {% if post.colouring_url and post.colouring_image and post.colouring_image != post.image %}
+    <image:image><image:loc>{{ post.colouring_image | absolute_url | xml_escape }}</image:loc></image:image>
     {% endif %}
   </url>
 {% endfor %}

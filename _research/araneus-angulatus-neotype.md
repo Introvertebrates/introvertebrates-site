@@ -1,8 +1,10 @@
 ---
 title: "What happens when the spider behind a name goes missing?"
+seo_title: "How Araneus angulatus got a new reference specimen"
 description: "A male orb-weaver collected on a Swedish island now serves as the reference specimen for a spider name first published in 1757."
 category: Taxonomy & discoveries
 posted_date: 2026-12-25
+last_modified_at: 2026-12-26
 source_date: 2026-11-10
 summary: "The original specimens behind the angular orb-weaver's scientific name went missing. Researchers chose a replacement from Gotska Sandön, Sweden, and gave it a DNA barcode that others can compare with their own finds."
 why_it_matters: "If future research finds that several spiders have been going by the same name, the group that includes the Swedish specimen keeps it."
@@ -14,6 +16,9 @@ related_links:
   - title: "A major revision redraws the taxonomy of African tarantulas"
     url: "/research/african-tarantula-taxonomy-revision/"
     note: "Another example of what researchers can learn by going back to museum specimens."
+  - title: "How did researchers tell a new Hexura species apart?"
+    url: "/research/hexura-vandal-idaho/"
+    note: "Compare the clues in the spider’s anatomy with the evidence from its DNA."
 ---
 
 <p>In June 2026, a male orb-weaver was collected in a pine forest on a Swedish island. That one spider now serves as the reference for a name first published in 1757. How does a spider found this year end up with a job like that?</p>

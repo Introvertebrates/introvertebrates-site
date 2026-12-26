@@ -1,5 +1,6 @@
 ---
 title: A tarantula genome opens a 300-million-year comparison across spiders
+seo_title: "What a tarantula genome tells us about spider evolution"
 description: A chromosome-level Aphonopelma marxi genome helps researchers compare repeat-rich mygalomorph genomes with those of araneomorph spiders.
 category: Evolution & genetics
 posted_date: 2026-08-14

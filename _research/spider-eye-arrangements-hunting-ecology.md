@@ -3,6 +3,7 @@ title: Hunting style helps explain how spider eye arrangements evolved
 description: A plain-language Introvertebrates summary of a Current Biology study linking spider hunting ecology to repeated changes in eye orientation.
 category: Behaviour & cognition
 posted_date: 2026-08-12
+last_modified_at: 2026-12-26
 source_date: 2026-07-02
 summary: A broad comparative study found that spiders relying more heavily on vision while hunting repeatedly evolved more forward-facing eye arrangements, while the different eye pairs can shift somewhat independently over evolutionary time.
 why_it_matters: Spider eyes are not just a fixed eight-eye blueprint. Their arrangement carries information about how different lineages interact with the world, and it shows how behaviour can repeatedly shape sensory anatomy.
@@ -23,6 +24,12 @@ related_links:
   - title: "Spider behaviour: sensing and communication"
     url: "/spider-behaviour.html#senses"
     note: "Explore how sensory structures help spiders interact with their surroundings."
+  - title: "Can a jumping spider learn which colour to avoid?"
+    url: "/research/colour-vision-helps-jumping-spiders-forage-and-lay-eggs-sooner/"
+    note: "What happens when red prey tastes awful every time?"
+  - title: "Hunting styles and gut microbes"
+    url: "/research/spider-foraging-strategies-shape-gut-microbiota/"
+    note: "Would you expect to find a difference between an ambush hunter and a web builder just by looking at the microbes in their guts?"
 ---
 <h2>What the researchers found</h2>
 

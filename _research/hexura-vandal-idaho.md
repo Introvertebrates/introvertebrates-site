@@ -1,5 +1,7 @@
 ---
 title: A new Idaho spider reveals a hidden Rocky Mountain lineage
+seo_title: "Hexura vandal, a new spider species from Idaho"
+seo_description: "A spider found in a damp forest in Idaho looked a little different from the two known Hexura species. What did its DNA tell the researchers?"
 description: Hexura vandal, a newly described mygalomorph from moist Idaho forest, extends its genus far east of its previously known range.
 category: Taxonomy & discoveries
 posted_date: 2026-09-04

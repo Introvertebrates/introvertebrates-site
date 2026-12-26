@@ -1,5 +1,7 @@
 ---
 title: Amber fossils reveal a strange arachnid from 35 million years ago
+seo_title: "A 35-million-year-old harvestman preserved in amber"
+seo_description: "Two pieces of amber held a male harvestman and a possible female of the same species. What can we tell about them after 35 million years?"
 description: "Two pieces of amber reveal an ancient group of harvestmen that once lived in Europe."
 category: Taxonomy & discoveries
 posted_date: 2026-04-21

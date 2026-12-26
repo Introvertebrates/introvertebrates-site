@@ -1,5 +1,6 @@
 ---
 title: A tiny lineage-specific peptide can strengthen experimental silk fibres
+seo_title: "How a spider silk peptide strengthened test fibres"
 description: Researchers trace a newly evolved peptide in golden orb-weaver silk glands and test its effect in wet-spun fibres.
 category: Silk & biomaterials
 posted_date: 2026-08-14

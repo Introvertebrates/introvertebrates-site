@@ -438,6 +438,19 @@
   color: var(--home-text);
 }
 
+.learn-cutaway,
+.learn-cutaway img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.learn-cutaway:is(:hover, :focus-visible) {
+  outline: 2px solid var(--home-accent, #14f1c4);
+  outline-offset: 4px;
+}
+
 .split-feature {
   display: grid;
   grid-template-columns: minmax(0, 1.08fr) minmax(330px, 0.92fr);

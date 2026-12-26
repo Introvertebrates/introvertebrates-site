@@ -56,7 +56,14 @@
 
     const header = appendText(article, "div", "entry-header", "");
     const titleWrap = appendText(header, "div", "entry-title-wrap", "");
-    appendText(titleWrap, "h2", "", entry.title || "Untitled research update");
+    const title = entry.title || "Untitled research update";
+    const heading = appendText(titleWrap, "h2", "", "");
+    if (entry.url && entry.has_body) {
+      const titleLink = appendText(heading, "a", "entry-title-link", title);
+      titleLink.href = entry.url;
+    } else {
+      heading.textContent = title;
+    }
     appendText(header, "span", `badge ${article.dataset.category}`, entry.category || "Research");
 
     appendText(article, "p", "", entry.summary || "");
@@ -68,6 +75,7 @@
     if (entry.url && entry.has_body) {
       const summaryLink = appendText(actions, "a", "home-button research-card-button", "Read full summary");
       summaryLink.href = entry.url;
+      summaryLink.setAttribute("aria-label", "Read full summary of " + title);
     }
     if (entry.source_url) {
       const sourceLink = appendText(actions, "a", "research-source-link", `Original source · ${entry.source_name || "Read article"}`);

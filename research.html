@@ -7,28 +7,30 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Research Updates | Introvertebrates</title>
-  <meta name="description" content="Plain-language summaries of spider research, arachnology updates, taxonomy, and new discoveries.">
+  <title>Spider Research Explained | Introvertebrates</title>
+  <meta name="description" content="I read the studies behind stories about spiders and other arachnids. See what the researchers tested, what they found and where to read the original papers.">
+  <meta name="robots" content="max-image-preview:large">
+  <link rel="alternate" type="application/rss+xml" title="Spider research | Introvertebrates" href="/research.xml">
   <link rel="canonical" href="https://introvertebrates.com/research.html">
-  <meta property="og:title" content="Research Updates | Introvertebrates">
-  <meta property="og:description" content="Plain-language summaries of spider research, arachnology updates, taxonomy, and new discoveries.">
+  <meta property="og:title" content="Spider Research Explained | Introvertebrates">
+  <meta property="og:description" content="I read the studies behind stories about spiders and other arachnids. See what the researchers tested, what they found and where to read the original papers.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://introvertebrates.com/research.html">
   <meta property="og:image" content="https://introvertebrates.com/assets/collection/elvira-chilobrachys-natanicharum.jpg">
   <meta property="og:image:alt" content="Close portrait of Elvira, a Chilobrachys natanicharum tarantula">
   <meta property="og:site_name" content="Introvertebrates">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Research Updates | Introvertebrates">
-  <meta name="twitter:description" content="Plain-language summaries of spider research, arachnology updates, taxonomy, and new discoveries.">
+  <meta name="twitter:title" content="Spider Research Explained | Introvertebrates">
+  <meta name="twitter:description" content="I read the studies behind stories about spiders and other arachnids. See what the researchers tested, what they found and where to read the original papers.">
   <meta name="twitter:image" content="https://introvertebrates.com/assets/collection/elvira-chilobrachys-natanicharum.jpg">
   <meta name="twitter:image:alt" content="Close portrait of Elvira, a Chilobrachys natanicharum tarantula">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      "name": "Research Updates | Introvertebrates",
+      "name": "Spider Research Explained | Introvertebrates",
       "url": "https://introvertebrates.com/research.html",
-      "description": "Plain-language summaries of spider research, arachnology updates, taxonomy, and new discoveries.",
+      "description": "I read the studies behind stories about spiders and other arachnids. See what the researchers tested, what they found and where to read the original papers.",
       "inLanguage": "en",
       "image": "https://introvertebrates.com/assets/collection/elvira-chilobrachys-natanicharum.jpg",
       "isPartOf": {
@@ -399,7 +401,7 @@
     }
   </style>
   <link rel="stylesheet" href="assets/homepage.css">
-  <link rel="stylesheet" href="assets/research.css?v=20261224-topics">
+  <link rel="stylesheet" href="assets/research.css?v=20261226-links">
 </head>
 <body class="research-index-body">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -425,9 +427,9 @@
     <section class="research-hero" aria-labelledby="research-title">
       <div class="research-hero-copy">
         <p class="eyebrow">Research journal</p>
-        <h1 id="research-title">What science is revealing.</h1>
-        <p class="intro">Plain-language summaries of spider research, arachnology news, taxonomy changes, and discoveries worth paying attention to.</p>
-        <p class="research-schedule"><strong>New research features on Fridays.</strong> The archive also has illustrated articles on studies from the spider guides.</p>
+        <h1 id="research-title">Spider research explained.</h1>
+        <p class="intro">I can spend ages watching one of my spiders do something and still have no idea why she does it. That’s usually when I start looking for a paper on it.</p>
+        <p class="research-schedule"><strong>New research features on Fridays.</strong> Each article links to the original paper. <a href="/research.xml">Follow the journal via RSS</a>.</p>
         <div class="research-intro-actions">
           <a href="#research-archive" class="home-button home-button-primary">Browse the journal <span aria-hidden="true">→</span></a>
           <a href="mailto:erlend@introvertebrates.com?subject=Research%20paper%20suggestion%20for%20Introvertebrates" class="home-button">Suggest a paper</a>
@@ -596,13 +598,13 @@
             <span class="entry-date-item"><span class="entry-date-label">Source:</span> <span>{{ post.source_date | date: "%-d %B %Y" }}</span></span>
           </div>
           <div class="entry-header">
-            <div class="entry-title-wrap"><h2>{{ post.title | escape }}</h2></div>
+            <div class="entry-title-wrap"><h2><a class="entry-title-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2></div>
             <span class="badge">{{ post.category | default: 'Research' | escape }}</span>
           </div>
           <p>{{ post.summary | escape }}</p>
           <p><strong>Why it matters:</strong> {{ post.why_it_matters | escape }}</p>
           <div class="entry-actions">
-            <a class="home-button research-card-button" href="{{ post.url | relative_url }}">Read full summary</a>
+            <a class="home-button research-card-button" href="{{ post.url | relative_url }}" aria-label="Read full summary of {{ post.title | escape }}">Read full summary</a>
             {% if post.source_url %}
             <a class="research-source-link" href="{{ post.source_url | escape }}" target="_blank" rel="noopener noreferrer">Original source · {{ post.source_name | default: 'Read article' | escape }}</a>
             {% endif %}
@@ -651,7 +653,7 @@
       {% endfor %}
     ]
   </script>
-  <script src="assets/research.js?v=20261224-search" defer></script>
+  <script src="assets/research.js?v=20261226-links" defer></script>
 </body>
 </html>
 

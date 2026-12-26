@@ -1,0 +1,22 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ukas dyr | Kryp &amp; Krabater</title>
+    <link>{{ '/kryp-ukearkiv.html' | absolute_url | xml_escape }}</link>
+    <description>Bli kjent med et nytt dyr hver uke gjennom bilder, korte fortellinger og spørsmål for barn.</description>
+    <language>nb</language>
+    <atom:link href="{{ '/kryp-ukas-dyr.xml' | absolute_url | xml_escape }}" rel="self" type="application/rss+xml" />
+    {% assign entries = site.kryp_weekly | sort: "date" | reverse %}
+    {% for entry in entries %}
+    <item>
+      <title>{{ entry.title | strip_html | xml_escape }}</title>
+      <link>{{ entry.url | absolute_url | xml_escape }}</link>
+      <guid isPermaLink="true">{{ entry.url | absolute_url | xml_escape }}</guid>
+      <pubDate>{{ entry.date | date_to_rfc822 }}</pubDate>
+      <description>{{ entry.intro | default: entry.description | strip_html | xml_escape }}</description>
+    </item>
+    {% endfor %}
+  </channel>
+</rss>

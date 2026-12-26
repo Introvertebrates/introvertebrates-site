@@ -1,8 +1,10 @@
 ---
 title: Meet the trapdoor spider whose home disappears beneath the sea
+seo_title: "A trapdoor spider that lives between the tides in Mauritius"
 description: Idioctis marevallum lives in rock tubes along the Mauritian shore, where waves strike its camouflaged trapdoor and high tide can submerge its home.
 category: Taxonomy & discoveries
 posted_date: 2026-10-30
+last_modified_at: 2026-12-26
 source_date: 2026-04-21
 summary: "I’ve filmed Helle opening her trapdoor. Now imagine a trapdoor with waves breaking over it. On two small islands off Mauritius, a different spider, Idioctis marevallum, lives in silk-lined tubes in the rock. At high tide its front door can disappear under water."
 why_it_matters: The discovery combines an extraordinary habitat with island biodiversity and conservation. The wider survey added 14 spiders to Mauritius's known fauna, increasing the documented total by 27.45%, while the new species is currently known from only two small offshore islands.
@@ -14,6 +16,9 @@ related_links:
   - title: "How Sydney funnel-webs build around rock and roots"
     url: "/research/sydney-funnel-web-burrow-architecture/"
     note: "Plaster casts show how sandstone and tree roots shape the tunnels underground."
+  - title: "Counting trapdoor spider burrows 22 years apart"
+    url: "/research/cataxia-mountain-refuges-decline/"
+    note: "What was left when researchers returned to the same mountains in Western Australia?"
 ---
 
 <h2>A trapdoor at the edge of the ocean</h2>

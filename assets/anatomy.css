@@ -1299,6 +1299,11 @@
   }
 }
 
+.side-cutaway figcaption a {
+  color: #55ebd1;
+  text-underline-offset: 0.16em;
+}
+
 .side-cutaway figcaption {
   max-width: 70ch;
   margin: 18px auto 0;

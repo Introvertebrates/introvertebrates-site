@@ -1,8 +1,10 @@
 ---
 title: Researchers describe two new jumping spider species from India
+seo_title: "Two new Mogrus jumping spiders from western India"
 description: "Two new species, a first record for India and the first description of a male add to what we know about Mogrus jumping spiders."
 category: Taxonomy & discoveries
 posted_date: 2026-04-18
+last_modified_at: 2026-12-26
 source_date: 2026-04-10
 summary: "Two new jumping spiders from western India, Mogrus shushka and Mogrus pune, are only half the story. The team also recorded Mogrus larisae in India for the first time and described the male of Mogrus rajasthanensis."
 why_it_matters: The study adds two species while also improving identification and distribution knowledge for the genus across semi-arid and human-altered habitats.
@@ -14,6 +16,9 @@ related_links:
   - title: "Which spider does a scientific name belong to?"
     url: "/research/araneus-angulatus-neotype/"
     note: "See what happened when the original specimens went missing."
+  - title: "The spider named after Pink Floyd"
+    url: "/research/pink-floyd-spider/"
+    note: "From jumping spiders in India to a spider living in a crack in a wall in Colombia."
 ---
 <h2>What was found</h2>
 

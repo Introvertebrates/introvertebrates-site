@@ -1,8 +1,11 @@
 ---
 title: Wolf spiders adopt another female's egg sac after losing their own
+seo_title: "Will a wolf spider adopt another spider’s egg sac?"
+seo_description: "Once a wolf spider has lost her egg sac, will she take another one? Researchers gave Pardosa lugubris females a choice between two sacs."
 description: Experiments reveal indiscriminate egg-sac adoption and physiological stress responses following offspring loss in Pardosa lugubris.
 category: Behaviour & cognition
 posted_date: 2026-09-12
+last_modified_at: 2026-12-26
 source_date: 2025-12-05
 summary: Fertilised Pardosa lugubris females deprived of their egg sacs accepted unrelated sacs in every trial, while females offered their own and a foreign sac chose whichever they encountered first. Offspring removal also altered physiological stress markers.
 why_it_matters: The study links a remarkable maternal behaviour with measurable physiology, while showing why scientific language such as offspring loss and stress is more accurate than projecting human grief onto spiders.
@@ -10,6 +13,10 @@ social_image: "/assets/learn/archive/wolf-spider-with-young-panama.jpg"
 social_image_alt: "Female wolf spider carrying a cluster of spiderlings on her abdomen on a tree trunk"
 source_url: https://www.nature.com/articles/s41598-025-30418-2
 source_name: Scientific Reports
+related_links:
+  - title: "What did researchers find inside 1,895 brown widow egg sacs?"
+    url: "/research/invasive-brown-widow-egg-sacs-escape-parasitoid-wasps/"
+    note: "This time they were looking for signs of tiny wasps."
 ---
 <h2>What was found</h2>
 

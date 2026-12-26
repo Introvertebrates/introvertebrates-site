@@ -1,5 +1,6 @@
 ---
 title: Sydney funnel-web burrows are shaped by hidden anchors underground
+seo_title: "How Sydney funnel-web spiders build their burrows"
 description: Field surveys and plaster casts reveal how Atrax robustus builds twisting burrows along rocks and tree roots—and why not every funnel-web home has an obvious funnel.
 category: Behaviour & cognition
 posted_date: 2026-11-20

@@ -1,5 +1,6 @@
 ---
 title: These spiderlings hunt and still come home for milk
+seo_title: "The jumping spider that feeds her young milk"
 description: Young Toxeus magnus start hunting at around 20 days old. In a study of this jumping spider, their mother continued to feed them for nearly three more weeks.
 category: Behaviour & cognition
 posted_date: 2026-12-26

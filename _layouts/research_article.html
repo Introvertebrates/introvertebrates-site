@@ -4,9 +4,10 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ page.seo_title | default: page.title }} | Introvertebrates</title>
+  <title>{{ page.seo_title | default: page.title | escape }} | Introvertebrates</title>
   <meta name="description" content="{{ page.seo_description | default: page.description | default: page.summary | strip_html | escape }}">
   <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="alternate" type="application/rss+xml" title="Spider research | Introvertebrates" href="/research.xml">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <meta property="og:title" content="{{ page.title | escape }} | Introvertebrates">
   <meta property="og:description" content="{{ page.seo_description | default: page.description | default: page.summary | strip_html | escape }}">
@@ -42,7 +43,9 @@
       "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
       {% if preview_image and preview_image_alt %}"image": {{ preview_image | absolute_url | jsonify }},{% endif %}
       {% if page.posted_date %}"datePublished": {{ page.posted_date | date_to_xmlschema | jsonify }},
-      "dateModified": {{ page.posted_date | date_to_xmlschema | jsonify }},{% endif %}
+      {% endif %}{% if page.last_modified_at %}"dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},{% endif %}
+      "inLanguage": "en",
+      "editor": {"@type": "Person", "name": "Erlend Knudsen", "url": "https://introvertebrates.com/#about"},
       {% if page.category %}"articleSection": {{ page.category | jsonify }},{% endif %}
       "author": {
         "@type": "Organization",
@@ -54,6 +57,7 @@
         }
       },
       "publisher": {
+        "@id": "https://introvertebrates.com/#publisher",
         "@type": "Organization",
         "name": "Introvertebrates",
         "url": "https://introvertebrates.com/",
@@ -64,6 +68,7 @@
       },
       "isPartOf": {
         "@type": "WebSite",
+        "@id": "https://introvertebrates.com/#website",
         "name": "Introvertebrates",
         "url": "https://introvertebrates.com/"
       },
@@ -255,7 +260,32 @@
     }
   </style>
   <link rel="stylesheet" href="{{ '/assets/homepage.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/research.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/research.css' | relative_url }}?v=20261226-links">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Introvertebrates",
+      "item": "https://introvertebrates.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Spider research",
+      "item": "https://introvertebrates.com/research.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": {{ page.title | strip_html | jsonify }}
+    }
+  ]
+}
+</script>
 </head>
 <body class="research-article-body">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -285,6 +315,7 @@
 
     <header class="article-header">
       <div class="meta-row">
+        <span class="meta-item"><a href="/#about">Edited by Erlend Knudsen</a></span>
         <span class="meta-item"><span class="meta-label">Posted:</span><span>{{ page.posted_date | date: "%-d %B %Y" }}</span></span>
         <span class="meta-item"><span class="meta-label">Source:</span><span>{{ page.source_date | date: "%-d %B %Y" }}</span></span>
       </div>

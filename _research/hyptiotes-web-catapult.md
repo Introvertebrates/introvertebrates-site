@@ -1,5 +1,6 @@
 ---
 title: This spider turns its web into a spring-loaded catapult
+seo_title: "How Hyptiotes cavatus uses its web as a catapult"
 description: Hyptiotes cavatus launches its triangular web at prey, and a 2025 silk-gene study adds a new chapter to the remarkable mechanism.
 category: Behaviour & cognition
 posted_date: 2026-10-09

@@ -42,21 +42,21 @@
       kicker: 'Second appendage pair',
       name: 'Pedipalps',
       description: 'Shorter than the walking legs, pedipalps help with sensing and handling food. In mature males, their tips carry specialised reproductive organs.',
-      link: '#front-end',
-      label: 'See pedipalps in a real photograph'
+      link: '#pedipalps',
+      label: 'Take a closer look at the pedipalps'
     },
     chelicerae: {
       kicker: 'First appendage pair',
       name: 'Chelicerae and fangs',
       description: 'Each chelicera carries a hinged fang. Together they puncture, hold, and manipulate prey while venom can pass through an opening near each fang tip.',
-      link: '#front-end',
+      link: '#fangs',
       label: 'See the exposed fangs'
     },
     eyes: {
       kicker: 'Light-sensing organs',
       name: 'Simple eyes',
-      description: 'Many spiders have eight eyes, but number, scale, and arrangement vary. The compact cluster sits near the front of the prosoma.',
-      link: '#front-end',
+      description: 'Many spiders have eight eyes, but number, scale, and arrangement vary. On this tarantula, the eyes sit close together near the front of the prosoma.',
+      link: '#eyes',
       label: 'Inspect the eye cluster'
     },
     spinnerets: {
@@ -91,7 +91,9 @@
   });
 
   mapParts.forEach((part) => {
-    part.addEventListener('pointerenter', () => selectPart(part.dataset.mapPart));
+    part.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse' && window.matchMedia('(hover: hover) and (pointer: fine)').matches) selectPart(part.dataset.mapPart);
+    });
     part.addEventListener('click', () => selectPart(part.dataset.mapPart));
   });
 })();
@@ -129,10 +131,14 @@
 
   controls.forEach((control) => {
     control.addEventListener('click', () => selectSegment(control.dataset.segment));
-    control.addEventListener('pointerenter', () => selectSegment(control.dataset.segment));
+    control.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse' && window.matchMedia('(hover: hover) and (pointer: fine)').matches) selectSegment(control.dataset.segment);
+    });
   });
   segments.forEach((segment) => {
-    segment.addEventListener('pointerenter', () => selectSegment(segment.dataset.legSegment));
+    segment.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse' && window.matchMedia('(hover: hover) and (pointer: fine)').matches) selectSegment(segment.dataset.legSegment);
+    });
     segment.addEventListener('click', () => selectSegment(segment.dataset.legSegment));
   });
 })();
@@ -235,4 +241,140 @@
       if (hoverPointer.matches) selectSystem(system.dataset.internalSystem);
     });
   });
+})();
+
+// All photographs remain ordinary full-size links without native dialog support.
+(() => {
+  const viewer = document.querySelector('.anatomy-viewer');
+  const links = [...document.querySelectorAll('.anatomy-page .macro-link')];
+  if (!viewer || typeof viewer.showModal !== 'function' || !links.length) return;
+
+  const stage = viewer.querySelector('.viewer-stage');
+  const count = viewer.querySelector('.viewer-count');
+  const look = viewer.querySelector('.viewer-look');
+  const caption = viewer.querySelector('.viewer-caption');
+  const zoom = viewer.querySelector('[data-action="zoom"]');
+  let current = 0;
+  let opener;
+
+  const fit = () => {
+    stage.classList.remove('is-zoomed');
+    stage.style.removeProperty('--detail-width');
+    zoom.textContent = 'Zoom in';
+    stage.scrollLeft = stage.scrollTop = 0;
+  };
+
+  const display = index => {
+    current = (index + links.length) % links.length;
+    const link = links[current];
+    const photo = link.querySelector('img');
+    const image = new Image();
+    image.alt = photo.alt;
+    image.width = Number(photo.getAttribute('width'));
+    image.height = Number(photo.getAttribute('height'));
+    image.src = link.href;
+    fit();
+    stage.replaceChildren(image);
+    count.textContent = (current + 1) + ' / ' + links.length;
+    look.textContent = link.dataset.look;
+    const credit = link.closest('figure').querySelector('figcaption');
+    caption.replaceChildren(...[...credit.childNodes].map(node => node.cloneNode(true)));
+  };
+
+  links.forEach((link, index) => {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button > 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      opener = link;
+      display(index);
+      viewer.showModal();
+      document.documentElement.classList.add('viewing-anatomy');
+    });
+  });
+
+  zoom.addEventListener('click', () => {
+    if (stage.classList.contains('is-zoomed')) return fit();
+    // Zoom the fitted photo, excluding the letterbox around wide images on phones.
+    const source = links[current].querySelector('img');
+    const ratio = Number(source.getAttribute('width')) / Number(source.getAttribute('height'));
+    const fittedWidth = Math.min(stage.clientWidth, stage.clientHeight * ratio);
+    stage.style.setProperty('--detail-width', (fittedWidth * 2.4) + 'px');
+    stage.classList.add('is-zoomed');
+    zoom.textContent = 'Fit image';
+    stage.scrollLeft = (stage.scrollWidth - stage.clientWidth) / 2;
+    stage.scrollTop = (stage.scrollHeight - stage.clientHeight) / 2;
+    stage.focus({ preventScroll: true });
+  });
+  viewer.querySelector('[data-action="close"]').addEventListener('click', () => viewer.close());
+  viewer.querySelector('[data-action="previous"]').addEventListener('click', () => display(current - 1));
+  viewer.querySelector('[data-action="next"]').addEventListener('click', () => display(current + 1));
+  viewer.addEventListener('keydown', event => {
+    // Leave arrow keys to the scrollable image while inspecting a detail.
+    if (event.altKey || event.metaKey || event.ctrlKey || stage.classList.contains('is-zoomed')) return;
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      display(current + (event.key === 'ArrowLeft' ? -1 : 1));
+    }
+  });
+  viewer.addEventListener('click', event => {
+    if (event.target !== viewer) return;
+    const box = viewer.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right ||
+        event.clientY < box.top || event.clientY > box.bottom) viewer.close();
+  });
+  viewer.addEventListener('close', () => {
+    document.documentElement.classList.remove('viewing-anatomy');
+    stage.replaceChildren();
+    opener?.focus({ preventScroll: true });
+  });
+})();
+
+(() => {
+  const films = [...document.querySelectorAll('.anatomy-motion video')];
+  films.forEach(video => {
+    const speed = video.closest('figure').querySelector('.motion-speed');
+    const sync = () => speed.setAttribute('aria-pressed', String(video.playbackRate === 0.5));
+    speed.addEventListener('click', () => {
+      const rate = video.playbackRate === 0.5 ? 1 : 0.5;
+      // Keep a choice made before play, even with preload="none".
+      video.defaultPlaybackRate = rate;
+      video.playbackRate = rate;
+      sync();
+    });
+    video.addEventListener('ratechange', sync);
+    video.addEventListener('play', () => {
+      films.forEach(other => { if (other !== video) other.pause(); });
+    });
+    speed.hidden = false;
+  });
+})();
+
+(() => {
+  const lung = document.querySelector('#book-lung');
+  if (!lung) return;
+  const key = lung.querySelector('.lung-key');
+  const steps = [...lung.querySelectorAll('[data-step]')];
+  const buttons = steps.map((step, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = (index + 1) + ' · ' + step.querySelector('strong').textContent;
+    button.addEventListener('click', () => select(index));
+    key.append(button);
+    return button;
+  });
+  const select = index => {
+    lung.dataset.show = steps[index].dataset.step;
+    steps.forEach((step, number) => {
+      step.hidden = number !== index;
+      buttons[number].setAttribute('aria-pressed', String(index === number));
+    });
+  };
+  // The diagram and its keyboard controls share the same three steps.
+  lung.querySelectorAll('[data-region]').forEach(region => {
+    const index = steps.findIndex(step => step.dataset.step === region.dataset.region);
+    if (index >= 0) region.addEventListener('click', () => select(index));
+  });
+  select(0);
+  key.hidden = false;
 })();

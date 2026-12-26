@@ -143,12 +143,10 @@
 
 .anatomy-index-links {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 2px;
-  overflow-x: auto;
   padding-bottom: 2px;
-  scrollbar-width: thin;
-  scrollbar-color: rgba(20, 241, 196, 0.32) transparent;
 }
 
 .anatomy-index-links a {
@@ -979,7 +977,7 @@
   stroke: var(--anatomy-teal);
   stroke-width: 5;
   stroke-dasharray: 12 10;
-  animation: lung-airflow 1.8s linear infinite;
+  animation: lung-airflow 1.8s linear 2;
 }
 
 @keyframes lung-airflow {
@@ -987,17 +985,21 @@
 }
 
 .lung-lamellae path {
-  fill: none;
+  fill: #98bfcc;
   stroke: #edf4f5;
-  stroke-width: 8;
-  stroke-linecap: round;
-  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.12));
+  stroke-width: 2;
+}
+
+.lung-branches {
+  stroke: var(--anatomy-teal);
+  fill: none;
+  stroke-width: 4;
+  stroke-dasharray: 6 6;
 }
 
 .lung-air-particles circle {
   fill: var(--anatomy-teal);
-  filter: drop-shadow(0 0 5px rgba(20, 241, 196, 0.8));
-  animation: lung-particle 2.4s linear infinite;
+  animation: lung-particle 2.4s linear 2;
 }
 
 .lung-air-particles circle:nth-child(2) { animation-delay: -0.6s; }
@@ -1005,62 +1007,59 @@
 .lung-air-particles circle:nth-child(4) { animation-delay: -1.8s; }
 
 @keyframes lung-particle {
-  0% { opacity: 0; transform: translateX(-25px); }
+  0% { opacity: 0; transform: translateX(-20px); }
   25%, 75% { opacity: 1; }
-  100% { opacity: 0; transform: translateX(75px); }
+  100% { opacity: 0; transform: translateX(54px); }
 }
 
 .lung-exchange {
   fill: none;
   stroke-width: 4;
-  stroke-dasharray: 7 6;
 }
 
-.lung-exchange-o2 { stroke: #78b5f0; }
-.lung-exchange-co2 { stroke: #f293d1; }
+.lung-exchange-o2 { stroke: #88d8ff; }
+.lung-exchange-co2 { stroke: #ffaad4; }
+.lung-gas-label, .lung-marker text { font-size: 28px; font-weight: 800; }
+.lung-gas-o2 { fill: #88d8ff; }
+.lung-gas-co2 { fill: #ffaad4; }
+.lung-schematic[data-show] [data-region] { cursor: pointer; }
+.lung-marker circle { fill: #07141f; stroke: #b7d3dc; stroke-width: 2; }
+.lung-marker text { fill: #f8fffe; text-anchor: middle; }
+.lung-schematic .schematic-label { color: var(--anatomy-gold); font-size: .78rem; }
 
-.lung-svg-label {
-  fill: #8ca6b2;
-  font-size: 17px;
-  font-weight: 720;
-  letter-spacing: 0.02em;
+[data-show="opening"] [data-region]:not([data-region="opening"]),
+[data-show="layers"] [data-region]:not([data-region="layers"]),
+[data-show="exchange"] [data-region="opening"] { opacity: .42; }
+[data-show="opening"] [data-region="opening"] .lung-marker circle,
+[data-show="layers"] [data-region="layers"] .lung-marker circle,
+[data-show="exchange"] [data-region="exchange"] .lung-marker circle {
+  fill: #005a53;
+  stroke: var(--anatomy-teal);
+  stroke-width: 4;
 }
 
-.lung-gas-label {
-  font-size: 22px;
-  font-weight: 820;
-}
-
-.lung-gas-o2 { fill: #78b5f0; }
-.lung-gas-co2 { fill: #f293d1; }
-
-.lung-explanation {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-  margin: 8px 0 0;
-}
-
-.lung-explanation span {
+.lung-key:not([hidden]) {
   display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  color: #819ca8;
-  font-size: 0.67rem;
-  line-height: 1.45;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 14px 0;
 }
 
-.lung-explanation b {
-  width: 20px;
-  height: 20px;
-  flex: 0 0 auto;
-  display: grid;
-  place-items: center;
-  border: 1px solid rgba(20, 241, 196, 0.4);
-  border-radius: 50%;
-  color: var(--anatomy-teal);
-  font-size: 0.57rem;
+.lung-key button {
+  flex: 1 1 auto;
+  padding: 8px 10px;
+  font-size: .875rem;
 }
+
+.lung-explanation p {
+  font-size: 1rem;
+  line-height: 1.65;
+  margin: 14px 0 0;
+  color: #bfd0db;
+}
+
+.lung-explanation strong { display: block; }
+.lung-schematic[data-show] .lung-explanation strong { display: none; }
 
 .side-cutaway {
   margin: 0 0 24px;
@@ -1964,6 +1963,25 @@
     border-radius: 16px;
   }
 
+  .anatomy-index-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 12px;
+  }
+
+  .anatomy-index-links a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    height: 100%;
+    padding: 8px 0;
+    border-top: 1px solid var(--anatomy-line);
+    border-radius: 0;
+    color: #bfdddf;
+    font-size: .92rem;
+    line-height: 1.35;
+  }
+
   .anatomy-section {
     padding-block: 80px;
   }
@@ -2067,8 +2085,6 @@
   }
 
   .lung-explanation {
-    grid-template-columns: 1fr;
-    gap: 10px;
     padding-inline: 10px;
   }
 
@@ -2220,4 +2236,334 @@
     opacity: 0.85;
     stroke-dashoffset: 0;
   }
+}
+
+/* Keep the full photograph and the link to the animal separate. */
+.macro-link {
+  position: relative;
+  display: block;
+  cursor: zoom-in;
+}
+
+.macro-link::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #ffffff73;
+  border-radius: 50%;
+  background: #03101ad9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e1fff9' stroke-width='1.9' stroke-linecap='round'%3E%3Ccircle cx='10' cy='10' r='6.7'/%3E%3Cpath d='M15 15l6 6M7 10h6m-3-3v6'/%3E%3C/svg%3E") center / 23px no-repeat;
+  box-shadow: 0 2px 15px #0005;
+}
+
+.macro-link:hover::after,
+.macro-link:focus-visible::after {
+  background-color: #07514c;
+  border-color: var(--anatomy-teal);
+}
+
+.macro-link:focus-visible {
+  outline-offset: -5px;
+}
+
+.anatomy-hero-media .macro-link,
+.anatomy-photo-frame .macro-link {
+  position: absolute;
+  inset: 0;
+}
+
+.anatomy-photo-frame figcaption,
+.anatomy-hero-media figcaption {
+  pointer-events: none;
+}
+
+.anatomy-page figure figcaption a {
+  pointer-events: auto;
+  color: #97f4df;
+  text-underline-offset: 0.18em;
+}
+
+.anatomy-topic-card figcaption,
+.lineage-comparison-plate figcaption,
+.lineage-anatomy-card figcaption,
+.anatomy-photo-frame figcaption,
+.anatomy-hero-media figcaption {
+  color: #c0d3dd;
+  font-size: .875rem;
+  line-height: 1.55;
+}
+
+.lineage-anatomy-card figcaption {
+  padding: 12px 18px;
+}
+
+@media (max-width: 900px) {
+  /* In a single column the whole frame fits, including the tips of the legs. */
+  .anatomy-hero-media,
+  .anatomy-photo-frame {
+    min-height: 0;
+  }
+
+  .anatomy-hero-media::after {
+    display: none;
+  }
+
+  .anatomy-hero-media .macro-link,
+  .anatomy-photo-frame .macro-link,
+  .anatomy-hero-media figcaption,
+  .anatomy-photo-frame figcaption {
+    position: relative;
+    inset: auto;
+  }
+
+  .anatomy-hero-media img,
+  .anatomy-photo-frame img,
+  .anatomy-topic-card figure img {
+    height: auto;
+    aspect-ratio: auto;
+  }
+
+  .anatomy-hero-media figcaption,
+  .anatomy-photo-frame figcaption {
+    padding: 14px 18px;
+    border: 0;
+    border-radius: 0;
+    background: var(--anatomy-panel);
+    pointer-events: auto;
+  }
+}
+
+/* Full-frame photo reader. Use native scrolling when zoomed in. */
+html.viewing-anatomy { overflow: hidden; }
+.anatomy-viewer:not([open]) { display: none; }
+.anatomy-viewer[open] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(120px, 1fr) auto auto;
+  width: min(1120px, 96vw);
+  height: 94vh;
+  height: 94dvh;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  margin: auto;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #39505d;
+  border-radius: 22px;
+  color: var(--anatomy-ink);
+  background: #07141e;
+}
+
+.anatomy-viewer::backdrop { background: rgba(0, 5, 9, .92); }
+
+.viewer-bar,
+.viewer-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 16px;
+}
+
+.viewer-count {
+  margin-right: auto;
+  color: #adc4d1;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.viewer-controls {
+  border-top: 1px solid var(--anatomy-line);
+}
+
+.anatomy-viewer button,
+.lung-key button,
+.motion-speed {
+  min-height: 44px;
+  padding: 8px 15px;
+  border: 1px solid #54757f;
+  border-radius: 22px;
+  background: #0d222d;
+  color: #eafaf8;
+  font-size: .94rem;
+  font-weight: 700;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.anatomy-viewer button:hover,
+.lung-key button:hover,
+.motion-speed:hover {
+  border-color: var(--anatomy-teal);
+}
+
+.anatomy-viewer [data-action="zoom"],
+.lung-key [aria-pressed="true"],
+.motion-speed[aria-pressed="true"] {
+  background: var(--anatomy-teal);
+  color: #011f1e;
+  border-color: transparent;
+}
+
+.viewer-stage {
+  display: flex;
+  min-width: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: #010305;
+}
+
+.viewer-stage:focus-visible { outline-offset: -3px; }
+.viewer-stage img { flex: none; margin: auto; width: 100%; height: 100%; object-fit: contain; }
+.viewer-stage.is-zoomed img { width: var(--detail-width); height: auto; max-width: none; max-height: none; }
+.viewer-info {
+  padding: 12px 18px;
+  line-height: 1.55;
+  text-align: center;
+}
+
+.viewer-info p { margin: 0 auto; max-width: 68ch; overflow-wrap: anywhere; }
+.viewer-info .viewer-caption { margin-top: 4px; color: #bed0dc; font-size: .91rem; }
+.viewer-caption a { color: #97f4df; text-underline-offset: .16em; }
+.viewer-caption span { display: inline-block; }
+.viewer-caption br { display: none; }
+.viewer-caption i { margin-inline: .2em; }
+.viewer-caption span + a { margin-inline-start: .65em; }
+
+@media (max-width: 540px), (max-height: 540px) {
+  .anatomy-viewer[open] {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    border: 0;
+    border-radius: 0;
+  }
+  .viewer-controls button:not([data-action="zoom"]) span { display: none; }
+  .viewer-controls button:not([data-action="zoom"]) { font-size: 1.15rem; }
+  .viewer-bar, .viewer-controls { padding: 7px 10px; }
+  .viewer-info { padding: 9px 14px; text-align: left; }
+}
+
+@media (max-height: 540px) and (min-width: 580px) {
+  .anatomy-viewer[open] {
+    grid-template-columns: minmax(0, 1fr) minmax(250px, 35%);
+    grid-template-rows: auto minmax(0, 1fr) auto;
+  }
+  .viewer-stage { grid-area: 1 / 1 / 4 / 2; }
+  .viewer-info { overflow: auto; }
+  .viewer-bar strong { display: none; }
+}
+
+/* Use the same reading rhythm as the main guide. */
+.eye-comparison,
+.anatomy-motion {
+  margin-top: clamp(34px, 5vw, 68px);
+  padding-top: clamp(28px, 4vw, 54px);
+  border-top: 1px solid var(--anatomy-line);
+}
+
+.eye-comparison h3,
+.anatomy-motion h3 {
+  margin: 10px 0 0;
+  max-width: 26ch;
+  font-size: clamp(1.8rem, 3.4vw, 3rem);
+  letter-spacing: -.035em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.eye-comparison > p:not(.eyebrow),
+.anatomy-motion > p:not(.eyebrow),
+.motion-pair p {
+  margin: 16px 0 0;
+  max-width: 65ch;
+  color: #adc3ce;
+  line-height: 1.65;
+}
+
+.eye-comparison .eye-orientation { font-size: .94rem; }
+.eye-families,
+.motion-pair {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.eye-families figure,
+.motion-pair figure {
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  background: #071620;
+  border: 1px solid var(--anatomy-line);
+  border-radius: 20px;
+}
+
+.eye-families svg {
+  display: block;
+  width: 100%;
+  max-height: 190px;
+  padding: 12px;
+  background: radial-gradient(ellipse at center, #113342, #030b12 80%);
+}
+
+.eye-families path,
+.eye-families ellipse {
+  stroke: #60889a;
+  stroke-width: 1.5;
+  fill: #143747;
+}
+
+.eye-families ellipse { fill: #245467; }
+.eye-families circle { fill: #020d15; stroke: #7ff6db; stroke-width: 2.4; }
+.eye-families figcaption,
+.motion-pair figcaption {
+  padding: 18px 22px 24px;
+  color: #b5cbd6;
+  line-height: 1.6;
+}
+
+.eye-families strong { display: block; font-size: 1.24rem; }
+.eye-families span {
+  display: block;
+  color: var(--anatomy-gold);
+  font-size: .94rem;
+  margin-bottom: .6em;
+}
+
+.motion-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.motion-pair video {
+  display: block;
+  background: #000;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.motion-pair figcaption div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.motion-pair p { margin-top: 10px; }
+.motion-speed { min-width: 6rem; }
+
+@media (max-width: 760px) {
+  .motion-pair, .eye-families { grid-template-columns: minmax(0, 1fr); }
+  .eye-families figure { display: grid; grid-template-columns: 36% 1fr; align-items: center; }
+  .eye-families svg { height: 100%; max-height: none; padding: 5px; }
+  .eye-families figcaption { padding: 14px; }
+}
+
+@media (max-width: 480px) {
+  .eye-families figure { display: block; }
+  .eye-families svg { height: 145px; padding: 6px; }
+  .eye-families figcaption, .motion-pair figcaption { padding: 14px 18px 18px; }
 }

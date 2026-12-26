@@ -12,6 +12,9 @@ source_name: Biological Reviews
 social_image: "/assets/research/spider-mothers-and-subsociality.webp"
 social_image_alt: "Life-history diagram comparing a family whose young disperse with a colony where generations remain together."
 related_links:
+  - title: "These spiderlings hunt and still come home for milk"
+    url: "/research/jumping-spider-milk-and-maternal-care/"
+    note: "How long does a jumping spider feed her young once they start hunting?"
   - title: "Social and communal behaviour"
     url: "/spider-behaviour.html#social"
     note: "Return to the Spider Behaviour guide."

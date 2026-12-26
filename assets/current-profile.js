@@ -1473,6 +1473,7 @@
       { slug: "tarantulas-urticating-hairs-against-ants", title: "Tarantulas actively use urticating hairs against ants", note: "Ruby illustrates the research article, but was not a participant in the experiment." }
     ],
     "sabrina-brachypelma-hamorii": [
+      { slug: "tarantulas-after-zoo-talks", title: "What did three tarantulas do after a zoo talk?", note: "At London Zoo, researchers filmed three females of Sabrina’s species for 24 hours after each talk." },
       { slug: "tarantulas-urticating-hairs-against-ants", title: "Tarantulas actively use urticating hairs against ants", note: "A broader tarantula defence study, not a report of Sabrina's behaviour." }
     ],
     "clara-psalmopoeus-irminia": [

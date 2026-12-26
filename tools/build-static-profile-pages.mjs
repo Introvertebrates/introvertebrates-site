@@ -39,6 +39,9 @@ const captureProfile = (key) => {
 
 const firstCapture = captureProfile("sabrina-brachypelma-hamorii");
 const profileEntries = Object.entries(firstCapture.profiles);
+const directoryFile = path.join(siteRoot, "_data/search_directory.json");
+const directory = JSON.parse(fs.readFileSync(directoryFile, "utf8"));
+const newProfiles = [];
 
 for (const [key, profile] of profileEntries) {
   const { html } = captureProfile(key);
@@ -51,6 +54,14 @@ for (const [key, profile] of profileEntries) {
   const description = profile.seoDescription || profile.intro;
   const canonicalUrl = `https://introvertebrates.com/species/${key}.html`;
   const imageUrl = `https://introvertebrates.com/assets/collection/${profile.image}`;
+  // Keep hand-reviewed aliases and photo choices. Only add newly generated pages.
+  const url = new URL(canonicalUrl).pathname;
+  if (!directory.some(item => item.url === url)) {
+    newProfiles.push({
+      section: "animals", title: namedResident ? profile.resident : profile.species,
+      detail: namedResident ? profile.species : description, url, terms: description
+    });
+  }
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -105,6 +116,8 @@ for (const [key, profile] of profileEntries) {
   <link rel="icon" type="image/png" href="../Only spider.png">
   <link rel="stylesheet" href="../assets/species.css?v=20261226stories">
   <script src="../assets/profile-photos.js?v=20261226stories" defer></script>${profile.localVideo ? '\n  <link rel="stylesheet" href="../assets/species-clips.css">' : ""}
+  <link rel="stylesheet" href="/assets/site-search.css">
+  <script src="/assets/site-search.js" defer></script>
 </head>
 <body data-profile="${key}">
   <a class="skip-link" href="#main-content">Skip to profile</a>
@@ -117,6 +130,11 @@ ${renderedHtml.split("\n").map((line) => line ? `    ${line}` : "").join("\n")}
 `;
 
   fs.writeFileSync(path.join(siteRoot, "species", `${key}.html`), output, "utf8");
+}
+
+if (newProfiles.length) {
+  const rows = [...directory, ...newProfiles].map(item => "  " + JSON.stringify(item));
+  fs.writeFileSync(directoryFile, "[\n" + rows.join(",\n") + "\n]\n", "utf8");
 }
 
 console.log(`Built ${profileEntries.length} static resident profile pages.`);

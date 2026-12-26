@@ -1,0 +1,56 @@
+---
+layout: null
+---
+{
+  "directory": {{ site.data.search_directory | jsonify }},
+  "research": [
+    {% assign papers = site.research | sort: 'posted_date' | reverse %}
+    {% for post in papers %}
+    {
+      "title": {{ post.title | jsonify }},
+      "detail": {{ post.description | jsonify }},
+      "url": {{ post.url | relative_url | jsonify }},
+      "image": {{ post.social_image | default: post.feature_image | jsonify }},
+      "terms": {{ post.summary | append: ' ' | append: post.category | jsonify }},
+      "body": {{ post.content | strip_html | normalize_whitespace | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ],
+  "weekly": [
+    {% assign stories = site.kryp_weekly | sort: 'date' | reverse %}
+    {% for post in stories %}
+    {
+      "title": {{ post.title | jsonify }},
+      "detail": {{ post.description | jsonify }},
+      "url": {{ post.url | relative_url | jsonify }},
+      "image": {{ post.image | jsonify }},
+      "terms": {{ post.image_alt | append: ' ' | append: post.intro | jsonify }},
+      "sheet": {{ post.colouring_url | jsonify }},
+      "label": {{ post.colouring_label | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ],
+  "videos": [
+    {% assign library = site.data.video_library %}
+    {% assign videos = library.archive %}
+    {% if site.data.youtube_videos.channelId == 'UCrp8P3zfV0TC9FiGnvEbgkg' %}
+      {% assign videos = site.data.youtube_videos.items | concat: library.archive %}
+    {% endif %}
+    {% for video in videos %}
+    {% assign note = library.notes[video.id] %}
+    {% assign kind = note.kind | default: 'upload' %}
+    {% if video.source or video.kind == 'short' %}{% assign kind = video.kind %}{% endif %}
+    {% capture names %}{% for key in note.animals %}{% assign animal = library.profiles[key] %} {{ animal.name }} {{ animal.species }} {{ animal.common }}{% endfor %}{% endcapture %}
+    {% capture tags %}{{ video.title }} {{ note.keywords }} {{ note.groups | join: ' ' }}{% for tag in note.topics %} {% if tag == "burrows" %}burrowing{% else %}{{ library.topics[tag] }}{% endif %}{% endfor %}{% endcapture %}
+    {
+      "title": {{ note.title | default: video.title | jsonify }},
+      "url": {{ '/videos.html#clip-' | append: video.id | jsonify }},
+      "detail": {{ note.summary | default: video.summary | jsonify }},
+      "image": {{ note.image | jsonify }},
+      "kind": {{ kind | jsonify }},
+      "names": {{ names | strip | jsonify }},
+      "terms": {{ tags | strip | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}

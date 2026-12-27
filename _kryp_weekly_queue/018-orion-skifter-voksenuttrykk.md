@@ -1,8 +1,8 @@
 ---
-title: "Hvilken farge hadde egentlig Orion?"
-description: "Se nærmere på beina til Orion, en tarantell jeg hadde. Kan du finne flere farger i hårene hans?"
-intro: "Hadde du spurt meg hvilken farge Orion hadde på beina, hadde jeg nok svart blåfiolett. Men så tok jeg et bilde på veldig nært hold."
-question: "Ser du noen hår som har en helt annen farge?"
+title: "Kan en edderkopp skifte farge?"
+description: "Bli kjent med Orion og lær hva som kan skje når en hann skifter hud for siste gang."
+intro: "Orion var en av fugleedderkoppene jeg hadde. Hos arten hans kan en voksen hann ha ganske andre farger enn han hadde som ung."
+question: "Hva kan forandre seg når en hann blir voksen?"
 image: "/assets/collection/omothymus-violaceopes.jpg"
 image_width: 1600
 image_height: 900
@@ -16,21 +16,21 @@ colouring_image_alt: "Fotografibasert fargeleggingsark av Orion"
 colouring_label: "Fargelegg Orion"
 ---
 
-## Ta en titt på beina
+## Han het Orion
 
-Orion var en hann av arten *Omothymus violaceopes*. På bildet øverst ser du hele edderkoppen. Velg deg ett av beina hans og følg det helt ut til foten. Hvor på beinet ser du den blåfiolette fargen best?
+Orion var en hann av arten *Omothymus violaceopes*. Det er litt av et navn å si høyt. Orion går heldigvis litt fortere.
 
-Se så på [det siste nærbildet av Orion](/species/omothymus-violaceopes.html#collection-record). Der ser du hårene så godt at du nesten kan telle dem. Fant du de gylne?
+Orion er død, men jeg har beholdt [bildene og filmen av ham](/species/omothymus-violaceopes.html#collection-record).
 
-## Kan en edderkopp skifte farge?
+## Hva skjer ved et hudskifte?
 
-Det kan den faktisk. Når en edderkopp vokser, må den skifte hud. Hos noen arter kan både fargene og formen på kroppen endre seg ganske mye ved det siste hudskiftet til hannen. Hos arten til Orion kan en voksen hann bli brunere og mer langbeint.
+Når en edderkopp vokser, må den skifte det ytre skjelettet sitt. Hos noen arter kan både fargene og formen på kroppen endre seg ganske mye ved det siste hudskiftet til hannen. Hos arten til Orion kan en voksen hann bli brunere og mer langbeint.
 
-## Er det den samme edderkoppen?
+## Én edderkopp, flere bilder
 
 Jeg hadde også en hann av en annen art, *Phormingochilus hatihati*. Ham tok jeg bilder av både før og etter det siste hudskiftet.
 
-[Se på bildene av ham her](/species/phormingochilus-hatihati.html#collection-record). Sammenlign beina først, og se så på bakkroppen. Hadde du gjettet at det var den samme edderkoppen?
+Jeg har samlet [bildene av ham her](/species/phormingochilus-hatihati.html#collection-record). Det er samme edderkopp på alle tre.
 
 ## To navn på samme art
 

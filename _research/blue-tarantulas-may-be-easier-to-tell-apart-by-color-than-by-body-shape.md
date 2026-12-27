@@ -5,7 +5,7 @@ description: "Can body measurements distinguish a blue Lasiocyano sazimai from a
 category: Taxonomy & discoveries
 posted_date: 2026-04-25
 source_date: 2026-04-12
-summary: "Have a look at the adult Lasiodora klugi I used to keep. Those reddish hairs are hard to miss. But if I gave you only the measurements, could you tell it apart from a blue Lasiocyano sazimai? In this study, the measurements of several closely related tarantulas overlapped considerably."
+summary: "I’ve kept Lasiodora klugi before. Could I tell it apart from Lasiocyano sazimai using just the measurements? In this study, the measurements of several closely related tarantulas overlapped considerably."
 why_it_matters: This matters because it shows that even detailed measurements
   are not always enough to separate closely related tarantulas. In
   morphologically conservative groups, taxonomy may need multiple lines of
@@ -29,7 +29,7 @@ related_links:
 
 <figure class="article-feature-photo">
   <img src="/assets/collection/lasiodora-klugi-archive-horizontal.jpg" alt="Adult Lasiodora klugi with dark legs and reddish abdominal hairs beside a mossy retreat" width="1600" height="1600" loading="lazy" decoding="async">
-  <figcaption>This is an adult <em>Lasiodora klugi</em> I used to keep. You can see the contrast between its dark legs and reddish abdominal hairs. The researchers compared this species with the blue <em>Lasiocyano sazimai</em>.</figcaption>
+  <figcaption>This is an adult <em>Lasiodora klugi</em> I used to keep. The researchers compared this species with the blue <em>Lasiocyano sazimai</em>.</figcaption>
 </figure>
 
 <p>

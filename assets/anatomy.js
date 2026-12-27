@@ -43,7 +43,7 @@
       name: 'Pedipalps',
       description: 'Shorter than the walking legs, pedipalps help with sensing and handling food. In mature males, their tips carry specialised reproductive organs.',
       link: '#pedipalps',
-      label: 'Take a closer look at the pedipalps'
+      label: 'Learn about pedipalps'
     },
     chelicerae: {
       kicker: 'First appendage pair',

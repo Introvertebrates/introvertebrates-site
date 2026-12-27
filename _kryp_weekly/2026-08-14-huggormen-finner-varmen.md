@@ -8,7 +8,7 @@ colouring_release: "huggorm"
 title: "Hvordan finner huggormen varmen?"
 description: "Se hvordan en huggorm bruker sol, skygge og skjul for å styre kroppstemperaturen gjennom dagen."
 intro: "Huggormen lager ikke jevn kroppsvarme slik vi gjør. I stedet flytter den seg mellom varme og kjølige steder."
-question: "Ligger hele slangen i solen, eller kan deler av kroppen være nær et skjulested?"
+question: "Hvorfor trenger huggormen både sol og skygge?"
 image: "/assets/kryp/huggorm-norway.jpg"
 image_width: 1800
 image_height: 1200
@@ -37,5 +37,4 @@ Se alltid på god avstand og la slangen ha en fri vei bort. Ikke løft, flytt el
 
 ## Prøv selv
 
-Se på bildet og finn grensen mellom sol, skygge og vegetasjon. Hvor ville slangen raskest kunne gjemme seg hvis den ble forstyrret?
-
+Finn en solflekk og et sted med skygge i nærheten av hverandre. Hvordan endrer det seg i løpet av dagen hvor sola treffer?

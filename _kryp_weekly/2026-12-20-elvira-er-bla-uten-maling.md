@@ -4,7 +4,7 @@ date_label: "Uke 51 · 20. desember 2026"
 title: "Elvira er blå uten blå maling"
 description: "Se hvorfor Elviras elektriske blåfarge handler om hvordan lys møter kroppens fine strukturer."
 intro: "Elvira har elektrisk blå og fiolette hår. Hos blå taranteller kan bittesmå strukturer i hårene skape farge ved hjelp av lys."
-question: "Hvilke bein ser mest blå ut, og hvilke ligger mest i skygge?"
+question: "Har du opplevd at noe skifter farge når du snur på det?"
 image: "/assets/species/elvira-chilobrachys-natanicharum/elvira-blue-detail.jpg"
 image_width: 1600
 image_height: 898
@@ -44,9 +44,7 @@ Hos mange blå taranteller holder selve blåtonen seg ganske stabil når vi ser 
 
 Lys på en gammel CD med en lommelykt og vipp platen forsiktig. Hvilke farger ser du? De små sporene på platen får lyset til å spre seg i forskjellige retninger. Det er ikke helt samme mekanisme som hos tarantellene, men viser hvordan små strukturer kan skape farger uten fargestoffer. Ikke rett lysrefleksen mot øynene.
 
-Sammenlign også Elviras profilbilde med nærbildet av de blå hårene. Hvor er blåfargen tydeligst?
 
 [Les originalbeskrivelsen av Chilobrachys natanicharum](https://zookeys.pensoft.net/article/106278/){:target="_blank" rel="noopener noreferrer"}
 
 [Les forskningsstudien om blå strukturfarger hos taranteller](https://pmc.ncbi.nlm.nih.gov/articles/PMC4681340/){:target="_blank" rel="noopener noreferrer"}
-

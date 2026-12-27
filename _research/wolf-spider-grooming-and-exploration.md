@@ -7,7 +7,7 @@ posted_date: 2026-12-26
 last_modified_at: 2026-12-26
 source_date: 2022-01-27
 guide_companion: true
-summary: "If you watch my clip of this wolf spider, try following the tip of the leg that curls up over its head. It’s quite busy for an animal that’s hardly going anywhere. When a researcher followed 50 wolf spiders over two weeks, she found they moved around less in their terraria but groomed more often."
+summary: "A spider can be quite busy without going anywhere. When a researcher followed 50 wolf spiders over two weeks, she found they moved around less in their terraria but groomed more often."
 why_it_matters: "If all you look at is how far a spider travelled, you’ll miss quite a bit of what it did along the way."
 source_url: https://doi.org/10.3390/insects13020135
 source_name: Insects
@@ -19,7 +19,7 @@ related_links:
     note: "See which other movements the zoo team counted alongside grooming."
   - title: "Grooming and cleaning"
     url: "/spider-behaviour.html#grooming"
-    note: "Look for the leg that curls in towards the mouthparts."
+    note: "I’ve included my grooming clip in the behaviour guide."
   - title: "How spiders sense their surroundings"
     url: "/spider-anatomy.html#senses"
     note: "Take a closer look at the sensory structures on a spider’s legs."
@@ -35,7 +35,7 @@ related_links:
 
 <h2>What counts as grooming?</h2>
 
-<p>At first glance it looks as though the spider has a leg going into its mouth. Look a little closer and you’ll see the tip of the leg heading towards the chelicerae. Those are the two mouthparts that carry the fangs.</p>
+<p>I filmed a wolf spider grooming. One way spiders clean their legs is by bringing them to the mouthparts, between the chelicerae.</p>
 
 <p>Marie Trabalon studied another wolf spider, <em>Pardosa saltans</em>. She counted it as grooming whenever a spider drew a leg or a pedipalp between its chelicerae. The pedipalps are the two shorter appendages either side of the mouth.</p>
 

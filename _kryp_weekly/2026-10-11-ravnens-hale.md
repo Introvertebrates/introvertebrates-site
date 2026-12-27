@@ -7,7 +7,7 @@ video_title: "Ravn i flukt"
 title: "Ravnens hale peker ut arten"
 description: "Lær å se etter ravnens store kropp, kraftige nebb og kileformede hale når den flyr."
 intro: "En ravn kan ligne andre svarte kråkefugler på avstand. I flukt blir formen på halen et nyttig spor."
-question: "Se på fotografiet. Hvilken av de to ravnene har vingene løftet?"
+question: "Hvordan kan du kjenne igjen en ravn som flyr høyt over deg?"
 image: "/assets/kryp/ravens-in-flight.jpg"
 image_width: 1800
 image_height: 1200
@@ -37,4 +37,3 @@ Ravner undersøker nye situasjoner og kan lære både av egne erfaringer og av a
 ## Prøv selv
 
 Neste gang du ser en stor svart fugl, legg først merke til halen og vingene. Lytt deretter til lyden. Hvor mange spor støtter den samme artsbestemmelsen?
-

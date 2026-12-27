@@ -38,4 +38,4 @@ related_links:
 
 <p>Some pellets went into a raised rim, or turret, and were held in place with silk. Others were flung by the front legs. In the lab and in the field, the researchers recorded pellets landing about <strong>6 to 50 centimetres</strong> from the entrance.</p>
 
-<p>If you watch Siuzi’s clip again, follow the lump of soil as she comes out. You can see the part she’s doing there. To find out whether she loosened it the same way as the wolf spiders, I’d need to catch what she does deeper in the tunnel.</p>
+<p>I know Siuzi carried the soil out. How she loosened it further down the burrow is a question my footage can’t answer.</p>

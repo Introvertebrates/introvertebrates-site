@@ -26,7 +26,7 @@ related_links:
     note: "Compare an orb web with the silk retreats of a curtain-web spider."
   - title: "The bigger spider in this web is made of debris"
     url: "/research/cyclosa-spiders-build-giant-decoys/"
-    note: "Can you spot the little spider that built it?"
+    note: "How Cyclosa spiders use debris to build decoys in their webs."
 ---
 
 <h2>A whole-body response to prey</h2>

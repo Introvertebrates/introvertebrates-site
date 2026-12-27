@@ -5,7 +5,7 @@ colouring_release: "damon"
 title: "Damon kjenner rommet med sansebein"
 description: "Oppdag hvorfor de to lengste beina hos Damon diadema brukes mer som antenner enn som gåbein."
 intro: "Det ser ut som Damon har et par altfor lange bein. De er egentlig avanserte sansebein som undersøker omgivelsene."
-question: "Kan du finne de to tynneste og lengste beina på bildet?"
+question: "Hva bruker en piskedderkopp det lengste beinparet til?"
 image: "/assets/kryp/damon-diadema.jpg"
 image_width: 2000
 image_height: 1123
@@ -47,7 +47,6 @@ Har du sett *Harry Potter og Ildbegeret*? I en av scenene bruker professor Alast
 
 ## Prøv selv
 
-Følg ett av sansebeina fra kroppen og helt ut til spissen. Hvor mange ulike overflater kan det nå uten at Damon trenger å flytte kroppen?
+Strekk armene ut til hver side. Hvor langt rekker du uten å flytte føttene? Tenk om du hadde sansebein som var enda lengre!
 
 [Les forskningen om orientering hos piskedderkopper](https://pmc.ncbi.nlm.nih.gov/articles/PMC4782058/){:target="_blank" rel="noopener noreferrer"}
-

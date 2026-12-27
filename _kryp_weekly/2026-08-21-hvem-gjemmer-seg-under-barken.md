@@ -9,7 +9,7 @@ description: "Møt kakerlakker som skogsdyr, og se hvordan antennene og den flat
 date: 2026-08-21 10:00:00 +0200
 date_label: "Uke 34 · 21. august 2026"
 intro: "Ikke alle kakerlakker lever i kjøkken. Mange arter hører hjemme i skogbunnen, i løv og rundt død ved. Se nøye på kroppen, beina og de lange antennene."
-question: "Se på fotografiet. Kan du finne antennene foran hodet, og hvilken vei peker de?"
+question: "Hva kan kakerlakken bruke antennene til i mørket?"
 image: "/assets/kryp/cockroaches-close.jpg"
 image_width: 1800
 image_height: 1200
@@ -37,5 +37,4 @@ Kakerlakker er en stor og variert insektgruppe. Mange arter lever ute i naturen 
 
 ## Prøv selv
 
-Se på fotografiet én gang uten å lese teksten. Se deretter på nytt og finn antennene, beina som er synlige, og kroppens form. Hvilken detalj la du først merke til den andre gangen?
-
+Lukk øynene og kjenn på en ting du har foran deg. Hva klarer du å finne ut bare ved å bruke fingrene?

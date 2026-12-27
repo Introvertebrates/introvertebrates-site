@@ -28,11 +28,11 @@ related_links:
 
 <h2>Baby spiders with a ride</h2>
 
-<p>I photographed this wolf spider in Panama. Take a closer look at her back and you’ll see it’s covered in tiny legs. Those are her young, piled onto her abdomen for a ride. Some spider mothers guard the egg sac or bring food after the young hatch. Eric C. Yip and Linda S. Rayor reviewed how long that care can last and what happens when spiders grow up together.</p>
+<p>A female wolf spider carries her egg sac attached to her spinnerets. Once the spiderlings emerge, they climb onto her abdomen. Some spider mothers guard the egg sac or bring food after the young hatch. Eric C. Yip and Linda S. Rayor reviewed how long that care can last and what happens when spiders grow up together.</p>
 
 <figure class="article-feature-photo">
   <img src="/assets/learn/archive/wolf-spider-with-young-panama.jpg" alt="Wolf spider photographed in Panama with a cluster of small spiderlings riding on her abdomen." width="1366" height="1366" loading="lazy" decoding="async">
-  <figcaption>Look for the individual spiderlings where the group meets the edge of her abdomen.</figcaption>
+  <figcaption>I photographed this wolf spider with her young in Panama. I haven’t identified the species.</figcaption>
 </figure>
 
 <h2>How long do the young stay?</h2>

@@ -25,7 +25,7 @@ related_links:
 
 <figure class="article-feature-photo">
   <img src="/assets/species/sabrina-brachypelma-hamorii/sabrina-retreat.jpg" alt="Sabrina with her orange-banded legs spread over the wood at the curved entrance to her retreat." width="1600" height="900" decoding="async">
-  <figcaption>This is Sabrina, my <em>Brachypelma hamorii</em>. Would you say she’s in her retreat or out of it? Have a look at where her feet are.</figcaption>
+  <figcaption>This is Sabrina, my <em>Brachypelma hamorii</em>. The three spiders in the study lived at London Zoo.</figcaption>
 </figure>
 
 <h2>Once the talk was over</h2>
@@ -45,4 +45,4 @@ related_links:
 
 <p>The team also recorded more <strong>limb interaction</strong> after talks. That included rubbing legs together, brushing the abdomen and drawing a leg or pedipalp between the chelicerae. How much of that increase was grooming alone? We can’t tell.</p>
 
-<p>Travel, handling and a change of surroundings all came together. I wouldn’t take the extra time under cover as proof of stress. After all, from that photo of Sabrina, can you even tell if she was on her way in or out?</p>
+<p>Travel, handling and a change of surroundings all came together. I wouldn’t take the extra time under cover as proof of stress. I’d want to know how each spider normally uses her shelter and which part of the outing made a difference.</p>

@@ -444,7 +444,7 @@
     },
     "OSbbMSWjZMU": {
       "title": "Helle has a trapdoor",
-      "summary": "The entrance to Helle’s burrow is surprisingly easy to miss. Until she opens it, of course.",
+      "summary": "I filmed Helle, my Idiothele mira, opening her trapdoor.",
       "topics": [
         "burrows",
         "behaviour",
@@ -1067,8 +1067,8 @@
       }
     },
     "_VKffaqS8dU": {
-      "title": "Why do a tarantula’s fangs point down?",
-      "summary": "How a tarantula moves its fangs compared with a garden spider.",
+      "title": "The Grammostola pulchripes has very large teeth",
+      "summary": "A close-up of the fangs of a Chaco golden knee tarantula.",
       "topics": [
         "anatomy"
       ],
@@ -1076,11 +1076,11 @@
         "spiders",
         "tarantulas"
       ],
-      "keywords": "chelicerae jaws bite",
+      "keywords": "Grammostola pulchripes Chaco golden knee chelicerae fangs teeth",
       "image": "assets/anatomy/chelicerae-fangs-grammostola-pulchripes.jpg",
       "guide": {
-        "url": "spider-anatomy.html#lineages",
-        "label": "Compare fang movements"
+        "url": "spider-anatomy.html#fangs",
+        "label": "Chelicerae and fangs"
       }
     },
     "DApW84e-apY": {

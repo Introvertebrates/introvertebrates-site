@@ -48,7 +48,6 @@ Jeg har holdt rovtegene mine i flere år. Med en hel koloni får jeg se både sm
 
 ## Prøv selv
 
-Se på bildene i artsprofilen. Hvilke forskjeller kan du finne mellom unge og voksne rovteger? Se spesielt etter farger, pigger og vinger.
+Tegn en ung rovtege og en voksen. Hva har den voksne fått etter det siste hamskiftet?
 
 [Les den vitenskapelige studien av egg og nymfer](https://pmc.ncbi.nlm.nih.gov/articles/PMC9696875/){:target="_blank" rel="noopener noreferrer"}
-

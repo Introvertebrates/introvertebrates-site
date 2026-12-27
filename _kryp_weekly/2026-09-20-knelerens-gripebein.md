@@ -36,5 +36,4 @@ Mange knelere ligner grønne blader, tørre blader eller kvister. Form og farge 
 
 ## Prøv selv
 
-Finn forbeinet på bildet og følg det ledd for ledd. Sammenlign med et av gangbeina. Hva er likt, og hva er annerledes?
-
+Bøy armen og åpne den igjen. Hvilket ledd bruker du? Tenk på hva en kneler må gjøre for å holde fast et insekt.

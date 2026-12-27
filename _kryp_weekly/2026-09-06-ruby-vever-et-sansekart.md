@@ -2,9 +2,9 @@
 date: 2026-09-06 10:00:00 +0200
 date_label: "Uke 36 · 6. september 2026"
 title: "Ruby på nært hold"
-description: "Se etter blå bein, oransje hår og små detaljer i nærbildet av Ruby."
-intro: "På dette nærbildet kan du komme tett på Ruby uten å forstyrre henne. Se hvordan fargene, hårene og beinleddene skiller seg fra hverandre."
-question: "Hvor i bildet finner du blå bein og oransje hår?"
+description: "Bli kjent med Ruby, en fugleedderkopp med åtte bein og følsomme sansehår."
+intro: "Ruby er en av fugleedderkoppene mine. Visste du at hun kan merke bevegelser i lufta med hår på beina?"
+question: "På hvilken av de to kroppsdelene sitter alle de åtte beina?"
 image: "/assets/collection/ruby-frontal-portrait-2026.jpg"
 image_width: 1600
 image_height: 900
@@ -31,17 +31,16 @@ related_links:
 
 ## To kroppsdeler
 
-Ruby er fotografert tett ovenfra. Til venstre ser du bakkroppen med oransje hår. Den runde delen midt i bildet er forkroppen. Her sitter beina festet. Følg kanten mellom de to kroppsdelene – hvor blir den skjult av hår og bein?
+Kroppen til Ruby er delt i en forkropp og en bakkropp. Mellom dem har hun en smal midje. Alle de åtte beina sitter på forkroppen.
 
-## Et lite, blankt punkt
+## Åtte øyne
 
-Se mot høyre på forkroppen, like bak munndelene. Den lille, blanke forhøyningen er øyegruppen. Du trenger ikke kunne skille hvert enkelt øye for å finne hvor de sitter.
+Ruby har åtte små øyne. De sitter samlet i en liten gruppe foran på forkroppen.
 
-## Blå bein og lyse hår
+## Hår med en oppgave
 
-Beina går ut fra forkroppen i flere retninger. Langs kantene kan du se enkelte lyse hår mot bakgrunnen. Velg et tydelig beinledd og se hvordan beinet endrer retning der. Flere bein fortsetter utenfor bildekanten.
+Noen av hårene på beina kan registrere bittesmå bevegelser i lufta. Ruby har også sanseorganer som merker vibrasjoner i underlaget.
 
-## Ta med detaljene til arket
+## Prøv selv
 
-På fargeleggingsarket er mer av Ruby synlig. Finn bakkroppen og beina, og bruk fotografiet som fargehjelp: oransje på bakkroppen og blått på beina. Du kan også velge dine egne farger.
-
+Tegn en edderkopp med to kroppsdeler og fire bein på hver side. Husker du hvor øynene skal sitte?

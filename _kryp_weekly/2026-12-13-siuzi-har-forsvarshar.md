@@ -4,7 +4,7 @@ date_label: "Uke 50 · 13. desember 2026"
 title: "Siuzi har forsvar som nesten ikke synes"
 description: "Lær hvordan Siuzi og andre Theraphosa-taranteller kan bruke små irriterende hår som forsvar."
 intro: "De fine hårene på Siuzis bakkropp er ikke bare pynt. Noen av dem er spesielle forsvarshår."
-question: "Hvor på bakkroppen ser hårlaget tettest eller annerledes ut?"
+question: "Hvordan kan Siuzi forsvare seg uten å bite?"
 image: "/assets/collection/siuzi-theraphosa-apophysis.jpg"
 image_width: 1600
 image_height: 898
@@ -44,7 +44,6 @@ Forsvarshårene kan irritere huden, luftveiene og særlig øynene. De kan også 
 
 ## Prøv selv
 
-Se på Siuzis profilbilder. Hvor på kroppen ser du mest hår? Hvorfor tror du det kan være nyttig å ha et forsvar som virker uten at et rovdyr trenger å komme helt inntil?
+Hvorfor kan det være nyttig å ha et forsvar som virker før et rovdyr kommer helt inntil?
 
 [Les fagoversikten om urtiserende hår hos taranteller](https://pmc.ncbi.nlm.nih.gov/articles/PMC6844489/){:target="_blank" rel="noopener noreferrer"}
-

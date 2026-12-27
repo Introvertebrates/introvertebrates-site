@@ -5,7 +5,7 @@ colouring_release: "moskus"
 title: "Moskusen har to lag med pels"
 description: "Oppdag hvordan lange dekkhår og svært fin underull beskytter moskusen i vind og kulde."
 intro: "Moskusen ser ut som om pelsen går helt ned til bakken. Under de lange hårene finnes et mykere og svært varmt lag."
-question: "Hvor på kroppen ser du tydeligst forskjellen mellom de lange hårene og den kompakte kroppsformen?"
+question: "Hva er forskjellen på dekkhår og underull?"
 image: "/assets/kryp/musk-ox-norway.jpg"
 image_width: 1800
 image_height: 1200
@@ -40,4 +40,3 @@ Moskus er ikke opprinnelig norsk. Bestanden på Dovrefjell stammer fra dyr som b
 ## Prøv selv
 
 Se på flokken og sammenlign dyrene. Hvilket dyr ser størst ut, og hvor mye av forskjellen kan skyldes pels, vinkel og avstand?
-

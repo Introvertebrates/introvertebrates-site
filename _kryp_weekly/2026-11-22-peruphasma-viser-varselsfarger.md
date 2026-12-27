@@ -34,7 +34,6 @@ Varselsfarger stopper ikke nødvendigvis et rovdyr alene. Men sammen med lukt el
 
 ## Prøv selv
 
-Hvorfor tror du noen dyr prøver å gjemme seg, mens andre har sterke farger som gjør dem lettere å oppdage? Se på fotografiet: Hvilke farger ser du, og hvilke detaljer kan være vanskeligere å oppdage fra denne vinkelen?
+Tegn et pinnedyr som er vanskelig å oppdage mellom blader. Hvordan ville du fargelagt det hvis du ville at andre dyr skulle legge merke til det?
 
 [Les studien av forsvarskjertlene hos Peruphasma schultei](https://pubmed.ncbi.nlm.nih.gov/26500685/){:target="_blank" rel="noopener noreferrer"}
-

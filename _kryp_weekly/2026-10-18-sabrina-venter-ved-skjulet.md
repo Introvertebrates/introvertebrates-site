@@ -4,7 +4,7 @@ date_label: "Uke 42 · 18. oktober 2026"
 title: "Sabrina venter ved skjulestedet"
 description: "Se hvordan Sabrina bruker skjulestedet, silken og følsomme bein til å oppdage små bevegelser."
 intro: "Sabrina trenger ikke løpe rundt for å finne mat. Hun kan vente nær et trygt skjulested og reagere når underlaget vibrerer."
-question: "Hvor på beina ser du oransjerøde felt, og hvor er beina mørke?"
+question: "Hvordan kan Sabrina oppdage et byttedyr mens hun sitter stille?"
 image: "/assets/collection/sabrina-homepage-close.jpg"
 image_width: 1568
 image_height: 1200
@@ -43,5 +43,4 @@ Sabrina har mørk kropp og oransjerøde felt ved flere av beinleddene. Fargene e
 
 ## Prøv selv
 
-Velg ett bein du ser tydelig. Følg det med øynene fra kroppen og utover: Hvor skifter fargen, og hvor bøyer beinet seg?
-
+Legg fingertuppene på en bordplate og bank forsiktig med den andre hånden. Hvor langt unna kan du kjenne vibrasjonene?

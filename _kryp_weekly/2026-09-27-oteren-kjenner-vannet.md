@@ -4,8 +4,8 @@ date_label: "Uke 39 · 27. september 2026"
 colouring_release: "oter"
 title: "Oteren kjenner bevegelse i vannet"
 description: "Se hvordan oterens kropp, hale, poter og værhår hjelper den med å svømme og jakte."
-intro: "På nærbildet ser du oterens våte pels, små ører og lange værhår. Værhårene hjelper den med å undersøke det som skjer nær snuten."
-question: "Se på fotografiet. Hvor langt ut fra snuten rekker værhårene, og hvilken vei peker de?"
+intro: "Oteren bruker værhårene til å undersøke det som skjer nær snuten, også under vann."
+question: "Hva kan oteren bruke værhårene til når vannet er grumsete?"
 image: "/assets/kryp/otter-water.jpg"
 image_width: 1920
 image_height: 1088
@@ -38,5 +38,4 @@ Den svært tette pelsen bidrar til å holde et isolerende lag med luft nær hude
 
 ## Prøv selv
 
-Se på bildet og finn hode og rygglinje. Hvilke deler er synlige, og hvilke er skjult av vann eller utenfor bildekanten?
-
+Beveg en finger forsiktig gjennom vann i en bolle. Kjenn etter med den andre hånden et lite stykke unna. Kan du merke bevegelsen?

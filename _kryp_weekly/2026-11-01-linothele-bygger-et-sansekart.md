@@ -10,7 +10,7 @@ youtube_link_description: "Se hvordan edderkoppen kan oppfatte bevegelser gjenno
 title: "Linothele fallax bygger et sansekart av silke"
 description: "Se hvordan Linothele fallax kan bruke et stort teppe av silketråder til både skjul og varsling."
 intro: "For denne edderkoppen er nettet mer enn en felle. Trådene utvider området der den kan merke små bevegelser."
-question: "Hvilke mørke og lyse mønstre finner du på bakkroppen?"
+question: "Hva skjer når et insekt kommer borti en silketråd?"
 image: "/assets/collection/linothele-fallax-portrait-2026.jpg"
 image_width: 1600
 image_height: 1221
@@ -37,13 +37,12 @@ related_links:
 
 Når et lite dyr berører trådene, går vibrasjonen gjennom nettet. Edderkoppen kan reagere fra skjulet uten først å måtte se hva som beveger seg. Nettet fungerer derfor nesten som et sansekart utenfor kroppen.
 
-## Dette bildet er en observasjon
+## Fra nettet til beina
 
-Nærbildet viser edderkoppen og deler av silkeskjulet i Introvertebrates-samlingen. Det viser ikke hele nettet eller hvordan vibrasjoner beveger seg gjennom det. Forklaringen om nettet bygger på kunnskap om slike edderkopper, ikke på stillbildet alene.
+Edderkoppen har sanseorganer i beina som kan registrere små vibrasjoner. Silketrådene kan dermed gi den informasjon om det som skjer utenfor skjulet.
 
 ## Prøv selv
 
-Finn forkroppen, beina og den mønstrede bakkroppen i bildet. Tenk deg at en silketråd festes til underlaget ved et bein. Hvordan kan en bevegelse i tråden nå fram til edderkoppen?
+Legg en hånd på et bord og be en annen tromme forsiktig med fingrene i den andre enden. Kjenner du det selv om du lukker øynene?
 
 [Les om silketyper og nett hos mygalomorfe edderkopper](https://www.mdpi.com/2813-3323/1/3/10){:target="_blank" rel="noopener noreferrer"}
-

@@ -28,7 +28,7 @@
       imageWidth: 1600,
       imageHeight: 898,
       alt: "Sabrina, a Brachypelma hamorii tarantula with vivid orange knee markings",
-      intro: "This is Sabrina, my Brachypelma hamorii. You can probably guess why they’re called Mexican red knees. But have a look at the shape of those orange patches. That’s where it gets interesting if you compare her with a Brachypelma auratum.",
+      intro: "This is Sabrina, my Brachypelma hamorii. You might know the species as the Mexican red knee.",
       gallery: [
         { file: "sabrina-knee-detail-2026.jpg", alt: "Close portrait of Sabrina showing her eyes and vivid orange knee markings", caption: "Face and knee markings · 2026", width: 1600, height: 1067 },
         { file: "sabrina-habitat.jpg", alt: "Sabrina positioned among wood and dry enclosure planting", caption: "Sabrina in her habitat · 2026", width: 1600, height: 900 },
@@ -58,10 +58,10 @@
       imageWidth: 1600,
       imageHeight: 900,
       alt: "Gunnar, a Ceratogyrus darlingi tarantula, fully visible on pale sandy substrate",
-      intro: "This is Gunnar, my Ceratogyrus darlingi. Yes, that really is a horn on his carapace. Can you see which way it points?",
+      intro: "This is Gunnar, my Ceratogyrus darlingi. He’s a male of the species often called the rear-horned baboon spider.",
       gallery: [
         { file: "darlingi-retreat.jpg", alt: "Ceratogyrus darlingi partly visible within a webbed wooden retreat", caption: "Inside the retreat · 2025", width: 1600, height: 900 },
-        { file: "gunnar-retreat-portrait.jpg", alt: "Gunnar, a Ceratogyrus darlingi, looking out from a silk-lined retreat", caption: "At the retreat entrance", width: 1600, height: 1335 },
+        { file: "gunnar-retreat-portrait.jpg", alt: "Gunnar, my Ceratogyrus darlingi, at his retreat", caption: "At the retreat entrance", width: 1600, height: 1335 },
         { file: "darlingi-terrestrial.jpg", alt: "Ceratogyrus darlingi walking across pale sandy substrate", caption: "Terrestrial enclosure · 2025", width: 1600, height: 900 }
       ],
       video: { id: "WvyBlNpTxQI", title: "Introducing Gunnar, my Ceratogyrus darlingi", note: "A closer introduction to Gunnar and his place in the Introvertebrates collection." }
@@ -78,7 +78,7 @@
       taxonomicStatus: "Accepted species",
       naturalHistory: [
         "Chilobrachys fimbriatus is an accepted Indian tarantula described by Pocock in 1899. The World Spider Catalog places it in Theraphosidae and records a later taxonomic history involving the name Ischnocolus decoratus.",
-        "The dense webbing shown in this resident’s photographs and rehousing video is a direct collection observation. It is presented here as evidence from this individual rather than converted into unsupported universal care rules."
+        "I’ve included my rehousing video and a separate clip of a feeding strike."
       ],
       sources: [
         { label: "World Spider Catalog — Chilobrachys fimbriatus", url: "https://wsc.nmbe.ch/spec-data/43922" },
@@ -87,11 +87,11 @@
       image: "chilobrachys-fimbriatus.jpg",
       imageWidth: 1600,
       imageHeight: 1067,
-      alt: "Chilobrachys fimbriatus emerging from a mossy, silk-lined retreat",
-      intro: "If you look closely, you can see my Chilobrachys fimbriatus peeking out between the plants. Now try following the silk. How far from the entrance can you trace it?",
+      alt: "Front view of my Chilobrachys fimbriatus",
+      intro: "This is my Chilobrachys fimbriatus, a species of tarantula from India. I’ve included both the rehousing and a feeding clip below.",
       gallery: [
-        { file: "fimbriatus-webbing.jpg", alt: "Chilobrachys fimbriatus visible through dense white webbing", caption: "Dense web structure · 2025", width: 1600, height: 1425 },
-        { file: "fimbriatus-retreat.jpg", alt: "Chilobrachys fimbriatus partly concealed among leaves and substrate", caption: "Among leaf litter · 2025", width: 1600, height: 900 }
+        { file: "fimbriatus-webbing.jpg", alt: "Webbing in my Chilobrachys fimbriatus enclosure", caption: "Dense web structure · 2025", width: 1600, height: 1425 },
+        { file: "fimbriatus-retreat.jpg", alt: "The retreat in my Chilobrachys fimbriatus enclosure", caption: "Among leaf litter · 2025", width: 1600, height: 900 }
       ],
       video: { id: "iPIhIsNKUaY", title: "Rehousing my Chilobrachys fimbriatus", note: "A full rehousing video showing the animal, its retreat, and the enclosure work behind the profile." }
     },
@@ -117,7 +117,7 @@
       imageWidth: 1024,
       imageHeight: 758,
       alt: "Close portrait of Chilobrachys sp. Kaeng Krachan showing its eyes, warm brown carapace and legs against silk webbing",
-      intro: "There’s a spider in there somewhere. Have a look at the sheets of silk my Chilobrachys sp. “Kaeng Krachan” has laid down, then watch what happens when something lands on them.",
+      intro: "I keep this tarantula under the name Chilobrachys sp. “Kaeng Krachan”. Kaeng Krachan is a place name. I don’t have a confirmed species identification for this spider.",
       gallery: [
         { file: "kaeng-webbing.jpg", alt: "Chilobrachys sp. Kaeng Krachan standing on a broad sheet of webbing", caption: "On the web sheet · 2026", width: 1600, height: 900 },
         { file: "kaeng-full-body.jpg", alt: "Full-body view of Chilobrachys sp. Kaeng Krachan inside the enclosure", caption: "Full-body view · 2025", width: 1600, height: 900 },
@@ -144,7 +144,7 @@
       imageWidth: 1600,
       imageHeight: 898,
       alt: "Close portrait of Elvira, a Chilobrachys natanicharum tarantula",
-      intro: "This is Elvira, my Chilobrachys natanicharum. You’ll often see the species referred to as the electric blue tarantula. I’ll let you decide on the colour once you’ve seen her legs up close.",
+      intro: "This is Elvira, my Chilobrachys natanicharum. The electric blue tarantula only got its scientific name in 2023.",
       gallery: [
         { file: "elvira-blue-detail.jpg", alt: "Close portrait of Elvira showing violet-blue structural colour on her raised legs", caption: "Electric-blue detail · close view", width: 1600, height: 898 },
         { file: "elvira-retreat.jpg", alt: "Full-body view of Elvira against moss and dark substrate", caption: "Full-body view · 2024", width: 1600, height: 900 },
@@ -164,7 +164,7 @@
       taxonomicStatus: "Accepted species",
       naturalHistory: [
         "Chromatopelma cyaneopubescens is the accepted type species of Chromatopelma and the only currently recognised species in the genus. The World Spider Catalog records its distribution in Venezuela.",
-        "The combination of blue-green legs and a warm carapace is visually prominent in Ruby’s photographs, but colour alone is not used here as an identification key. The accepted name and distribution follow the catalogued taxonomic record."
+        "Ruby is my Chromatopelma cyaneopubescens. The species is native to Venezuela."
       ],
       sources: [
         { label: "World Spider Catalog — Chromatopelma cyaneopubescens", url: "https://www.wsc.nmbe.ch/spec-data/43941" },
@@ -174,7 +174,7 @@
       imageWidth: 1600,
       imageHeight: 900,
       alt: "Frontal portrait of Ruby, a Chromatopelma cyaneopubescens tarantula, between rocks on sandy substrate",
-      intro: "This is Ruby, my Chromatopelma cyaneopubescens. From this angle you get a good look at her legs. Scroll down to the photo of her whole body and you’ll see just how colourful she is.",
+      intro: "Ruby is my Chromatopelma cyaneopubescens. I usually stick to Ruby. It’s considerably quicker to say.",
       gallery: [
         { file: "ruby-profile-2026.jpg", alt: "Full-body portrait of Ruby showing blue legs, a green carapace, and an orange abdomen", caption: "Full-body portrait · 2026", width: 1600, height: 1068 },
         { file: "ruby-feeding.jpg", alt: "Ruby feeding on the enclosure surface with blue legs and an orange abdomen visible", caption: "Feeding response · 2026", width: 1600, height: 900 },
@@ -194,7 +194,7 @@
       taxonomicStatus: "Accepted species",
       naturalHistory: [
         "Grammostola pulchripes is an accepted theraphosid recorded from Brazil, Paraguay, and Argentina. It was originally described in Eurypelma in 1891 and moved into Grammostola soon afterwards.",
-        "The familiar “Chaco golden-knee” name is useful descriptive shorthand, while the scientific profile retains the broader catalogued range. The individual’s strong leg bands are documented through the collection photography and video."
+        "This species is also known as the Chaco golden knee."
       ],
       sources: [
         { label: "World Spider Catalog — Grammostola pulchripes", url: "https://wsc.nmbe.ch/spec-data/44063/Grammostola_pulchripes" },
@@ -204,7 +204,7 @@
       imageWidth: 1600,
       imageHeight: 1445,
       alt: "Dorsal portrait of Runa, a Grammostola pulchripes, showing the carapace, golden leg bands and dense setae",
-      intro: "This is Runa, my Grammostola pulchripes. The golden bands on her legs are hard to miss. If you follow one leg all the way out to the foot, where does the gold stop?",
+      intro: "This is Runa, my Grammostola pulchripes. You may know the species as the Chaco golden knee.",
       gallery: [
         { file: "pulchripes-close.jpg", alt: "Close view of Grammostola pulchripes showing the pale bands on its legs", caption: "Golden-knee detail · 2024", width: 1600, height: 900 },
         { file: "pulchripes-terrestrial.jpg", alt: "Grammostola pulchripes resting on reddish terrestrial substrate", caption: "Terrestrial view · 2024", width: 1600, height: 900 },
@@ -235,7 +235,7 @@
       imageWidth: 1600,
       imageHeight: 1221,
       alt: "Linothele fallax showing an orange carapace, banded abdomen and long legs over a silk-lined retreat",
-      intro: "The first thing you might notice about my Linothele fallax is that orange carapace. For me, what makes this spider so much fun to watch is what happens when something touches the silk.",
+      intro: "My Linothele fallax has its own alarm system. The spider can pick up vibrations travelling through the silk.",
       gallery: [
         { file: "fallax-webbing.jpg", alt: "Linothele fallax standing on dense white curtain webbing", caption: "Curtain webbing · 2025", width: 1600, height: 1221 },
         { file: "fallax-dorsal-detail.jpg", alt: "Dorsal photograph of Linothele fallax showing the orange carapace and striped abdomen", caption: "Dorsal markings", width: 1600, height: 1535 },
@@ -294,7 +294,7 @@
       imageWidth: 1600,
       imageHeight: 898,
       alt: "Bella, a blue and cream Monocentropus balfouri tarantula",
-      intro: "Bella is one of two Monocentropus balfouri I keep. In this photo, you can see how her blue legs and pale carapace stand out against her darker abdomen.",
+      intro: "I have two Monocentropus balfouri. This is Bella. The other one is called Belinda.",
       gallery: [
         { file: "bella-close.jpg", alt: "Close view of Bella showing her pale carapace and blue legs", caption: "Bella up close · 2024", width: 1600, height: 900 },
         { file: "bella-retreat.jpg", alt: "Bella facing outward from a rounded webbed retreat", caption: "At the retreat · 2024", width: 1600, height: 900 },
@@ -314,7 +314,7 @@
       taxonomicStatus: "Accepted species",
       naturalHistory: [
         "Monocentropus balfouri is an accepted theraphosid known from Socotra, Yemen, and is the type species of Monocentropus. A recent integrative revision retained the species in the genus while reorganising related taxa.",
-        "Belinda’s page remains distinct from Bella’s because individual history matters. Her current photographs and enclosure video document a more retreat-oriented presentation, and her eventual Codex summary will describe her record rather than duplicate Bella’s."
+        "I keep separate records for Belinda and Bella, my two Monocentropus balfouri."
       ],
       sources: [
         { label: "World Spider Catalog — Monocentropus balfouri", url: "https://wsc.nmbe.ch/spec-data/44317" },
@@ -324,7 +324,7 @@
       imageWidth: 1600,
       imageHeight: 898,
       alt: "Close portrait of Belinda, a Monocentropus balfouri tarantula, showing blue legs and cream markings among webbed cork",
-      intro: "I keep two Monocentropus balfouri. This is Belinda. Both she and Bella have done quite a bit of redecorating since I put their enclosures together.",
+      intro: "This is Belinda, one of my two Monocentropus balfouri. I filmed the build of her vivarium.",
       video: { id: "ghR2QufL78U", title: "The science behind a vivarium: Belinda’s new setup", note: "A longer build and husbandry video centred on Belinda’s enclosure." }
     },
     "omothymus-violaceopes": {
@@ -341,7 +341,7 @@
       naturalHistory: [
         "Omothymus violaceopes is an accepted theraphosid recorded from Peninsular Malaysia and Singapore. It was originally described under a different generic placement and has appeared in older literature and the hobby as Lampropelma violaceopes.",
         "The current profile follows Omothymus, the combination accepted by the World Spider Catalog. That naming history is worth preserving because older videos, labels, and care discussions may still use the former genus.",
-        "The species is strongly sexually dimorphic at maturity. Females and juveniles retain the familiar violet-blue colour, while mature males become much browner and more slender. Orion is a confirmed male; the violet photographs on this page document his appearance when they were taken, not the adult female form."
+        "The species changes colour with maturity. Mature males are typically more slender and browner than females."
       ],
       sources: [
         { label: "World Spider Catalog — genus Omothymus", url: "https://www.wsc.nmbe.ch/genus/5543" },
@@ -351,7 +351,7 @@
       imageWidth: 1600,
       imageHeight: 900,
       alt: "Orion, an Omothymus violaceopes tarantula, standing vertically on bark",
-      intro: "Orion was my male Omothymus violaceopes. I could have told you his legs were blue or purple, but have a look at the last close-up further down. Can you see the golden hairs as well?",
+      intro: "Orion was my male Omothymus violaceopes. He’s since passed away. I’ve kept his page here along with my photos and video of him.",
       gallery: [
         { file: "violaceopes-arboreal.jpg", alt: "Full-body view of Orion positioned vertically on bark", caption: "Long-legged arboreal posture · 2024", width: 1600, height: 900 },
         { file: "violaceopes-colour.jpg", alt: "Sharp close view of Orion showing his eye cluster and violet colour on the legs", caption: "Eye cluster and violet colour · 2025", width: 1600, height: 900 },
@@ -371,14 +371,14 @@
       taxonomicStatus: "Accepted species",
       naturalHistory: [
         "Psalmopoeus irminia is an accepted theraphosid described in 1994 and recorded from Venezuela, Guyana, and Brazil. The World Spider Catalog retains the species in Psalmopoeus and lists the original description alongside later taxonomic treatments.",
-        "Clara’s profile pairs that verified range with a personal photographic record. Her foliage portrait is evidence of how this individual uses a structured enclosure, not a substitute for field data across the species’ range."
+        "Clara is the Psalmopoeus irminia in my collection."
       ],
       sources: [{ label: "World Spider Catalog — Psalmopoeus irminia", url: "https://wsc.nmbe.ch/spec-data/44467" }],
       image: "clara-psalmopoeus-irminia.jpg",
       imageWidth: 1600,
       imageHeight: 898,
       alt: "Clara, a Psalmopoeus irminia tarantula, peering through green leaves",
-      intro: "Clara is my Psalmopoeus irminia. Look between the leaves and you can see her face peeking out.",
+      intro: "This is Clara, my Psalmopoeus irminia. She’s an arboreal tarantula from northern South America.",
       gallery: [
         { file: "clara-climbing.jpg", alt: "Clara climbing vertically across bark inside the enclosure", caption: "Climbing posture · 2025", width: 1600, height: 900 },
         { file: "clara-webbing.jpg", alt: "Clara standing at the entrance to a broad webbed retreat", caption: "At the webbed retreat · 2025", width: 1600, height: 900 },
@@ -405,8 +405,8 @@
       image: "psyttala-horrida.jpg",
       imageWidth: 1600,
       imageHeight: 900,
-      alt: "Adult Psyttala horrida assassin bug moving across the enclosure floor",
-      intro: "These are my Psyttala horrida, a species of assassin bug. If I’d shown you the little wingless nymph and the adult separately, would you have guessed they were the same species?",
+      alt: "An adult Psyttala horrida from my colony",
+      intro: "I’ve kept a colony of Psyttala horrida for several years. These assassin bugs are among the insects I keep alongside my spiders.",
       gallery: [
         { file: "psyttala-nymph.jpg", alt: "Orange and black Psyttala horrida nymph showing its wingless body", caption: "Nymph colour and wingless body · 2025", width: 1600, height: 900 },
         { file: "psyttala-on-bark-2026.jpg", alt: "Side view of Psyttala horrida with orange legs gripping vertical bark", caption: "Climbing bark", width: 1080, height: 1080 },
@@ -434,7 +434,7 @@
       imageWidth: 1600,
       imageHeight: 898,
       alt: "Two adult Pachnoda marginata sun beetles on a branch",
-      intro: "I keep a colony of these sun beetles, Pachnoda marginata. See the dark patches on the wing cases? Have a look at the beetles together further down. Can you find two with exactly the same markings?",
+      intro: "These are my sun beetles, Pachnoda marginata. I keep a colony, so I get to follow the whole life cycle.",
       gallery: [
         { file: "pachnoda-group.jpg", alt: "Several Pachnoda marginata beetles climbing together on dark wood", caption: "Colony group · 2024", width: 1600, height: 900 },
         { file: "pachnoda-close.jpg", alt: "Close frontal view of a Pachnoda marginata beetle on wood", caption: "Head and pronotum detail · 2024", width: 1600, height: 900 },
@@ -463,8 +463,8 @@
       image: "siuzi-theraphosa-apophysis.jpg",
       imageWidth: 1600,
       imageHeight: 898,
-      alt: "Siuzi, a Theraphosa apophysis tarantula, moving among grass and cork in her enclosure",
-      intro: "This is Siuzi, my Theraphosa apophysis. Here she’s walking among cork and grass in her enclosure. In the video below, follow one leg and see where she places it.",
+      alt: "Siuzi, my Theraphosa apophysis, in her enclosure",
+      intro: "This is Siuzi, my Theraphosa apophysis. I’ve filmed her walking and carrying soil out of her burrow.",
       gallery: [
         { src: "../assets/learn/behaviour/siuzi-carrying-soil.webp", alt: "Siuzi holding a clump of soil between her mouthparts at the entrance to her burrow", caption: "Carrying soil out of her burrow · Video still", width: 404, height: 303 },
         { file: "siuzi-face.jpg", alt: "Extreme close view of Siuzi’s face and mouthparts", caption: "Face detail · 2025", width: 1600, height: 900 },
@@ -482,28 +482,28 @@
       inCare: "I’ve given Sabrina deep substrate, a retreat and access to water. I keep the surface dry and record her <a href=\"#codex-record\">feeds and moults in the Codex</a>."
     },
     "ceratogyrus-darlingi": {
-      lifestyle: "A terrestrial southern African tarantula that uses a silk-lined retreat and can reshape the ground around it. The profile photographs show this resident using both shelter and open substrate.",
+      lifestyle: "A terrestrial southern African tarantula that uses a silk-lined retreat and can reshape the ground around it.",
       standout: "Ceratogyrus is known for the horn-like structure on the carapace. It is an unusual feature among tarantulas and a useful starting point for comparing African theraphosids.",
       inCare: "I’ve given Gunnar enough substrate to dig in and a retreat he can disappear into. I can watch the entrance without having to lift anything."
     },
     "chilobrachys-fimbriatus": {
       lifestyle: "An Indian, retreat-oriented tarantula that spends much of its time in a burrow or behind dense silk. Its webbing can join substrate, leaves, and enclosure furniture into one structure.",
-      standout: "The web is part of the animal's living space, not decoration. Watching how entrances and silk routes change can reveal more than a brief open view of the spider.",
+      standout: "Silk laid around the entrance can carry vibrations back to the spider.",
       inCare: "I’ve given my <i>Chilobrachys fimbriatus</i> plenty of substrate to dig in and places to attach the silk. I try to leave the webbing intact."
     },
     "chilobrachys-kaeng-krachan": {
-      lifestyle: "This is a hobby locality form rather than a formally described species. The resident is strongly retreat-oriented and has built a broad web sheet around its doorway in the collection.",
-      standout: "The uncertainty is scientifically important: an attractive hobby name is not the same as a published species description. The page therefore separates verified genus information from observations of this individual.",
-      inCare: "In the paludarium I set up for this spider, you can follow the sheet of silk right up to the entrance of the retreat."
+      lifestyle: "I use the name Chilobrachys sp. “Kaeng Krachan” for this tarantula. The species identification is still uncertain.",
+      standout: "A locality name helps keep track of which spider people are referring to. It doesn’t settle which species it belongs to.",
+      inCare: "I set up a paludarium for this spider and filmed a feeding strike in slow motion."
     },
     "elvira-chilobrachys-natanicharum": {
-      lifestyle: "A recently described Thai tarantula associated with retreat-based life. Elvira is most often photographed at the boundary between darkness, silk, and the entrance to her shelter.",
+      lifestyle: "A burrowing tarantula described from Thailand in 2023.",
       standout: "Electric-blue colour is central to the original description. The authors discuss structural colour in tarantulas, while formal identification rests on the species diagnosis rather than colour alone.",
       inCare: "Elvira has a deep retreat and plenty of places to attach her silk. I’ve written more about <a href=\"../spider-behaviour.html#burrowing\">how spiders modify their retreats</a> in the behaviour guide."
     },
     "ruby-chromatopelma-cyaneopubescens": {
       lifestyle: "A terrestrial Venezuelan tarantula notable for laying extensive silk across the surface around its shelter. The species comes from a comparatively dry, exposed landscape.",
-      standout: "Blue legs, a green-blue carapace and an orange abdomen create one of the collection’s strongest colour combinations. Ruby’s photographs also show the surface webbing.",
+      standout: "The greenbottle blue is known for its blue legs, greenish carapace and orange abdomen.",
       inCare: "I keep Ruby’s enclosure well ventilated, with a dry upper layer, a retreat and water."
     },
     "grammostola-pulchripes": {
@@ -518,18 +518,18 @@
     },
     "sonja-mauremys-reevesii": {
       lifestyle: "Reeves's turtle is a freshwater turtle from East Asia. It moves between water and a dry basking area, so swimming, thermoregulation, and access to ultraviolet light all shape daily life.",
-      standout: "The three raised keels on the shell are especially noticeable in younger animals. Facial markings and shell texture make Sonja easy to recognise across her photographs.",
+      standout: "The three raised keels on the shell are especially noticeable in younger animals.",
       inCare: "I keep track of Sonja’s growth and what she eats. She has somewhere to climb all the way out of the water to bask, with heat and UVB lighting."
     },
     "bella-monocentropus-balfouri": {
       lifestyle: "A terrestrial, burrow- and web-associated tarantula from the island of Socotra. Silk can connect the retreat, substrate, and nearby structures into a broad working area.",
-      standout: "Blue legs, a pale carapace, and a darker abdomen give the species a distinctive high-contrast appearance. You can see how the colours look in different light in the photos of Bella and Belinda.",
-      inCare: "I’ve given Bella deep substrate and plenty of places to attach her silk. She’s done the decorating herself."
+      standout: "Blue legs, a pale carapace, and a darker abdomen give the species a distinctive high-contrast appearance.",
+      inCare: "I’ve given Bella deep substrate and plenty of places to attach her silk."
     },
     "belinda-monocentropus-balfouri": {
       lifestyle: "A terrestrial, burrow- and web-associated tarantula from the island of Socotra. Silk can connect the retreat, substrate, and nearby structures into a broad working area.",
       standout: "The blue-and-cream colour pattern is shared at species level, but posture, web placement, feeding, and molt history remain individual. That is why Belinda has her own page.",
-      inCare: "I left Belinda plenty of room around the cork to attach her silk. You can see what she’s done with it in the photo."
+      inCare: "I filmed the <a href=\"#watch-ghR2QufL78U\">vivarium build for Belinda</a>."
     },
     "omothymus-violaceopes": {
       lifestyle: "An arboreal Southeast Asian tarantula associated with elevated retreats in trees. A vertical profile, cover, and access routes matter more than open floor area alone.",
@@ -537,8 +537,8 @@
       inCare: "Orion had a piece of upright cork and a place to hide above the ground. I could watch him from outside without disturbing his retreat."
     },
     "clara-psalmopoeus-irminia": {
-      lifestyle: "A northern South American tarantula in the arboreal genus Psalmopoeus. Clara’s photographs document her use of vertical bark and foliage in this collection.",
-      standout: "Orange markings contrast with the dark body. Clara’s photographs show the leg and abdominal pattern among bark and foliage.",
+      lifestyle: "An arboreal tarantula from northern South America.",
+      standout: "The Venezuelan suntiger gets its common name from its orange markings.",
       inCare: "Clara has plenty of room to climb. The leaves give her somewhere to hide as well."
     },
     "psyttala-horrida": {
@@ -549,11 +549,11 @@
     "pachnoda-marginata": {
       lifestyle: "A flower chafer whose adult and larval lives use very different resources. Adults visit fruit and flowers, while the grubs develop within rich, decomposing organic material.",
       standout: "The patterned wing covers are the obvious feature, but the complete life cycle—from buried grub to active adult—makes a colony especially useful for observation.",
-      inCare: "I keep track of the colony as a whole, from the larvae down in the substrate to the adult beetles you can see here."
+      inCare: "I keep track of the colony as a whole, from the larvae down in the substrate to the adult beetles."
     },
     "siuzi-theraphosa-apophysis": {
       lifestyle: "A very large terrestrial tarantula from northern South America that uses ground shelter and excavated retreats. Its scale makes secure footing and deep substrate especially important.",
-      standout: "Siuzi’s close portraits show the dense setae, eye cluster and mouthparts at a scale that wider photographs can hide. Explore the <a href=\"../spider-anatomy.html#front-end\">eyes, fangs and pedipalps</a> in the anatomy guide. These are visible features of the pictured animal.",
+      standout: "The <a href=\"../spider-anatomy.html#front-end\">eyes, fangs and pedipalps</a> are all on the front body section, the prosoma.",
       inCare: "I’ve given Siuzi deep substrate to dig in and a retreat. I’ve also documented <a href=\"#watch-f3f4iNm1e7k\">what happened when I found mould on Siuzi</a> on the channel."
     }
   };
@@ -571,7 +571,7 @@
       shelter: "Gallon’s field notes place C. darlingi in lightly wooded grassland and open clearings, with ground burrows associated with rocks, boulders and logs. One retreat beneath a boulder was silk-lined. The backward-inclined horn is distinctive, but these observations do not establish its function.",
       feeding: "General spider biology provides the feeding context: prey movement produces mechanical cues, and capture involves the chelicerae, venom and external digestion. Detailed field diet data for C. darlingi are limited; Gunnar’s prey choices and responses belong to his individual record.",
       defence: "African theraphosids do not have the New World urticating-hair defence. Escape into the retreat, speed, and a defensive posture are more relevant responses, all of which make observation from outside a secure enclosure the appropriate way to study the animal.",
-      inference: "A deep, compactable substrate and an anchored starter retreat let the resident construct rather than merely occupy a hide. The collection photographs can document how the entrance changes without repeatedly opening the structure."
+      inference: "A deep, compactable substrate and an anchored starter retreat let the resident construct rather than merely occupy a hide."
     },
     "chilobrachys-fimbriatus": {
       taxonomy: "Chilobrachys fimbriatus is an accepted Indian theraphosid described by Pocock in 1899. The World Spider Catalog records the accepted name and its taxonomic history. The broader ecological comparison here comes from a recent review of the genus, rather than a field study of this individual.",
@@ -582,14 +582,14 @@
     },
     "chilobrachys-kaeng-krachan": {
       taxonomy: "Chilobrachys sp. ‘Kaeng Krachan’ is an informal hobby designation, not a formally described species. The label suggests an association with western Thailand, but no published diagnosis currently links this animal securely to a named species, so exact range and conservation claims would be misleading.",
-      shelter: "The safest biological comparison is with the genus Chilobrachys, whose members commonly use silk-lined burrows or tree cavities and extend silk around the entrance. This resident's broad web sheet and doorway are direct collection observations, not proof that every animal sold under the same label behaves identically.",
-      feeding: "The individual waits at the webbed entrance and responds to vibrations reaching the silk. That makes the doorway both shelter and hunting position. Until the identity is resolved, feeding ecology should be described at genus level and through clearly labelled observations of this resident.",
+      shelter: "Other members of the genus Chilobrachys use silk-lined burrows or tree cavities. Until I have a species identification, I’m keeping the comparison at genus level.",
+      feeding: "Silk can carry vibrations made by prey. I filmed this individual catching a dubia roach.",
       defence: "Like other Asian Chilobrachys, the animal has no urticating-hair defence. Concealment, speed, and defensive posturing make hands-off observation essential, while the silk provides an early-warning system around the retreat.",
       inference: "The honest care approach is to provide depth, cover, anchor points, ventilation, and a moisture gradient, then document what the animal builds. The unresolved name is a reason for more caution, not for filling the gap with confident hobby lore."
     },
     "elvira-chilobrachys-natanicharum": {
       taxonomy: "Chilobrachys natanicharum was formally described from Thailand in 2023 after being known in the trade as an electric-blue form. The original ZooKeys paper provides the diagnosis, locality data, and taxonomic baseline that the hobby name previously lacked.",
-      shelter: "The type series came from mangrove habitat and the authors also discuss Chilobrachys using terrestrial burrows and cavities in trees. Elvira's life at the boundary between a dark retreat, silk, and the entrance is consistent with a spider built around concealment rather than constant display.",
+      shelter: "The type series came from mangrove habitat in Thailand. The authors also discuss the use of ground burrows and tree cavities by members of this genus.",
       feeding: "The feeding comparison is an inference from Chilobrachys biology: a retreat-based ambush predator taking invertebrates near its shelter. Published species-specific diet records remain sparse. Elvira’s strikes and feeding outcomes are documented separately in the Codex.",
       defence: "The original description discusses structural explanations for tarantula blue colour, drawing on earlier research; it does not directly measure Elvira’s microscopic structures. This Asian lineage lacks the urticating hairs found in many American tarantulas. Cover and a secure retreat remain central to observing her with little disturbance.",
       inference: "A secure retreat spanning substrate and vertical structure, with abundant silk anchors and good airflow, lets the animal choose how terrestrial or elevated its shelter becomes. The enclosure should make that choice possible without forcing visibility."
@@ -597,7 +597,7 @@
     "ruby-chromatopelma-cyaneopubescens": {
       taxonomy: "Chromatopelma cyaneopubescens is a Venezuelan endemic and the only accepted species in its genus. Recent work using verified observations has expanded the known distribution beyond the best-known Paraguaná records while emphasizing how much of the published biology still comes from captivity.",
       shelter: "Verified occurrence records associate the species with dry scrub and several other Venezuelan habitats, extending the picture beyond Paraguaná. Published accounts describe silk retreats around low vegetation and ground-level shelter. Ruby’s extensive surface web is a direct collection observation. Learn how <a href=\"../spider-anatomy.html#silk\">spinnerets and silk glands</a> produce and place silk.",
-      feeding: "Ruby hunts from that silk-rich working area. Passing arthropods can be detected before contact, followed by a rapid strike and retreat with the prey. Her feeding videos document a particularly bold individual response; they are not a species-wide feeding schedule.",
+      feeding: "Ruby hunts from that silk-rich working area. Passing arthropods can be detected before contact, followed by a rapid strike and retreat with the prey. I’ve collected some of Ruby’s feeding clips on this page.",
       defence: "Bright blue-green legs and the warm orange abdomen are visual signals to us, not evidence that the spider is inviting contact. The animal can retreat rapidly and carries urticating abdominal hairs, so enclosure access should keep hands and faces away from both spider and loose substrate.",
       inference: "Strong ventilation, a dry upper surface, access to water, a starter refuge, and many web anchors fit the published habitat associations without trying to recreate a desert as a uniformly dry box. Ruby's web placement shows whether the structure is working."
     },
@@ -627,7 +627,7 @@
       shelter: "The integrative revision places M. balfouri in rocky montane grassland with scattered shrubs and small trees. Photographs show a ground burrow with extensive silk inside and around its entrance. Silk extends the sheltered area around the burrow and connects it to nearby surfaces.",
       feeding: "As general spider biology, movement supplies cues for prey capture, followed by venom use and external digestion. The webbed burrow provides the setting for observing this resident’s feeding. Wild social feeding remains outside the evidence cited here. Explore the distinction between <a href=\"../spider-behaviour.html#social\">social cooperation and communal tolerance</a>.",
       defence: "There are no urticating hairs. Concealment, speed, and defensive posturing are more relevant, while the contrasting blue-and-cream colour is most obvious only when the animal leaves cover.",
-      inference: "I let Belinda build around the cork. I can see where the silk ends without disturbing what’s underneath it."
+      inference: "I included cork in Belinda’s vivarium to give her cover and somewhere to attach silk."
     },
     "omothymus-violaceopes": {
       taxonomy: "Omothymus violaceopes is the accepted name for the Singapore blue tarantula, recorded from Singapore and Malaysia. Older hobby and scientific sources may place it in Lampropelma, so using the current combination avoids quietly mixing names.",
@@ -638,7 +638,7 @@
     },
     "clara-psalmopoeus-irminia": {
       taxonomy: "Psalmopoeus irminia is an accepted theraphosid recorded by the World Spider Catalog from Venezuela, Guyana and Brazil. Research on the genus describes Psalmopoeus as an arboreal lineage, providing the broader context for Clara’s use of vertical cover.",
-      shelter: "Clara’s photographs and collection record show vertical structure, foliage and a concealed retreat. Research on Psalmopoeus provides an arboreal comparison at genus level. Her use of bark, cover and silk is followed as an individual observation.",
+      shelter: "Arboreal <i>Psalmopoeus</i> use sheltered spaces above ground. In the enclosure, I’ve provided Clara with cover and room to climb.",
       feeding: "General spider biology explains how movement on a surface or silk can supply prey cues. Applying that to Clara’s concealed vertical routes is a keeper interpretation, not a species-specific field diet study. Her feeding responses and outcomes remain part of her individual record.",
       defence: "Psalmopoeus does not have urticating hairs. Speed, concealment, and a defensive posture when cornered make opening the enclosure the highest-risk moment, not the animal sitting quietly inside its retreat.",
       inference: "Vertical structure should connect all the way to the substrate, with a narrow retreat, foliage, water, and good airflow. That gives Clara several concealed routes and reduces the need to cross exposed glass during routine activity."
@@ -793,136 +793,136 @@
 
   const collectionStories = {
     "sabrina-brachypelma-hamorii": {
-      "heading": "One knee at a time.",
+      "heading": "Sabrina and the other red knees.",
       "paragraphs": [
-        "I photographed Sabrina at the entrance to her retreat in 2024. In the close-up from 2026 you can pick out individual hairs in those orange patches on her knees.",
-        "Now try following one knee as <a href=\"#observation-video\">Sabrina walks between the pieces of bark</a>. You’d think it would be fairly easy to keep track of one bright orange knee. Well, she does have eight of them."
+        "One of the other tarantulas I used to keep was a <a href=\"./brachypelma-auratum.html\"><i>Brachypelma auratum</i></a>. Both species have red in their common names. One is the Mexican flame knee and the other is the Mexican red knee.",
+        "Sabrina is the red knee. I’ve included <a href=\"#watch-IXY2w7nUmoA\">her introduction to the channel</a> and <a href=\"#observation-video\">a short clip of her walking</a>."
       ]
     },
     "ceratogyrus-darlingi": {
-      "heading": "Where’s Gunnar?",
+      "heading": "A tarantula with a horn.",
       "paragraphs": [
-        "Photographing the horn on Gunnar’s carapace sounds easy enough. It’s a bit trickier when all you can see is the front end of a tarantula sticking out of a hole.",
-        "I did manage to photograph him out on the sand as well. Compare that with the shot looking into his retreat. How much of Gunnar can you actually make out in there?"
+        "I introduced Gunnar in <a href=\"#watch-WvyBlNpTxQI\">a video about <i>Ceratogyrus darlingi</i></a>.",
+        "The horn that gives this species its common name is part of the carapace. It points backwards."
       ]
     },
     "chilobrachys-fimbriatus": {
-      "heading": "Blink and you’ll miss it.",
+      "heading": "Two very different videos.",
       "paragraphs": [
         "I filmed the whole process of <a href=\"#watch-iPIhIsNKUaY\">rehousing my <i>Chilobrachys fimbriatus</i></a>. I also filmed a feeding strike. One of those videos is considerably shorter than the other.",
-        "You can see <a href=\"#watch-ZLVfP3GRFzE\">the same strike twice</a>, first at normal speed and then in slow motion. If you missed the spider altogether the first time around, have a look at the webbing in the photos below."
+        "I’ve included <a href=\"#watch-ZLVfP3GRFzE\">the strike at normal speed and in slow motion</a> in the same Short."
       ]
     },
     "chilobrachys-kaeng-krachan": {
-      "heading": "A few alterations.",
+      "heading": "From the build to feeding time.",
       "paragraphs": [
-        "You can spend quite a bit of time putting together a paludarium. Then you add a <i>Chilobrachys</i> sp. “Kaeng Krachan” and watch it cover the place in silk.",
-        "I photographed the paludarium in 2025. In the 2026 photo you can see the spider on a sheet of webbing. And if you’re wondering what happens to a dubia roach on there, <a href=\"#watch-HsXclIsdbiE\">I filmed the catch and the meal that followed</a>."
+        "I filmed <a href=\"#watch--axko1BGf0s\">the build of the jungle paludarium</a> for my <i>Chilobrachys</i> sp. “Kaeng Krachan”.",
+        "I also filmed <a href=\"#watch-HsXclIsdbiE\">this spider catching a dubia roach</a>. Catching it is one thing. How do you eat an insect when you can only take in liquid food?"
       ]
     },
     "elvira-chilobrachys-natanicharum": {
-      "heading": "Blue or purple?",
+      "heading": "Why blue?",
       "paragraphs": [
-        "I could quite easily have filled this page with close-ups of Elvira’s legs. You can probably see why. I’ve included a photo of her whole body as well, so you can see just how little of her is actually that colour.",
-        "There’s something else I’ve photographed in her enclosure that I find just as fascinating. Have a look at <a href=\"../spider-anatomy.html#silk\">the amount of silk she’s put down around her retreat</a>."
+        "I’ve made a <a href=\"#watch-V_QQOjU2T28\">video about Elvira’s species</a>. I’ve also written about two blue tarantulas I keep, Elvira and <a href=\"./ruby-chromatopelma-cyaneopubescens.html\">Ruby</a>.",
+        "What I find interesting is that there’s more than one way for a tarantula to <a href=\"../spider-facts.html#blue-tarantulas\">produce that blue</a>."
       ]
     },
     "ruby-chromatopelma-cyaneopubescens": {
       "heading": "After the catch.",
       "paragraphs": [
-        "I’ve put together <a href=\"#watch-SYVBvfz9fh8\">a video of Ruby’s feeding strikes</a>. It would be very easy to turn off the camera once she’s caught her prey. You’d miss the little dance that follows.",
-        "In <a href=\"#observation-video\">this clip</a> she’s already got hold of her meal. As she turns on the silk, try following her front legs. I’ve put the same clip in the anatomy guide so you can <a href=\"../spider-anatomy.html#ruby-in-motion\">slow it down</a> as well."
+        "I’ve put together <a href=\"#watch-SYVBvfz9fh8\">a collection of Ruby’s feeding strikes</a>. I also left the camera running after she’d caught her prey.",
+        "I’ve included <a href=\"#observation-video\">that clip here</a>. There’s a <a href=\"../spider-anatomy.html#ruby-in-motion\">half-speed option in the anatomy guide</a> as well."
       ]
     },
     "grammostola-pulchripes": {
-      "heading": "Beyond the gold.",
+      "heading": "Meet the Chaco golden knee.",
       "paragraphs": [
-        "I took these three photos of Runa in 2024. Even in the widest shot, when you can see the cork and the plants around her, those golden bands are quite easy to pick out.",
-        "What I like about the view from above is all the detail you get on her carapace. Enlarge <a class=\"profile-photo-link\" href=\"../assets/collection/runa-dorsal-portrait-2026.jpg\">the photo at the top</a> and follow the fine hairs out from the middle. Can you see the pattern they make?"
+        "I made <a href=\"#watch-Uveo9KLDKro\">a video about Runa’s species</a>. I also keep a <a href=\"./sabrina-brachypelma-hamorii.html\">Mexican red knee</a> and a <a href=\"./acanthoscurria-geniculata.html\">Brazilian white knee</a>. There’s quite a selection of knees in this hobby.",
+        "In my anatomy guide I use a <a href=\"../spider-anatomy.html#fangs\">close-up of the fangs of a <i>Grammostola pulchripes</i></a>. The fang is just one part of each of the two mouthparts called chelicerae."
       ]
     },
     "linothele-fallax": {
-      "heading": "A rather lively arrival.",
+      "heading": "A web that doubles as an alarm.",
       "paragraphs": [
-        "My <i>Linothele fallax</i> gave me a pulse of 200 almost as soon as I unboxed it. I have to say, it’s a lot easier to appreciate just how fast this spider is when I can play the footage back in slow motion.",
-        "In the photos from 2025 you can see the web stretching out from the retreat. Now <a href=\"#watch-93NbTdoMkYI\">watch what happens when a roach touches it</a>. That’s the alarm system at work."
+        "I’ve filmed my <i>Linothele fallax</i> catching a roach. I called the Short <a href=\"#watch-93NbTdoMkYI\">“This Spider’s Web Is an Alarm System”</a>.",
+        "A roach can set the silk vibrating before it gets anywhere near the spider. I’ve included the feeding strike in slow motion as well."
       ]
     },
     "sonja-mauremys-reevesii": {
       "heading": "Sonja gets company.",
       "paragraphs": [
-        "I’ve filmed <a href=\"#watch-lEVuJhaAlNY\">Sonja’s new home</a> and, a little later, <a href=\"#watch-2UgmTqdbPwI\">what happened when I introduced her to her new tankmates</a>. Yes, there are fish on Introvertebrates as well.",
-        "In the close-up you can follow the stripes around her head. Further back you’ll find three ridges running along her shell. The shell is part of her skeleton, which makes it quite an interesting comparison with <a href=\"../spider-anatomy.html#molting\">what a spider leaves behind when it moults</a>."
+        "I filmed <a href=\"#watch-lEVuJhaAlNY\">Sonja’s new home</a> and, a little later, <a href=\"#watch-2UgmTqdbPwI\">her introduction to her new tankmates</a>. Yes, there are fish on Introvertebrates as well.",
+        "Sonja’s shell is part of her skeleton. A spider, on the other hand, <a href=\"../spider-anatomy.html#molting\">sheds its outer skeleton</a> as it grows."
       ]
     },
     "bella-monocentropus-balfouri": {
-      "heading": "Finding Bella.",
+      "heading": "Bella and Belinda.",
       "paragraphs": [
-        "In 2024 I photographed Bella up close, at the entrance to her retreat and out on the webbing. If I’d only shown you the close-up, you’d have missed quite a bit of her handiwork.",
-        "Start at the edge of the web and see if you can follow it back to her retreat. Then have a look at what <a href=\"./belinda-monocentropus-balfouri.html#collection-record\">Belinda, my other <i>Monocentropus balfouri</i></a>, has done with a piece of cork."
+        "I’ve given <a href=\"#watch-fjac-dh_wAQ\">Bella</a> and <a href=\"./belinda-monocentropus-balfouri.html#collection-record\">Belinda</a> their own pages because I keep separate records for each of them.",
+        "Both are <i>Monocentropus balfouri</i>. I keep them separately, even though this species often comes up in discussions about <a href=\"../spider-behaviour.html#social\">communal setups</a>."
       ]
     },
     "belinda-monocentropus-balfouri": {
-      "heading": "Before the silk.",
+      "heading": "Building Belinda’s vivarium.",
       "paragraphs": [
-        "One of the advantages of filming a vivarium build is that I can go back and see what the enclosure looked like before the spider moved in. That comes in quite handy with a <i>Monocentropus balfouri</i>.",
-        "Pick out a piece of cork in <a href=\"#watch-ghR2QufL78U\">the video of me putting Belinda’s home together</a>. Then have another look at the photo of her. How much of the cork can you still see through the silk?"
+        "I filmed <a href=\"#watch-ghR2QufL78U\">the build of Belinda’s vivarium</a>. In the video I go through the choices I made when putting it together.",
+        "If the species name sounds familiar, <a href=\"./bella-monocentropus-balfouri.html#collection-record\">Bella</a> is my other <i>Monocentropus balfouri</i>."
       ]
     },
     "omothymus-violaceopes": {
       "heading": "Remembering Orion.",
       "paragraphs": [
-        "Orion has since passed away. I’m glad I got these photos of him. In the one from 2024 you can see just how much space he took up with those long legs stretched out on the bark. In 2025 I got close enough to photograph his eyes.",
-        "For a spider I’d probably have described as blue, there’s an awful lot of gold in that last close-up. If you find the colours as fascinating as I do, have a look at <a href=\"./phormingochilus-hatihati.html#collection-record\">my male <i>Phormingochilus hatihati</i> before and after his final moult</a> as well."
+        "I’ve kept <a href=\"#watch-UPEjF670oIA\">my video about <i>Omothymus violaceopes</i></a> here along with the photos I took of Orion in 2024 and 2025.",
+        "Orion was one of the arboreal tarantulas I used to keep. So was <a href=\"./phormingochilus-hatihati.html#collection-record\">my male <i>Phormingochilus hatihati</i></a>, who I photographed before and after his final moult."
       ]
     },
     "clara-psalmopoeus-irminia": {
-      "heading": "Face to face.",
+      "heading": "Clara in the anatomy guide.",
       "paragraphs": [
-        "In the photo from 2024 Clara is tucked away in her retreat. A lot of leg fits in there. You get a much better idea of just how much in the photo I took of her climbing in 2025.",
-        "My close-up of her eyes ended up in <a href=\"../spider-anatomy.html#eyes\">the anatomy guide</a>. Even with the photo enlarged, I think you’ll find it a bit of a challenge to count all eight among those hairs."
+        "I used one of my photos of Clara in the section on <a href=\"../spider-anatomy.html#eyes\">spider eyes</a>. A tarantula and a jumping spider both have eight eyes, but their arrangement is quite different.",
+        "I’ve also made <a href=\"#watch-F8HVJVy4PdE\">a video about Clara</a> and the species she belongs to."
       ]
     },
     "psyttala-horrida": {
-      "heading": "Room for one more.",
+      "heading": "Even assassins can share.",
       "paragraphs": [
-        "I’ve kept this colony of <i>Psyttala horrida</i> for several years. When you <a href=\"#watch-VLf5ceSdyA4\">watch them feeding together</a>, keep an eye on the roach. There’s a tiny nymph in there helping itself as well.",
-        "That roach is absolutely massive compared to the little one. I’ve included a close-up of a nymph below so you can see what you’re looking for. Apparently even assassins can share."
+        "I’ve kept this colony of <i>Psyttala horrida</i> for several years. I filmed <a href=\"#watch-VLf5ceSdyA4\">a nymph feeding on the same roach as the others</a>.",
+        "That’s how a Short about a group of assassin bugs ended up with the title “Even Assassins Can Share”."
       ]
     },
     "pachnoda-marginata": {
-      "heading": "Down at beetle level.",
+      "heading": "From grub to beetle.",
       "paragraphs": [
-        "If I point the camera down into the enclosure I get a lovely shot of the backs of my sun beetles. It doesn’t tell you much about what’s going on at the other end, though.",
-        "Have a look at the photo taken head-on. Then <a href=\"#observation-video\">watch the beetle on the branch</a>. How much are the antennae moving compared with the front legs?"
+        "I made <a href=\"#watch-o7Ja1Ro3jDo\">a video about the life cycle of my sun beetles</a>. The larvae live down in the substrate. The adults spend much more time above ground.",
+        "I’ve also included <a href=\"#observation-video\">a short clip of an adult</a> on this page."
       ]
     },
     "siuzi-theraphosa-apophysis": {
       "heading": "A bit of landscaping.",
       "paragraphs": [
-        "In one of the photos below you can see Siuzi with a rather large roach. In the first one she’s got hold of something else entirely. Can you tell what it is?",
-        "I filmed Siuzi <a href=\"../spider-behaviour.html#burrowing\">carrying soil out of her burrow</a>. Apparently there’s always room for a few improvements once I’ve finished setting up an enclosure. You can also <a href=\"#observation-video\">watch her make her way over the bark</a>."
+        "I filmed Siuzi <a href=\"#watch-hlUmMUpgghw\">carrying soil out of her burrow</a>. Apparently there’s always room for a few improvements once I’ve finished setting up an enclosure.",
+        "I included that clip in the <a href=\"../spider-behaviour.html#burrowing\">burrowing section of my behaviour guide</a>. I’ve also filmed <a href=\"#observation-video\">Siuzi walking</a>."
       ]
     },
     "morgana-ephebopus-murinus": {
       "heading": "Meeting Morgana.",
       "paragraphs": [
-        "I introduced Morgana, <a href=\"./helle-idiothele-mira.html#collection-record\">Helle</a> and my <a href=\"./lasiodora-klugi.html#collection-record\"><i>Lasiodora klugi</i></a> in <a href=\"#watch-QEOpwJFTqX0\">the same video</a>. That’s where you’ll get to see Morgana herself.",
-        "The <i>Ephebopus murinus</i> in the photo at the top of this page is another individual. I’ve included it because it gives you such a good look at those pale markings. A skeleton tarantula is quite an appropriate name, don’t you think?"
+        "I introduced Morgana, <a href=\"./helle-idiothele-mira.html#collection-record\">Helle</a> and my <a href=\"./lasiodora-klugi.html#collection-record\"><i>Lasiodora klugi</i></a> in <a href=\"#watch-QEOpwJFTqX0\">the same video</a>.",
+        "The <i>Ephebopus murinus</i> in the photo at the top of this page is another individual. The one in the video is Morgana."
       ]
     },
     "helle-idiothele-mira": {
-      "heading": "Mind the gap.",
+      "heading": "Helle’s front door.",
       "paragraphs": [
-        "Of the three tarantulas I introduced in <a href=\"#watch-QEOpwJFTqX0\">this video</a>, Helle is the one with a front door. And a rather well camouflaged one at that.",
-        "In <a href=\"#watch-OSbbMSWjZMU\">the clip of her opening it</a>, look for the tips of her legs just underneath the lid. I used this close-up in my article about <a href=\"../research/mauritian-tidal-trapdoor-spider/\">a very different trapdoor spider on Mauritius</a> as well."
+        "Of the three tarantulas I introduced in <a href=\"#watch-QEOpwJFTqX0\">this video</a>, Helle is the one with a front door.",
+        "I filmed <a href=\"#watch-OSbbMSWjZMU\">Helle opening her trapdoor</a>. I also included her in my article about <a href=\"../research/mauritian-tidal-trapdoor-spider/\">a different trapdoor spider found on Mauritius</a>."
       ]
     },
     "lasiodora-klugi": {
-      "heading": "Then and now.",
+      "heading": "Two spiders, one species.",
       "paragraphs": [
-        "I’ve kept <i>Lasiodora klugi</i> before. If you scroll between the two photos you might think I’ve managed to document quite a growth spurt. There are actually two different spiders on this page.",
-        "The one at the top is the youngster I <a href=\"#watch-QEOpwJFTqX0\">introduced along with Morgana and Helle</a>. The adult below is one I used to keep. I picked that photo for <a href=\"../research/blue-tarantulas-may-be-easier-to-tell-apart-by-color-than-by-body-shape/\">my article on tarantula colour</a> because you can see those reddish hairs so well."
+        "The youngster I <a href=\"#watch-QEOpwJFTqX0\">introduced along with Morgana and Helle</a> is the <i>Lasiodora klugi</i> I keep now.",
+        "The adult is one I used to keep. I used that photograph in <a href=\"../research/blue-tarantulas-may-be-easier-to-tell-apart-by-color-than-by-body-shape/\">my article on how researchers compared tarantula colours</a>."
       ]
     }
   };
@@ -961,8 +961,8 @@
     "imageWidth": 1445,
     "imageHeight": 1088,
     "alt": "Ephebopus murinus showing pale leg markings on dark legs",
-    "intro": "Morgana is my Ephebopus murinus. Have a look at the pale markings on the legs in this species photo and you’ll probably see where the name skeleton tarantula comes from.",
-    "portraitCaption": "Another Ephebopus murinus · See Morgana in the video",
+    "intro": "Morgana is my female Ephebopus murinus, also called the skeleton tarantula. The photo is of another individual. Morgana is in the video below.",
+    "portraitCaption": "Ephebopus murinus · A different individual",
     "commonName": "Skeleton tarantula",
     "gallery": [],
     "video": null,
@@ -997,13 +997,13 @@
     "imageWidth": 1280,
     "imageHeight": 720,
     "alt": "Close portrait of Helle, an Idiothele mira, showing a gold-and-dark patterned carapace and surrounding legs",
-    "intro": "This is Helle, my Idiothele mira. Can you spot her trapdoor? Try pausing the video before she opens it. It’s a lot easier to find once you know where to look.",
+    "intro": "This is Helle, my Idiothele mira. She’s a tarantula that builds a trapdoor over her burrow.",
     "portraitCaption": "Helle",
     "commonName": "Blue-foot baboon tarantula",
     "gallery": [
       {
         "src": "../assets/research/helle-idiothele-mira-trapdoor.jpg",
-        "alt": "Helle’s front legs emerging from under the soil-covered lid of her burrow",
+        "alt": "Helle’s trapdoor at the entrance to her burrow",
         "caption": "Helle lifting her trapdoor",
         "width": 1040,
         "height": 924
@@ -1041,7 +1041,7 @@
     "imageWidth": 893,
     "imageHeight": 853,
     "alt": "Close portrait of the current Lasiodora klugi showing its eyes, dark carapace and reddish abdominal hairs on soil",
-    "intro": "This is my Lasiodora klugi. Can you spot the eyes among all those hairs? Have a look just above the mouthparts, right at the front of the carapace.",
+    "intro": "I’ve kept Lasiodora klugi before. I’ve included both my current youngster and an adult I used to keep on this page.",
     "portraitCaption": "Lasiodora klugi · Current resident",
     "commonName": "Bahia scarlet tarantula",
     "gallery": [
@@ -1063,17 +1063,17 @@
   "morgana-ephebopus-murinus": {
     "lifestyle": "A retreat-building forest tarantula. Adults live in soil burrows, while field research in French Guiana documents a change in retreat use during development.",
     "standout": "Pale markings contrast with the dark legs. Ephebopus also carries specialised urticating setae on the pedipalps, rather than the abdominal patch familiar from many other American tarantulas.",
-    "inCare": "Morgana is the confirmed female in this collection. The species photograph highlights pale markings on dark legs."
+    "inCare": "Morgana is female. I introduced her on the channel along with Helle and my Lasiodora klugi."
   },
   "helle-idiothele-mira": {
     "lifestyle": "The original description reports densely silk-lined tunnels or cells beneath rocks and logs in lightly wooded habitats. A thin silk door can conceal the entrance.",
     "standout": "The blue distal leg segments help distinguish the species. The silk door can be inconspicuous in the field; not seeing one does not establish that a retreat lacks a closure.",
-    "inCare": "In <a href=\"#related-viewing\">the clip of Helle</a>, look at the edge of the lid as it opens. Can you see how thin it is?"
+    "inCare": "I filmed <a href=\"#watch-OSbbMSWjZMU\">Helle opening her trapdoor</a>."
   },
   "lasiodora-klugi": {
     "lifestyle": "A ground-dwelling Brazilian tarantula. The current revision is the starting point for interpreting its morphology and distribution, especially where older sources used names differently.",
     "standout": "Dark legs and reddish abdominal hairs give the familiar scarlet contrast. Colour alone is insufficient to distinguish the species from all other Lasiodora.",
-    "inCare": "The eyes are quite easy to miss among all those hairs. Try finding them with the help of the <a href=\"../spider-anatomy.html#body-regions\">illustrated anatomy guide</a>."
+    "inCare": "I introduced this youngster in <a href=\"#watch-QEOpwJFTqX0\">the same video as Morgana and Helle</a>."
   }
 });
   Object.assign(naturalHistorySections, {
@@ -1089,11 +1089,11 @@
     "shelter": "Gallon’s field account places retreats under rocks and logs. The entrance can be sealed with a thin, wafer-like silk trapdoor, a useful reminder that elaborate shelter is not restricted to spiders commonly called trapdoor spiders.",
     "feeding": "A concealed retreat is compatible with a predatory lifestyle. Helle’s prey choices and feeding responses belong in the individual collection record; they cannot be inferred from the taxonomic description.",
     "defence": "The description documents specialised sensory hairs and structures on the limbs and mouthparts. Retreat architecture offers another way to understand the animal without repeatedly opening or disturbing its shelter.",
-    "inference": "A secure retreat and material suitable for silk attachment follow from the published habitat observations. This is a natural-history inference, not evidence that Helle has already built a particular structure."
+    "inference": "A sheltered spot and substrate that can hold a burrow give the spider somewhere to build its trapdoor."
   },
   "lasiodora-klugi": {
     "taxonomy": "Lasiodora klugi (C. L. Koch, 1841) is an accepted Brazilian species and the type species of Lasiodora. Bertani’s 2023 revision synonymised Lasiodora itabunae with L. klugi and reassessed historical identifications.",
-    "shelter": "For a large terrestrial tarantula, ground-level cover and usable substrate are more relevant than climbing height. The portrait shows the current resident on soil, but one image does not establish its enclosure preferences.",
+    "shelter": "For a large terrestrial tarantula, ground-level cover and usable substrate are more relevant than climbing height.",
     "feeding": "Like other tarantulas, Lasiodora klugi is a predator. The resident’s feeding intervals, refusals and prey choices require direct observation; size alone does not establish appetite or a suitable feeding schedule.",
     "defence": "Lasiodora possesses urticating setae. These defensive hairs are part of the biology reviewed in the genus revision. Defensive responses vary with context and should not be reduced to a fixed temperament label.",
     "inference": "A stable, substrate-focused enclosure and accessible shelter follow from a terrestrial body plan. Precise measurements and environmental observations should be recorded for the individual instead of copied from a generic care chart."
@@ -1286,7 +1286,7 @@
     "kind": "short",
     "published": "2026-12-05",
     "title": "Even Assassins Can Share 🪳 | Assassin Bugs",
-    "summary": "Look closely at the roach. There’s a tiny assassin bug nymph feeding alongside the others.",
+    "summary": "A nymph joins the other assassin bugs as they feed on a roach.",
     "profiles": [
       "psyttala-horrida"
     ],
@@ -1403,7 +1403,7 @@
     "kind": "short",
     "published": "2025-12-07",
     "title": "Did You Know Tarantulas Have Retractable Claws 🕷️",
-    "summary": "Have a look at the very tips of Clara’s and Ruby’s feet. Can you spot the tiny claws among all those hairs?",
+    "summary": "The claws and adhesive hairs on a spider’s feet, with Clara and Ruby.",
     "profiles": [
       "clara-psalmopoeus-irminia",
       "ruby-chromatopelma-cyaneopubescens"
@@ -1440,7 +1440,7 @@
   const storyLabel = isFormerResident ? `Remembering ${profile.resident}`
     : namedResident ? `Meet ${profile.resident}`
     : profile.resident === "Current colony" ? "Meet the colony" : "In my collection";
-  // Comparisons readers can make in the photographs and clips. Four profiles
+  // Related profiles and their collection records. Four profiles
   // are standalone HTML, so their card details live alongside the links.
   const otherProfiles = {
     "acanthoscurria-geniculata": {"species": "Acanthoscurria geniculata", "resident": "Alma", "image": "alma-acanthoscurria-geniculata.jpg", "imageWidth": 1600, "imageHeight": 898},
@@ -1450,80 +1450,80 @@
   };
   const comparisons = {
     "grammostola-pulchripes": [
-      ["acanthoscurria-geniculata", "Compare the width of those pale bands on Alma’s legs."],
-      ["morgana-ephebopus-murinus", "See why this species is called the skeleton tarantula."]
+      ["acanthoscurria-geniculata", "The Brazilian white knee in my collection."],
+      ["morgana-ephebopus-murinus", "My introduction to the skeleton tarantula."]
     ],
     "belinda-monocentropus-balfouri": [
-      ["bella-monocentropus-balfouri", "Same species, different spider. Follow the silk to Bella’s entrance."],
-      ["chilobrachys-fimbriatus", "Trace the webbing from the retreat out into the plants."]
+      ["bella-monocentropus-balfouri", "My other Monocentropus balfouri."],
+      ["chilobrachys-fimbriatus", "My rehousing video and a feeding strike."]
     ],
     "bella-monocentropus-balfouri": [
-      ["belinda-monocentropus-balfouri", "See how the silk follows the cork in Belinda’s enclosure."],
-      ["chilobrachys-kaeng-krachan", "Look for the sheets of silk stretched between the plants."]
+      ["belinda-monocentropus-balfouri", "The vivarium I built for Belinda."],
+      ["chilobrachys-kaeng-krachan", "My jungle paludarium build."]
     ],
     "sabrina-brachypelma-hamorii": [
-      ["brachypelma-auratum", "Look at the red-orange flames on the knees of a tarantula I used to keep."],
-      ["acanthoscurria-geniculata", "Compare Sabrina’s orange markings with Alma’s white bands."]
+      ["brachypelma-auratum", "Another Mexican species I used to keep."],
+      ["acanthoscurria-geniculata", "My Brazilian white knee."]
     ],
     "elvira-chilobrachys-natanicharum": [
-      ["caribena-versicolor", "Compare the blue of a juvenile with the colours of an adult."],
-      ["ruby-chromatopelma-cyaneopubescens", "See which parts of Ruby are blue in the full-body photo."]
+      ["caribena-versicolor", "From juvenile to adult in an arboreal species."],
+      ["ruby-chromatopelma-cyaneopubescens", "My greenbottle blue from Venezuela."]
     ],
     "ceratogyrus-darlingi": [
-      ["helle-idiothele-mira", "Can you spot Helle’s front legs beneath her trapdoor?"],
-      ["siuzi-theraphosa-apophysis", "Watch Siuzi carrying soil out of her burrow."]
+      ["helle-idiothele-mira", "Helle opening her trapdoor."],
+      ["siuzi-theraphosa-apophysis", "Siuzi carrying soil out of her burrow."]
     ],
     "helle-idiothele-mira": [
-      ["ceratogyrus-darlingi", "Look for Gunnar peering out from his silk-lined retreat."],
-      ["bella-monocentropus-balfouri", "Follow the silk around the opening to Bella’s retreat."]
+      ["ceratogyrus-darlingi", "My rear-horned baboon spider."],
+      ["bella-monocentropus-balfouri", "One of my two Socotra Island blues."]
     ],
     "chilobrachys-fimbriatus": [
-      ["chilobrachys-kaeng-krachan", "Compare the silk around the two retreat entrances."],
-      ["belinda-monocentropus-balfouri", "See how Belinda has built silk onto the cork."]
+      ["chilobrachys-kaeng-krachan", "Another Chilobrachys I keep."],
+      ["belinda-monocentropus-balfouri", "Building a vivarium for Belinda."]
     ],
     "chilobrachys-kaeng-krachan": [
-      ["chilobrachys-fimbriatus", "Follow the silk back through the leaves to the entrance."],
-      ["linothele-fallax", "See what happens when something touches this sheet of silk."]
+      ["chilobrachys-fimbriatus", "Rehousing my Chilobrachys fimbriatus."],
+      ["linothele-fallax", "How silk carries vibrations."]
     ],
     "clara-psalmopoeus-irminia": [
-      ["ruby-chromatopelma-cyaneopubescens", "In the Short on claws, compare Clara on bark with Ruby on the ground."],
-      ["phormingochilus-hatihati", "Look at the same male on either side of his final moult."]
+      ["ruby-chromatopelma-cyaneopubescens", "Clara and Ruby both feature in my Short on claws."],
+      ["phormingochilus-hatihati", "One male before and after his final moult."]
     ],
     "ruby-chromatopelma-cyaneopubescens": [
-      ["clara-psalmopoeus-irminia", "Watch Clara on the bark in the Short on how spiders grip."],
-      ["caribena-versicolor", "See how different a juvenile can look from an adult."]
+      ["clara-psalmopoeus-irminia", "The other tarantula in my Short on claws."],
+      ["caribena-versicolor", "Another tree-dwelling tarantula."]
     ],
     "lasiodora-klugi": [
-      ["morgana-ephebopus-murinus", "Compare the pale leg markings of this species with the reddish hairs here."],
-      ["omothymus-violaceopes", "See the violet and golden hairs on Orion’s legs up close."]
+      ["morgana-ephebopus-murinus", "One of the three tarantulas I introduced together."],
+      ["omothymus-violaceopes", "A male I used to keep."]
     ],
     "morgana-ephebopus-murinus": [
-      ["lasiodora-klugi", "Look for the reddish hairs just behind the carapace."],
-      ["sabrina-brachypelma-hamorii", "Compare the shape and position of Sabrina’s knee markings."]
+      ["lasiodora-klugi", "Another arrival from the same video."],
+      ["sabrina-brachypelma-hamorii", "My Mexican red knee."]
     ],
     "omothymus-violaceopes": [
-      ["phormingochilus-hatihati", "I photographed this male both before and after his final moult."],
-      ["elvira-chilobrachys-natanicharum", "Compare Elvira’s blue and purple with Orion’s."]
+      ["phormingochilus-hatihati", "One male before and after his final moult."],
+      ["elvira-chilobrachys-natanicharum", "The electric blue tarantula."]
     ],
     "pachnoda-marginata": [
-      ["psyttala-horrida", "Which looks more like the adult, a beetle larva or an assassin bug nymph?"],
-      ["sonja-mauremys-reevesii", "Compare a beetle’s wing cases with the ridges on Sonja’s shell."]
+      ["psyttala-horrida", "A colony of assassin bugs."],
+      ["sonja-mauremys-reevesii", "My Reeves’s turtle."]
     ],
     "psyttala-horrida": [
-      ["pachnoda-marginata", "Watch how a beetle changes from a larva to an adult."],
-      ["lasiodora-klugi", "Compare an assassin bug’s mouthparts with a tarantula’s."]
+      ["pachnoda-marginata", "The life cycle of my sun beetles."],
+      ["lasiodora-klugi", "A terrestrial tarantula from Brazil."]
     ],
     "siuzi-theraphosa-apophysis": [
-      ["linothele-fallax", "Watch what happens on the silk at another retreat entrance."],
-      ["helle-idiothele-mira", "Can you find the entrance before Helle opens the door?"]
+      ["linothele-fallax", "How silk carries vibrations."],
+      ["helle-idiothele-mira", "Helle opening her trapdoor."]
     ],
     "linothele-fallax": [
-      ["siuzi-theraphosa-apophysis", "Watch what Siuzi carries out of her burrow."],
-      ["chilobrachys-kaeng-krachan", "Look for the silk that runs from the retreat to the plants."]
+      ["siuzi-theraphosa-apophysis", "Siuzi carrying soil out of her burrow."],
+      ["chilobrachys-kaeng-krachan", "A feeding strike in slow motion."]
     ],
     "sonja-mauremys-reevesii": [
-      ["pachnoda-marginata", "See what covers a beetle’s wings when it’s walking."],
-      ["psyttala-horrida", "Compare a young assassin bug with an adult. What changes as it grows?"]
+      ["pachnoda-marginata", "The life cycle of my sun beetles."],
+      ["psyttala-horrida", "How a nymph develops into an adult."]
     ]
   };
   const relatedProfiles = comparisons[key].map(([slug, prompt]) => {
@@ -1586,7 +1586,7 @@
     ],
     "siuzi-theraphosa-apophysis": [
       { slug: "tarantula-navigation", title: "Tarantulas may navigate more flexibly than we assumed", note: "Field observations of wild tarantulas, not a navigation experiment involving Siuzi." },
-      { slug: "geolycosa-wolf-spider-excavation", title: "How burrowing wolf spiders dig with their fangs", note: "You can see Siuzi carrying soil in my clip. High-speed footage shows how burrowing wolf spiders loosen the soil before they carry it out." },
+      { slug: "geolycosa-wolf-spider-excavation", title: "How burrowing wolf spiders dig with their fangs", note: "I filmed Siuzi carrying soil out of her burrow. High-speed footage shows how burrowing wolf spiders loosen the soil before they carry it out." },
       { slug: "tarantulas-urticating-hairs-against-ants", title: "Tarantulas actively use urticating hairs against ants", note: "An experimental tarantula defence study, not evidence of Siuzi behaving this way." }
     ],
     "ruby-chromatopelma-cyaneopubescens": [

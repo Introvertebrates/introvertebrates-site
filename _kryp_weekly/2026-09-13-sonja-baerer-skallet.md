@@ -4,7 +4,7 @@ date_label: "Uke 37 · 13. september 2026"
 title: "Sonjas skall er en del av skjelettet"
 description: "Bli kjent med Sonjas ryggskjold, bukskjold og de tre tydelige ryggene som kjennetegner Mauremys reevesii."
 intro: "Skallet er ikke et løst hus. Det er en levende del av Sonjas skjelett og vokser sammen med henne."
-question: "Se på fotografiet. Hvor går kanten av skallet, og hvilke deler av hodet og beina kan du se?"
+question: "Hvorfor kan ikke Sonja krype ut av skallet sitt?"
 image: "/assets/species/sonja-mauremys-reevesii/sonja-shore.jpg"
 image_width: 1600
 image_height: 898
@@ -36,5 +36,4 @@ Sonja svømmer og finner mat i vann, men trenger også et tørt sted der hun kan
 
 ## Prøv selv
 
-Se på bildet og tegn omrisset av skallet. Tegn inn feltene og ryggene du faktisk kan se, og legg deretter til hodet og beina.
-
+Tegn Sonja ovenfra. Hvor ville du plassert ryggraden hennes?

@@ -1,0 +1,529 @@
+<figure class="iv-gait" aria-label="A tarantula running on eight legs and on six">
+  <style>
+    .iv-gait{--aqua:#59f3cf;--amber:#ffd18b;--rule:#254450;--ink:#f0f9fa;--thin:#a9c3ce;--pad:clamp(15px,3.4%,23px);margin:1.6rem 0 2rem;overflow:hidden;background:#081a27;color:var(--ink);border-radius:20px;border:1px solid var(--rule);font:400 1rem/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color-scheme:dark;container-type:inline-size}
+    .iv-gait [hidden]{display:none!important}
+    .iv-gait *{box-sizing:border-box}
+    .iv-gait :is(input,button){font:inherit;color:inherit;touch-action:manipulation;cursor:pointer;margin:0}
+    .iv-gait :is(input,button):focus-visible{outline:3px solid #fff1bc;outline-offset:3px}
+    .iv-gait button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:1px solid var(--rule);border-radius:11px;font-size:.91rem;font-weight:620;line-height:1.1;background:#102b3b;padding:10px 14px;-webkit-tap-highlight-color:transparent}
+    .iv-gait button:hover{border-color:#719ca8}
+    .iv-gait button:active{filter:brightness(1.15)}
+    .iv-gait button[aria-pressed=true]{background:#103d40;color:var(--aqua);border-color:#50dfc1}
+    .iv-gait .gt-static{display:block;width:100%;height:auto}
+    .iv-gait .gt-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(211px,35%);grid-template-areas:"art select" "art options" "bar bar";grid-template-rows:auto 1fr auto}
+    .iv-gait .gt-choices{grid-area:select;align-self:end;padding:clamp(18px,3.9cqi,30px) 9% 0;display:grid;gap:9px}
+    .iv-gait .gt-label{display:block;color:#b7ced6;letter-spacing:.105em;text-transform:uppercase;font-size:.71rem;font-weight:700;line-height:1.3;margin-bottom:3px}
+    .iv-gait .gt-mode{justify-content:flex-start;text-align:left;gap:clamp(12px,2.3cqi,19px);padding:10px 13px;min-height:64px;background:#0c2230}
+    .iv-gait .gt-mode svg{width:40px;height:40px;flex-shrink:0}
+    .iv-gait .gt-mode b{display:block;font-size:1.05rem;letter-spacing:-.01em;line-height:1.2;font-weight:660}
+    .iv-gait .gt-mode small{display:block;color:#afcad7;font-size:.85rem;font-weight:530;line-height:1.3;margin-top:3px;font-variant-numeric:tabular-nums}
+    .iv-gait .gt-mode[aria-pressed=true] small{color:#d5f8ef}
+    .iv-gait .gt-stage{grid-area:art;border-right:1px solid var(--rule);display:flex;justify-content:center;flex-direction:column;align-items:center;background:#081b29}
+    .iv-gait .gt-canvas{display:block;cursor:pointer;touch-action:manipulation;width:100%;height:auto;aspect-ratio:480/448}
+    .iv-gait .gt-key{display:flex;align-items:center;justify-content:center;gap:clamp(17px,4.5cqi,32px);min-height:42px;line-height:1.3;padding:0 9px 10px;width:100%;font-variant-numeric:tabular-nums}
+    .iv-gait .gt-key span{display:inline-flex;align-items:center;gap:9px;color:var(--aqua);font-size:.91rem;font-weight:570}
+    .iv-gait .gt-key span:last-child{color:var(--amber)}
+    .iv-gait .gt-key span:before{content:"";width:11px;height:11px;box-sizing:border-box;border-radius:100%;background:currentColor;box-shadow:0 0 0 4px #59f3cf1a}
+    .iv-gait .gt-key span:last-child:before{box-shadow:none;background:none;border:2px solid currentColor}
+    .iv-gait .gt-tools{grid-area:options;margin:clamp(14px,3cqi,22px) 9% 0;border-top:1px solid var(--rule);padding:9px 0 14px;display:flex;flex-direction:column;justify-content:center}
+    .iv-gait .gt-tools label{display:flex;align-items:center;gap:9px;font-weight:520;font-size:.89rem;line-height:1.2;min-height:44px;cursor:pointer;color:#c7dce4}
+    .iv-gait .gt-tools input{accent-color:var(--aqua);width:18px;height:18px;flex-shrink:0}
+    .iv-gait .gt-bar{grid-area:bar;display:flex;align-items:center;gap:13px;padding:15px var(--pad);border-top:1px solid var(--rule);background:#0c202e}
+    .iv-gait .gt-play{color:#062322;background:var(--aqua);border-color:transparent;min-width:105px}
+    .iv-gait .gt-play:hover{background:#89ffe6}
+    .iv-gait .gt-next{min-width:88px}
+    .iv-gait .gt-slow{min-width:88px;flex-shrink:0;white-space:nowrap}
+    .iv-gait .gt-scrub{flex:1 1 80px;min-width:0;width:100%;height:44px;touch-action:pan-y;appearance:none;-webkit-appearance:none;background:none;cursor:ew-resize;--t:25%;margin:0 5px}
+    .iv-gait .gt-scrub::-webkit-slider-runnable-track{height:6px;background:linear-gradient(to right,var(--aqua) var(--t),#345564 var(--t));border-radius:5px}
+    .iv-gait .gt-scrub::-moz-range-track{height:6px;background:linear-gradient(to right,var(--aqua) var(--t),#345564 var(--t));border-radius:5px}
+    .iv-gait .gt-scrub::-webkit-slider-thumb{-webkit-appearance:none;border:2px solid #0e3642;box-shadow:0 0 0 2px var(--aqua);background:#edfffe;margin-top:-7px;width:20px;height:20px;border-radius:50%}
+    .iv-gait .gt-scrub::-moz-range-thumb{box-shadow:0 0 0 2px var(--aqua);border:2px solid #0e3642;background:#edfffe;width:16px;height:16px;border-radius:50%}
+    .iv-gait figcaption{color:var(--thin);font-size:.89rem;line-height:1.55;padding:14px var(--pad) 17px;border-top:1px solid var(--rule);background:#071723}
+    .iv-gait .gt-note{display:block;color:#d8e9ef;margin-bottom:4px}
+    .iv-gait .gt-lesson{display:flex;align-items:center;gap:9px 18px;justify-content:space-between;flex-wrap:wrap;padding:13px var(--pad);background:#0b2531;border-top:1px solid var(--rule)}
+    .iv-gait .gt-lesson span{color:#d9eaef;line-height:1.48;font-weight:500;font-size:.94rem;flex:1 1 236px}
+    .iv-gait .gt-lesson button{color:var(--aqua);background:#0d3539;font-size:.88rem;border:1px solid #3a7973;padding:9px 14px;min-width:169px}
+    .iv-gait .gt-lesson button:hover{border-color:var(--aqua)}
+    .iv-gait .gt-static:not([hidden])~figcaption .gt-slower{display:none}
+    .iv-gait .gt-sr{position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%);white-space:nowrap}
+    @container(max-width:636px){
+      .iv-gait .gt-grid{grid-template-areas:"select" "art" "bar" "options";grid-template-columns:100%;grid-template-rows:auto}
+      .iv-gait .gt-stage{border-right:0;background:#081b29}
+      .iv-gait .gt-canvas{max-width:450px}
+      .iv-gait .gt-choices{grid-template-columns:repeat(3,minmax(0,1fr));padding:12px 12px 11px;gap:7px;border-bottom:1px solid var(--rule)}
+      .iv-gait .gt-mode{min-height:59px;padding:8px 3px;justify-content:center;text-align:center;gap:8px}
+      .iv-gait .gt-label{display:none}
+      .iv-gait .gt-mode b{font-size:.95rem}
+      .iv-gait .gt-mode small{font-size:.81rem;margin-top:2px}
+      .iv-gait .gt-tools{border-top:0;flex-direction:row;align-items:center;gap:clamp(14px,6cqi,26px);padding:0 8px 6px;margin:0;background:#0c202e}
+      .iv-gait .gt-tools label{font-size:.84rem;gap:7px}
+      .iv-gait .gt-bar{padding:10px 14px 0;gap:10px}
+      .iv-gait .gt-bar button{padding:8px 12px;min-width:44px}
+      .iv-gait .gt-bar .gt-play{min-width:90px}
+      .iv-gait .gt-next span{display:none}
+      .iv-gait .gt-key{padding-bottom:6px}
+    }
+    @container(max-width:470px){
+      .iv-gait .gt-lesson button{width:100%}
+      .iv-gait .gt-lesson{padding:13px 15px}
+    }
+    @container(max-width:404px){
+      .iv-gait .gt-mode svg{display:none}
+      .iv-gait .gt-bar{padding-inline:12px;gap:8px}
+      .iv-gait .gt-bar .gt-play{min-width:46px}
+      .iv-gait .gt-play span{display:none}
+      .iv-gait .gt-bar .gt-slow{font-size:.84rem;padding-inline:10px}
+      .iv-gait .gt-scrub{margin-inline:3px}
+      .iv-gait .gt-choices{padding:10px;gap:6px}
+      .iv-gait .gt-key span{font-size:.85rem}
+    }
+    @container(max-width:329px){
+      .iv-gait .gt-bar .gt-slow{padding-inline:7px;font-size:.81rem}
+      .iv-gait .gt-tools label{font-size:.78rem;gap:6px}
+      .iv-gait .gt-tools input{width:16px;height:16px}
+      .iv-gait .gt-key{min-height:36px}
+      .iv-gait .gt-bar{padding-inline:9px;gap:6px}
+    }
+    @media print{.iv-gait{break-inside:avoid}.iv-gait .gt-grid,.iv-gait .gt-lesson,.iv-gait .gt-slower{display:none!important}.iv-gait .gt-static[hidden]{display:block!important}.iv-gait .gt-note{display:none}.iv-gait figcaption{color:#132d35;background:white}}
+  </style>
+  <img class="gt-static" src="/assets/research/tarantulas-running-after-leg-loss.png" width="1440" height="1060" alt="With eight legs, two groups of four alternate. Removing the front right and rear left legs from one group leaves two feet opposite four. Changing which legs move together gives two groups of three.">
+  <div class="gt-grid" hidden>
+    <div class="gt-choices" role="group" aria-label="Choose a gait">
+      <span class="gt-label" aria-hidden="true">Choose a gait</span>
+      <button type="button" class="gt-mode" aria-pressed="true" aria-label="8 legs, 4 then 4">
+        <svg viewBox="0 0 48 48" aria-hidden="true"></svg><span><b>8 legs</b><small>4 + 4</small></span>
+      </button>
+      <button type="button" class="gt-mode" aria-pressed="false" aria-label="6 legs, 3 then 3">
+        <svg viewBox="0 0 48 48" aria-hidden="true"></svg><span><b>6 legs</b><small>3 + 3</small></span>
+      </button>
+      <button type="button" class="gt-mode" aria-pressed="false" aria-label="6 legs, 2 then 4">
+        <svg viewBox="0 0 48 48" aria-hidden="true"></svg><span><b>6 legs</b><small>2 + 4</small></span>
+      </button>
+    </div>
+    <div class="gt-stage">
+      <canvas class="gt-canvas" width="960" height="896" role="img" aria-label="Tarantula viewed from above. Left and right legs are numbered from front to back."></canvas>
+      <div class="gt-key"><span>4 planted</span><span>4 lifted</span></div>
+    </div>
+    <div class="gt-bar" role="group" aria-label="Stride playback">
+      <button type="button" class="gt-play" aria-label="Pause"><svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M4 2h3v14H4zM11 2h3v14h-3z"/></svg><span>Pause</span></button>
+      <input class="gt-scrub" type="range" min="0" max="100" step="1" value="25" aria-label="Position within one stride">
+      <button type="button" class="gt-next" aria-label="Pause and advance half a stride" title="Pause and advance half a stride"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" fill="currentColor"><path d="M3 2l10 7-10 7zM13.5 2H16v14h-2.5z"/></svg><span>Next</span></button>
+      <button type="button" class="gt-slow" aria-pressed="false" aria-label="Half playback speed">½ speed</button>
+    </div>
+    <div class="gt-tools">
+      <label><input type="checkbox" class="gt-lines" checked> Join planted feet</label>
+      <label><input type="checkbox" class="gt-ids" checked> Leg labels</label>
+    </div>
+    <span class="gt-sr" role="status"></span>
+  </div>
+  <div class="gt-lesson" hidden>
+    <span>Which foot stays planted when you switch from 2 + 4 to 3 + 3?</span>
+    <button type="button">Pause on two feet</button>
+  </div>
+  <figcaption><span class="gt-note" hidden></span>These are simplified patterns<span class="gt-slower"> shown in slow motion</span>. The timing of the spiders’ actual steps varied.</figcaption>
+  <script>
+  (() => {
+    'use strict';
+    const root=document.currentScript.closest('.iv-gait');
+    const get=selector=>root.querySelector(selector);
+    const canvas=get('canvas'),ctx=canvas.getContext && canvas.getContext('2d');
+    if(!ctx)return;
+// Positions are in drawing units. The gait definitions follow Kane et al.
+// (2025), Fig. 1 and the phase differences in Methods, Gait analysis.
+// The first set is on the ground during the first half of the stride.
+function makeRunner(newCanvas) {
+  const PI=Math.PI, TAU=2*PI, {sin,cos,sqrt,atan2,hypot}=Math;
+  const names=['L1','L2','L3','L4','R1','R2','R3','R4'];
+  const groups=[
+    [['L2','L4','R1','R3'],['L1','L3','R2','R4']],
+    [['L2','R2','R4'],['L1','L3','R3']],
+    [['L2','R3'],['L1','L3','R2','R4']]
+  ];
+  const mint='#59f3cf', sand='#ffd18b';
+  const stride=100, scale=2.5;
+  let seed=1917;
+  function rand() {seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;}
+  function pick(list) {return list[Math.floor(rand()*list.length)];}
+  function path(c,x,y,rx,ry,angle=0) {
+    c.beginPath();c.ellipse(x,y,rx,ry,angle,0,TAU);
+  }
+  function oval(c,x,y,rx,ry,col,angle) {
+    path(c,x,y,rx,ry,angle);c.fillStyle=col;c.fill();
+  }
+  function line(c,x,y,x2,y2,col,width) {
+    c.lineWidth=width;c.strokeStyle=col;c.beginPath();c.moveTo(x,y);c.lineTo(x2,y2);c.stroke();
+  }
+  function stops(g,pairs) {for(const [t,col] of pairs) g.addColorStop(t,col); return g;}
+  function wash(c,x,y,r,colors) {
+    return stops(c.createRadialGradient(x,y,0,x,y,r),colors);
+  }
+  // The irregular hairs and surface markings are painted once, in the
+  // local coordinates of each part, then attached to its moving joints.
+  function texture(w,h,paint,s=scale) {
+    const tile=newCanvas(Math.ceil(s*w),Math.ceil(s*h));
+    const c=tile.getContext('2d');
+    c.scale(s,s); c.translate(w/2,h/2);c.lineCap='round';paint(c);
+    return tile;
+  }
+  function tuft(c,x,y,a,len,width,color,bend=0) {
+    c.strokeStyle=color;c.lineWidth=width;
+    const dx=cos(a)*len,dy=sin(a)*len;
+    c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+dx*.55-bend*dy,y+dy*.55+bend*dx,x+dx,y+dy);c.stroke();
+  }
+  function haloHair(c,x,y,rx,ry,num,size,colors) {
+    for(let k=0;k<num;k++){
+      const a=rand()*TAU,r=.88+.13*rand();
+      const x0=x+rx*cos(a)*r,y0=y+ry*sin(a)*r;
+      tuft(c,x0,y0,a+(rand()-.5)*.85+.38*cos(a),size*(.38+rand()**2),.27+rand()*.48,pick(colors),.19*(rand()-.5));
+    }
+  }
+  const fine=['#170f13ae','#754731bc','#ffb77884','#e37d4271','#f6c69b93','#603d32a9'];
+  const smoke=['#846d5b9d','#412c2ac7','#ffe0bb8b','#997151a5','#ffe3bb4b','#1c1920b8'];
+  const trunk=texture(170,256,c=>{
+    // Posterior lateral spinnerets, pedicel and paired chelicerae.
+    for(const s of [-1,1]) {
+      c.save(); c.translate(11*s,86);c.rotate(-s*.21);
+      for(let j=0;j<3;j++) oval(c,0,j*6,5-j,6-j*.7,j===2?'#65514a':'#392d2b');
+      c.restore();
+      const x=11*s;
+      oval(c,x,-69,12,17,wash(c,x-3,-77,19,[[0,'#996249'],[.25,'#493233'],[.7,'#18161c'],[1,'#0c0c10']]),.12*s);
+      for(let j=0;j<50;j++)tuft(c,x-7+14*rand(),-76+8*rand(),-PI/2+s*.21,7+rand()*4,.47,pick(smoke));
+    }
+    oval(c,0,2,24,15,'#130e12');
+    // Abdomen with a dark median band and paired, tapering lateral markings.
+    const ay=48,rx=43,ry=50;
+    haloHair(c,0,ay,rx,ry,1020,8,fine);
+    oval(c,0,ay,rx,ry,wash(c,-11,ay-14,62,[[0,'#a04c24'],[.6,'#743519'],[.89,'#361e19'],[1,'#181014']]));
+    function tiger(x,y) {
+      const d=Math.abs(x);
+      if(d<7+2*sin(.09*y)+.9*sin(.33*y))return true;
+      for(let i=0;i<4;i++){
+        const b=17+i*21+(d/36)**1.5*(16-i*1.5);
+        if(d<(i===3?28:39)-i*1.6 && Math.abs(y-b)<10-d*.20)return true;
+      }
+      return false;
+    }
+    c.save();path(c,0,ay,rx,ry);c.clip();
+    for(let y=1;y<99;y+=.86)for(let x=-42;x<43;x+=1.12)
+      if(tiger(x,y)) oval(c,x,y,1.3,1.1,'#24161a');
+    for(let j=0;j<4800;j++){
+      const a=TAU*rand(),t=sqrt(rand()),x=rx*cos(a)*t,y=ay+ry*sin(a)*t;
+      const tone=tiger(x+3*(rand()-.5),y+4*(rand()-.5));
+      const colors=tone?['#1a131ae0','#130f15df','#754831c2','#45302ac3','#1d171ae0']:['#ea8a30af','#ce6329c2','#e97f36ca','#fbbb7680','#813812dc','#bd5722e0'];
+      tuft(c,x,y,atan2(y-17,x*1.45)+(rand()-.5)*.44,2.8+rand()*7,.45+rand()*.75,pick(colors),.16*cos(a));
+    }
+    oval(c,0,ay,rx,ry,wash(c,-10,ay-10,61,[[0,'#ffcb8a10'],[.55,'#35100a00'],[.83,'#1a0b1166'],[1,'#0c0e13e3']]));
+    c.restore();
+    haloHair(c,0,ay,rx,ry,360,10,smoke);
+    // Carapace. Radiating striae meet the fovea behind the raised eye field.
+    const cy=-35;
+    function shield() {
+      c.beginPath();c.moveTo(0,-74);
+      c.bezierCurveTo(16,-75,25,-73,32,-62);
+      c.bezierCurveTo(38,-55,46,-42,43,-29);
+      c.bezierCurveTo(44,-18,35,-7,26,-2);
+      c.bezierCurveTo(15,4,8,3,0,1);
+      c.bezierCurveTo(-8,3,-15,4,-26,-2);
+      c.bezierCurveTo(-35,-7,-44,-18,-43,-29);
+      c.bezierCurveTo(-46,-42,-38,-55,-32,-62);
+      c.bezierCurveTo(-25,-73,-16,-75,0,-74);
+      c.closePath();
+    }
+    haloHair(c,0,cy,43,39,830,6,fine);
+    shield();c.lineWidth=3.8;c.strokeStyle='#2e1917';c.stroke();
+    c.fillStyle=wash(c,-10,cy-9,54,[[0,'#a86334'],[.67,'#894629'],[.93,'#65331e'],[1,'#301d1b']]);c.fill();
+    function ray(a,r) {return [r*cos(a),cy+7+.93*r*sin(a)-.17*r];}
+    for(let s of [-1,1])for(const a of [-.91,-.44,.08,.64,1.09]) {
+      const [x1,y1]=ray(a,7),[x2,y2]=ray(a-.25,31),[x3,y3]=ray(a,42);
+      c.beginPath();c.moveTo(x1*s,y1);
+      c.quadraticCurveTo(x2*s,y2,x3*s,y3);
+      c.quadraticCurveTo((x2-3)*s,y2+13,x1*s,y1);
+      c.fillStyle='#51291f99';c.fill();
+    }
+    c.save();shield();c.clip();
+    for(let k=0;k<3500;k++){
+      const a=rand()*TAU,r=41*sqrt(rand());
+      const [x,y]=ray(a+.075*sin(r/10)+.03*sin(7*a),r);
+      const edge=r>36.5,groove=cos((a+PI/2)*10+.35*sin(r/7))<-.38;
+      const colors=edge?['#ffd59cb3','#ffb76eae','#ed9d57b3']:groove?
+        ['#3c2320c9','#3e241aac','#7343269c','#91542eb3']:
+        ['#d9944d82','#f6bf769d','#d079325a','#ffc57a91','#64311dc6','#bb6522bf'];
+      tuft(c,x,y,a-.19*cos(a)+.26*(rand()-.5),2+rand()*6,.4+rand()*.75,pick(colors));
+    }
+    oval(c,0,cy,43,40,wash(c,-12,cy-10,59,[[0,'#ffd09a18'],[.48,'#fcc06e0c'],[.75,'#29141536'],[1,'#100a10bd']]));
+    c.restore();
+    oval(c,0,-27,8,4,'#6b351ed0');oval(c,0,-27,6,1.5,'#28151a');
+    oval(c,0,-62,13,8,'#67341fa8');oval(c,0,-63,10,7,'#302021');
+    for(const s of [-1,1])for(const [a,b,r] of [[3,-65,2.9],[7.8,-64.5,1.5],[6,-60.6,1.8],[2.4,-60.4,1.3]]){
+      oval(c,a*s,b,r,r,'#0d0c12');oval(c,a*s-r*.23,b-r*.25,.35*r,.29*r,'#b3d3dd');
+    }
+  });
+  function piece(i) {
+    const w=[16,16,58,26,48,43,23][i],r=[11,10,11.6,10,8.6,6.7,5.3][i],end=i===6 ? .56 : .83;
+    const tile=texture(w+30,50,c=>{
+      c.translate(-w/2,0);
+      const grad=stops(c.createLinearGradient(0,-r,0,r),[[0,'#604037'],[.15,'#352726'],[.42,i===3?'#714d37':'#473c39'],[.62,'#30282b'],[.86,'#17141a'],[1,'#0c0e16']]);
+      c.beginPath(); c.moveTo(1,-r*.86);c.quadraticCurveTo(w*.39,-r*1.15,w,-r*end*.85);
+      c.bezierCurveTo(w+r*.81,-r*end*.7,w+r*.81,r*end*.69,w,r*end*.85);
+      c.quadraticCurveTo(w*.32,r*1.1,1,r*.86);
+      c.bezierCurveTo(-r*.84,r*.73,-r*.84,-r*.65,1,-r*.86); c.fillStyle=grad;c.fill();
+      if(i>=2&&i<6){
+        oval(c,w*.91,0,2.6,r*.84,'#b47845bc');
+        for(const d of [-1,1]){
+          const y=d*r*.24;
+          line(c,1,y,w*.86,y*.76,i===3?'#e7b975ac':'#d09e6858',i===3?1.85:1.1);
+        }
+      }
+      for(let k=0;k<6.2*w+65;k++){
+        const u=rand(),b=2*rand()-1,x=u*w,y=b*r*(1-u*(1-end));
+        const guard=rand()<.058,outer=Math.abs(b)>.69;
+        const len=guard?5+8*rand():1+rand()*4;
+        let col=pick(outer||guard?smoke:['#44302b99','#ddb18147','#100d125d','#9674538e','#18131488']);
+        if(i<6&&u>.84&&!guard)col=pick(['#ae704496','#e6a768b0','#f9bd7381','#361e16d3']);
+        if(i===6&&!guard)col=pick(['#0b1016c7','#63534996','#bccbcc6a']);
+        tuft(c,x,y,.29*(rand()-.5)+(outer||guard ? .48 : .15)*b,len,.26+rand()*.47,col,.13*b);
+      }
+    });
+    return {tile,w,r};
+  }
+  const parts=Array.from({length:7},(_,i)=>piece(i));
+  function segment(c,a,b,i,k=1) {
+    const dx=b[0]-a[0],dy=b[1]-a[1],d=hypot(dx,dy),part=parts[i];
+    c.save();c.translate(a[0],a[1]);c.rotate(atan2(dy,dx));
+    c.drawImage(part.tile,-15*d/part.w,-25*k,(part.w+30)*d/part.w,50*k);c.restore();
+  }
+  function local(x,y,z,body) {
+    return [body.x+x*cos(body.a)-y*sin(body.a),body.y+x*sin(body.a)+y*cos(body.a),z];
+  }
+  function blend(a,b,t) {return a.map((n,i)=>n+(b[i]-n)*t);}
+  const joints=[[20,-57,34,-65],[29,-42,46,-43],[30,-24,46,-17],[22,-12,35,3]];
+  const positions8=[[78,-163],[170,-65],[167,58],[96,158]];
+  const positions6=[[96,-154],[178,0],[96,154]];
+  function solve(id,mode,t,body) {
+    const index=names.indexOf(id),s=index<4?-1:1,n=index%4;
+    const first=groups[mode][0].includes(id);
+    const f=(t+(first?0:.5))%1,down=f<.5, u=down?2*f:2*f-1;
+    const lift=down?0:sin(PI*u)**2;
+    // Constant planted velocity relative to the camera. During swing,
+    // a smooth return meets the same velocity again at touchdown.
+    const advance=down?u-.5:.5+u-2*u*u*(3-2*u);
+    const [fx,fy]=mode?positions6[n-(s===1?1:0)]:positions8[n];
+    const toe=[s*(fx-8*lift),fy+stride*.5*advance,19*lift];
+    const [ax,ay,bx,by]=joints[n];
+    const anchor=local(s*ax,ay,body.z,body), hip=local(s*bx,by,body.z+4,body);
+    const mid=blend(anchor,hip,.55);
+    const angle=atan2(toe[1]-hip[1],toe[0]-hip[0]);
+    const heel=[toe[0]-20*cos(angle),toe[1]-20*sin(angle),toe[2]+4+6*lift];
+    const dx=heel[0]-hip[0],dy=heel[1]-hip[1],dz=heel[2]-hip[2];
+    const d=hypot(dx,dy,dz), h=hypot(dx,dy);
+    // Two-link 3D solve for the elevated knee with an outward pole vector.
+    // The far link is split into patella, tibia and metatarsus.
+    const upper=[60,57,67,72][n],lower=[91,96,114,116][n];
+    const along=(upper*upper-lower*lower+d*d)/(2*d);
+    const rise=sqrt(Math.max(0,upper*upper-along*along));
+    const pole=s*((mode?[.58,.23,-.225,-.53]:[.41,.125,-.135,-.36])[n]+.035*lift);
+    const outward=rise*sin(pole),up=rise*cos(pole);
+    const knee=[hip[0]+dx*along/d-dy/h*outward-dx*dz/(h*d)*up,
+                hip[1]+dy*along/d+dx/h*outward-dy*dz/(h*d)*up,hip[2]+dz*along/d+h/d*up];
+    const patella=blend(knee,heel,.23),shin=blend(knee,heel,.60);
+    patella[2]+=8;shin[2]+=3;
+    patella[0]-=dy/h*s*2;patella[1]+=dx/h*s*2;
+    shin[0]+=dy/h*s*5;shin[1]-=dx/h*s*5;
+    return {id,s,n,down,lift,toe,chain:[anchor,mid,hip,knee,patella,shin,heel,toe]};
+  }
+  function pose(mode,phase){
+    const t=phase%1, beat=sin(t*TAU),pump=cos(2*t*TAU);
+    const body={a:(mode?-.21:0)+.017*beat,x:1.7*beat,y:1.4*pump,z:27-1.8*pump};
+    const legs=names.filter(id=>!mode||(id!=='L4'&&id!=='R1')).map(id=>solve(id,mode,t,body));
+    return {legs,body,t};
+  }
+  const shadow=texture(166,245,c=>{
+    c.scale(1,1.45);oval(c,0,0,82,82,wash(c,0,0,82,[[0,'#010409e0'],[.5,'#010408ac'],[1,'#01040900']]));
+  },1);
+  const floor=texture(480,448,c=>{
+    c.fillStyle=wash(c,-12,-30,320,[[0,'#1a3a45'],[.56,'#0e2836'],[1,'#061724']]);
+    c.fillRect(-240,-224,480,448);
+    for(let j=0;j<9800;j++)oval(c,480*(rand()-.5),448*(rand()-.5),.3+rand()*.65,.52,pick(['#b2e4ed0a','#08203622','#fff6dc08']));
+  },1.6);
+  const dust=texture(480,100,c=>{
+    for(let j=0;j<65;j++)oval(c,458*(rand()-.5),94*(rand()-.5),rand()*.8+.41,.36+rand()*.78,pick(['#add7dd3d','#a0d5d533','#aef8fc1e','#92e3e524']));
+    for(let x=-200;x<=200;x+=50)for(let y of [-25,25]){
+      line(c,x-2,y,x+2,y,'#9cdbed20',.95); line(c,x,y-2,x,y+2,'#9cdbed20',.95);
+    }
+  },1.4);
+  function draw(c,mode,phase,options={}) {
+    const {legs,body,t}=pose(mode,phase);
+    const flat=legs.filter(l=>l.down).sort((a,b)=>atan2(a.toe[1],a.toe[0])-atan2(b.toe[1],b.toe[0]));
+    c.save();c.translate(240,224);
+    if(!options.clear) {
+      c.drawImage(floor,-240,-224,480,448);
+      for(let j=-4;j<3;j++)c.drawImage(dust,-240,(j+t)*stride,480,stride);
+    }
+    if(options.connect!==false) {
+      c.beginPath();flat.forEach(({toe:[x,y]},j)=>{if(!j)c.moveTo(x,y);else c.lineTo(x,y);});
+      if(flat.length>2){c.closePath();c.fillStyle='#35fedc10';c.fill();}
+      c.lineWidth=2.2;c.strokeStyle='#67f7d2a6';c.lineJoin='round';c.stroke();
+    }
+    c.save();c.rotate(body.a);c.drawImage(shadow,-79,-112,166,245);c.restore();
+    c.lineCap='round';c.lineJoin='round';
+    for(const leg of legs) {
+      for(let i=0;i<7;i++){
+        const a=leg.chain[i],b=leg.chain[i+1];
+        line(c,a[0]+a[2]*.11,a[1]+a[2]*.18,b[0]+b[2]*.11,b[1]+b[2]*.18,'#01060a4a',2.1*parts[i].r);
+      }
+    }
+    for(const leg of legs) {
+      for(let i=6;i>=0;i--) {
+        const k=1.055+leg.lift*.041+leg.chain[i][2]*.00052;
+        segment(c,leg.chain[i],leg.chain[i+1],i,k);
+      }
+    }
+    c.save();c.translate(body.x,body.y);c.rotate(body.a);
+    for(const s of [-1,1]) {
+      const q=sin(t*TAU+.51)*s;
+      const palp=[[s*15,-56],[s*31,-75],[s*38,-91],[s*(35+2*q),-107+3*q],[s*(29+2*q),-121+5*q]];
+      for(let i=3;i>=0;i--)segment(c,palp[i],palp[i+1],[2,3,4,6][i],.83);
+    }
+    c.drawImage(trunk,-85,-128,170,256);c.restore();
+    for(const {toe:[x,y],down,id,s} of legs) {
+      const color=down?mint:sand;
+      if(down) {
+        oval(c,x,y,17,17,'#4bffe91c');
+        oval(c,x,y,10.7,10.7,'#04212b');oval(c,x,y,8.4,8.4,color);
+      } else {
+        oval(c,x,y,8,8,'#0b1a24');path(c,x,y,8,8);c.lineWidth=2.6;c.strokeStyle=color;c.stroke();
+      }
+      if(options.labels!==false){
+        c.font='600 19px Inter, Arial, sans-serif';c.textAlign='center';c.textBaseline='middle';
+        c.fillStyle=down?'#a3ffe6':'#ffdda6';c.fillText(id,x+s*32,y+1);
+      }
+    }
+    c.restore();
+    return flat.map(f=>f.id);
+  }
+  return {draw,pose,groups,names};
+}
+
+    const runner=makeRunner((w,h)=>{
+      const c=document.createElement('canvas');c.width=w;c.height=h;return c;
+    });
+    const modes=Array.from(root.querySelectorAll('.gt-mode'));
+    const play=get('.gt-play'),next=get('.gt-next'),slow=get('.gt-slow'),scrub=get('.gt-scrub');
+    const note=get('.gt-note'),key=root.querySelectorAll('.gt-key span');
+    const ids=get('.gt-ids'),lines=get('.gt-lines'),status=get('[role=status]');
+    const lesson=get('.gt-lesson'),prompt=lesson.querySelector('span'),compare=lesson.querySelector('button');
+    const question=prompt.textContent;
+    let stage=0;
+    function guide(n){
+      stage=n;
+      prompt.textContent=[question,'L2 and R3 are down. Which one will stay planted?','L2 stays down. On the right, R3 lifts and R2 and R4 take its place.'][stage];
+      compare.textContent=['Pause on two feet','Switch to 3 + 3','Back to 2 + 4'][stage];
+    }
+    const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+    const messages=[
+      'L and R mark the spider’s left and right. The legs are numbered from front to back.',
+      'With R1 and L4 missing, the other six legs take turns in two groups of three. Each group forms a triangle.',
+      'With R1 and L4 missing, L2 and R3 are the only two left in their group. The other four still move together.'
+    ];
+    let mode=0,t=.25,playing=!reduce.matches,rate=1,visible=true,request=0,last=0,prev='';
+    function keyFor(index,half) {
+      const groups=runner.groups[index];
+      return groups[half].length+' planted ('+groups[half].join(', ')+'). '+
+        groups[1-half].length+' lifted ('+groups[1-half].join(', ')+').';
+    }
+    // Draw the small comparison diagrams with the very same foot groups.
+    function icons(half) {
+      modes.forEach((btn,i)=>{
+        const svg=btn.querySelector('svg');
+        const points=runner.pose(i,half ? .75 : .25).legs;
+        while(svg.firstChild)svg.removeChild(svg.firstChild);
+        points.forEach(({toe:[x,y],down})=>{
+          const dot=document.createElementNS('http://www.w3.org/2000/svg','circle');
+          dot.setAttribute('cx',24+x*.108);dot.setAttribute('cy',24+y*.108);
+          dot.setAttribute('r',down?3.52:2.95);
+          dot.setAttribute('fill',down?'#59f3cf':'none');
+          if(!down){dot.setAttribute('stroke','#ffd18b');dot.setAttribute('stroke-width','1.65');}
+          svg.appendChild(dot);
+        });
+      });
+    }
+    function render(){
+      const half=t>=.5&&t<1?1:0;
+      const signature=mode+'-'+half;
+      const n=runner.groups[mode][half].length;
+      if(prev!==signature){
+        key[0].textContent=n+' planted';
+        key[1].textContent=runner.groups[mode][1-half].length+' lifted';
+        canvas.setAttribute('aria-label','A tarantula from above. '+keyFor(mode,half));
+        icons(half);prev=signature;
+      }
+      ctx.setTransform(canvas.width/480,0,0,canvas.height/448,0,0);
+      runner.draw(ctx,mode,t,{labels:ids.checked,connect:lines.checked});
+      const pos=Math.floor(t*100);
+      scrub.value=pos;scrub.style.setProperty('--t',pos+'%');
+      scrub.setAttribute('aria-valuetext',pos+'% of one stride. '+keyFor(mode,half));
+    }
+    function tick(now){
+      request=0;
+      if(!playing||document.hidden||!visible){last=0;return;}
+      if(last){
+        t=(t+Math.min(75,now-last)*rate/2400)%1;
+        render();
+      }
+      last=now; request=requestAnimationFrame(tick);
+    }
+    function resume(){
+      if(request)cancelAnimationFrame(request);
+      last=request=0;
+      if(playing&&!document.hidden&&visible)request=requestAnimationFrame(tick);
+    }
+    function setPlay(on){
+      if(stage)guide(0);
+      playing=on;
+      const title=on?'Pause':'Play';
+      play.setAttribute('aria-label',title);play.title=title;
+      play.querySelector('span').textContent=title;
+      play.querySelector('path').setAttribute('d',on?'M4 2h3v14H4zM11 2h3v14h-3z':'M4 1.5l12 7.5-12 7.5z');
+      resume();
+    }
+    function describe(){
+      status.textContent=(stage?prompt.textContent+' ':'')+keyFor(mode,t>=.5&&t<1?1:0);
+    }
+    function select(index){
+      mode=index;
+      modes.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)));
+      note.textContent=messages[mode];
+      render();
+    }
+    // Use the same point in the stride to isolate the difference in phasing.
+    compare.addEventListener('click',()=>{
+      const target=stage===1?2:1;
+      setPlay(false);t=.25;lines.checked=ids.checked=true;
+      select(target===1?2:1);guide(target);describe();
+    });
+    modes.forEach((b,i)=>b.addEventListener('click',()=>{
+      if(stage)guide(i===2?1:i===1?2:0);
+      select(i);describe();
+    }));
+    play.addEventListener('click',()=>{setPlay(!playing);if(!playing)describe();});
+    canvas.addEventListener('click',()=>play.click());
+    next.addEventListener('click',()=>{setPlay(false);t=(t+.5)%1;render();describe();});
+    slow.addEventListener('click',()=>{rate=rate===1 ? .5 : 1;slow.setAttribute('aria-pressed',String(rate===.5));});
+    scrub.addEventListener('pointerdown',()=>setPlay(false));
+    scrub.addEventListener('input',()=>{setPlay(false);t=Number(scrub.value)/100;render();});
+    scrub.addEventListener('change',describe);
+    for(const toggle of [ids,lines]) toggle.addEventListener('change',render);
+    document.addEventListener('visibilitychange',resume);
+    if(reduce.addEventListener)reduce.addEventListener('change',event=>{if(event.matches)setPlay(false);});
+    if('IntersectionObserver' in window){
+      const observer=new IntersectionObserver(entries=>{
+        visible=entries[entries.length-1].isIntersecting;resume();
+      });observer.observe(root);
+    }
+    // Keep a useful static figure until the first frame has actually drawn.
+    select(0);get('.gt-grid').hidden=false;note.hidden=false;lesson.hidden=false;get('.gt-static').hidden=true;
+    setPlay(playing);
+
+  })();
+  </script>
+</figure>

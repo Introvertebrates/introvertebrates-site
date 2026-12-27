@@ -28,6 +28,8 @@
   <link rel="stylesheet" href="assets/learn.css?v=20261226diagram">
   <link rel="stylesheet" href="/assets/site-search.css">
   <script src="/assets/site-search.js" defer></script>
+  <link rel="stylesheet" href="assets/learn/spider-comparison.css?v=78b73ca2">
+  <script src="assets/learn/spider-comparison.js?v=78b73ca2" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -194,19 +196,81 @@
     </div>
   </section>
 
-  <section class="learn-section" aria-labelledby="lineages-title">
+  <section class="learn-section" id="lineages" aria-labelledby="lineages-title">
     <div class="learn-shell">
       <header class="learn-section-heading">
-        <div><p class="eyebrow">Two major lineages</p><h2 id="lineages-title">Tarantulas are not less “true” than other spiders.</h2></div>
-        <p>“True spider” is sometimes used informally for Araneomorphae, but it can give the wrong impression. Tarantulas, many trapdoor spiders, and their mygalomorph relatives are every bit as much members of the spider order Araneae.</p>
+        <div><p class="eyebrow">Two major lineages</p><h2 id="lineages-title">Tarantulas and “true spiders”</h2></div>
+        <p>If a jumping spider is a “true spider”, what does that make Sabrina? She’s every bit as much a spider as the little zebra jumper. Have a look at what happens when they fold their fangs away.</p>
       </header>
+
+      <div class="iv-compare" role="region" aria-label="Interactive comparison of spider anatomy" data-iv-compare>
+        <figure class="ivc-static">
+          <a href="assets/learn/spider-comparison.webp"><img src="assets/learn/spider-comparison.webp" loading="lazy" decoding="async" width="1560" height="990" alt="Sabrina’s two fangs fold back underneath her jaws. A zebra jumping spider’s fangs move towards one another. Both spiders have a pair of pedipalps beside the jaws."></a>
+          <figcaption>The small drawings show one of Sabrina’s fangs from the side and both of the jumping spider’s fangs from the front. The dotted lines trace the tips. Each spider is enlarged separately.</figcaption>
+        </figure>
+        <div class="ivc-body" hidden>
+          <div class="ivc-modes" role="group" aria-label="Choose a feature">
+            <button type="button" data-mode="0" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v5c0 5-1 9-4 13 1-6-1-11-3-14zM21 3h-7v5c0 5 1 9 4 13-1-6 1-11 3-14z"/></svg>Fangs</button>
+            <button type="button" data-mode="1" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5 5 4 2 11l3 7m9-13 5-1 3 7-3 7M9 9l-2 3 2 7m6-10 2 3-2 7"/><circle cx="5" cy="19" r="1.35"/><circle cx="19" cy="19" r="1.35"/></svg>Pedipalps</button>
+            <button type="button" data-mode="2" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.3" cy="13" r="4.1"/><circle cx="16.7" cy="13" r="4.1"/><circle cx="3" cy="6" r="1.7"/><circle cx="21" cy="6" r="1.7"/></svg>Eyes</button>
+            <button type="button" data-mode="3" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5Q6 3 10 5v14q-3-2-7 0zM21 5q-3-2-7 0v14q4-2 7 0zM5 8h3m-3 3h3m-3 3h3M16 8h3m-3 3h3m-3 3h3"/></svg>Breathing</button>
+          </div>
+          <div class="ivc-duo">
+            <div class="ivc-card">
+              <div class="ivc-id"><small></small><strong></strong><i></i></div>
+              <button type="button" class="ivc-zoom">
+                <canvas width="520" height="504" role="img"></canvas>
+                <span class="ivc-bar"><span class="ivc-angle"></span>
+                <span class="ivc-expand"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v4m8-4h4v4M8 16H4v-4m8 4h4v-4"/></svg><span>Show both</span></span></span>
+              </button>
+            </div>
+            <div class="ivc-card">
+              <div class="ivc-id"><small></small><strong></strong><i></i></div>
+              <button type="button" class="ivc-zoom">
+                <canvas width="520" height="504" role="img"></canvas>
+                <span class="ivc-bar"><span class="ivc-angle"></span>
+                <span class="ivc-expand"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v4m8-4h4v4M8 16H4v-4m8 4h4v-4"/></svg><span>Show both</span></span></span>
+              </button>
+            </div>
+          </div>
+          <div class="ivc-actions">
+            <div class="ivc-move" role="group" aria-label="Fang movement">
+              <button type="button" class="ivc-play"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3h3v14H5zM12 3h3v14h-3z"/></svg><span>Pause</span></button>
+              <label class="ivc-track"><span>Open</span><input type="range" aria-label="Fold both spiders’ fangs" min="0" max="100" value="0" step="1" autocomplete="off"><span>Folded</span></label>
+            </div>
+            <div class="ivc-parts" role="group" aria-label="Select a detail" hidden></div>
+            <button type="button" class="ivc-swap">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h17l-5-5m6 13H4l5 5"/></svg><span>Try my <i>Linothele fallax</i></span>
+            </button>
+          </div>
+          <div class="ivc-caption" aria-live="polite" aria-atomic="true">
+            <strong class="ivc-what"></strong>
+            <p class="ivc-detail"></p>
+            <p class="ivc-extra" hidden></p>
+          </div>
+        </div>
+        <details class="ivc-notes">
+          <summary>About the drawings and sources</summary>
+          <div>
+            <p>I’ve used <a href="https://introvertebrates.com/species/sabrina-brachypelma-hamorii.html">Sabrina</a>, my Mexican red-knee tarantula, and <a href="https://introvertebrates.com/species/linothele-fallax.html">my <i>Linothele fallax</i></a> as examples of mygalomorphs. The zebra jumping spider is an araneomorph. “True spiders” is an informal name you might come across for that group. All three belong to the order Araneae.</p>
+            <p>These are simplified drawings of the species. I’ve enlarged each one separately. The movement shows how the fangs hinge, with the jaw bases held still. The dotted lines follow the tips. The timing is illustrative. A real bite involves the rest of the spider as well.</p>
+            <p>The face drawings focus on the front legs and pedipalps. I’ve left the other legs in shadow on Sabrina and out of the other two drawings. The eye maps flatten a curved surface and magnify the small eye clusters. The underside drawings show the abdomen with the front of the spider facing up. I’ve drawn just a few layers in each book lung and a few branches of the tracheae. Other organs are left out.</p>
+            <ul>
+              <li><a href="https://australian.museum/learn/species-identification/ask-an-expert/what-is-a-spiders/">Australian Museum</a> on jaws, pedipalps and breathing.</li>
+              <li><a href="https://doi.org/10.1071/IS16023">Mendoza and Francke</a> on <i>Brachypelma hamorii</i> and <a href="https://doi.org/10.5252/zoosystema2021v43a10">Drolshagen and Bäckstam</a> on <i>Linothele fallax</i>.</li>
+              <li><a href="https://animaldiversity.org/accounts/Salticus_scenicus/">Animal Diversity Web</a> on the zebra jumping spider and <a href="https://britishspiders.org.uk/system/files/2020-12/Course_notes_British_spider_families.pdf#page=19">British Arachnological Society</a> on the eye pattern of jumping spiders.</li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/18088909/">Schmitz and Perry</a> on the breathing organs of jumping spiders and <a href="https://doi.org/10.1242/jeb.204.24.4321">Schmitz</a> on breathing in <i>Salticus scenicus</i>.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
 
       <div class="lineage-comparison">
         <article class="lineage-card">
           <p class="lineage-label">Mygalomorphae</p>
           <h3>Tarantulas, many trapdoor spiders, funnel-web spiders, and relatives</h3>
           <dl>
-            <div><dt>Chelicerae</dt><dd>Arranged roughly parallel to one another rather than opposing like pincers.</dd></div>
+            <div><dt>Chelicerae</dt><dd>The bases point forwards. The fangs fold back underneath them, side by side.</dd></div>
             <div><dt>Respiration</dt><dd>Usually two pairs of book lungs.</dd></div>
             <div><dt>Silk and lifestyle</dt><dd>Many are sedentary burrow or retreat dwellers. Their silk may look simple, but it can extend the animal’s sensory world and play a direct role in prey capture.</dd></div>
           </dl>
@@ -223,18 +287,7 @@
         </article>
       </div>
 
-      <div class="lineage-illustrations" aria-label="Simplified comparisons of the two major spider lineages">
-        <figure>
-          <img src="assets/learn/lineages-pedipalps.webp" alt="Simplified front-view comparison of pedipalps in an araneomorph spider and a tarantula" width="1024" height="1536" loading="lazy" decoding="async">
-          <figcaption>Pedipalps and walking legs · simplified comparison</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/learn/lineages-chelicerae.webp" alt="Simplified comparison of opposing araneomorph chelicerae and parallel tarantula chelicerae" width="1024" height="1536" loading="lazy" decoding="async">
-          <figcaption>Chelicerae and fang orientation · simplified comparison</figcaption>
-        </figure>
-      </div>
-
-      <aside class="lineage-note" aria-label="Terminology and illustration note"><strong>Better than “primitive”:</strong> mygalomorphs are an early-branching living lineage that retains several ancestral features. They are modern animals with their own long evolutionary history, not unfinished versions of araneomorphs. The illustrations above are explanatory comparisons, not to scale, and cannot show the variation within either lineage.</aside>
+      <aside class="lineage-note" aria-label="Terminology and illustration note">You might also hear mygalomorphs described as “primitive”. They’ve kept some features that go back a long way in spider evolution, but they’ve been evolving just as long as araneomorphs. The drawings show three examples, each enlarged separately.</aside>
       <p class="lineage-sources">Read the primary literature: <a href="https://academic.oup.com/sysbio/article/69/4/671/5570998" target="_blank" rel="noopener noreferrer">Opatova et al. - Mygalomorphae phylogeny and evolution</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4768681/" target="_blank" rel="noopener noreferrer">Garrison et al. - the spider tree of life</a>; <a href="https://academic.oup.com/icb/article/57/3/510/4077010" target="_blank" rel="noopener noreferrer">Sharma - book-lung evolution</a>; <a href="https://academic.oup.com/gbe/article/18/4/evag081/8643931" target="_blank" rel="noopener noreferrer">Hedin et al. - a tarantula genome compared across spider evolution</a>.</p>
     </div>
   </section>

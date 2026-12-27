@@ -57,6 +57,8 @@
   <link rel="stylesheet" href="assets/anatomy.css?v=20261226macro2">
   <link rel="stylesheet" href="/assets/site-search.css">
   <script src="/assets/site-search.js" defer></script>
+  <link rel="stylesheet" href="assets/learn/spider-comparison.css?v=78b73ca2">
+  <script src="assets/learn/spider-comparison.js?v=78b73ca2" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -600,7 +602,69 @@
 
     <section class="anatomy-section" id="lineages" aria-labelledby="lineages-title">
       <div class="learn-shell">
-        <header class="anatomy-heading"><div><p class="eyebrow">Two major lineages</p><h2 id="lineages-title">Which way do the fangs move?</h2></div><p>You’ve probably noticed there are quite a few tarantulas on this page. Have a look at the drawing below. Which way do a tarantula’s fangs move when it bites? How about an orb-weaver’s?</p></header>
+        <header class="anatomy-heading"><div><p class="eyebrow">Two major lineages</p><h2 id="lineages-title">Which way do the fangs move?</h2></div><p>I’ve put Sabrina next to a zebra jumping spider. Pause the animation and move the slider. Which way do their fangs fold? You can also swap Sabrina for my <i>Linothele fallax</i>.</p></header>
+        <div class="iv-compare" role="region" aria-label="Interactive comparison of spider anatomy" data-iv-compare>
+          <figure class="ivc-static">
+            <a href="assets/learn/spider-comparison.webp"><img src="assets/learn/spider-comparison.webp" loading="lazy" decoding="async" width="1560" height="990" alt="Sabrina’s two fangs fold back underneath her jaws. A zebra jumping spider’s fangs move towards one another. Both spiders have a pair of pedipalps beside the jaws."></a>
+            <figcaption>The small drawings show one of Sabrina’s fangs from the side and both of the jumping spider’s fangs from the front. The dotted lines trace the tips. Each spider is enlarged separately.</figcaption>
+          </figure>
+          <div class="ivc-body" hidden>
+            <div class="ivc-modes" role="group" aria-label="Choose a feature">
+              <button type="button" data-mode="0" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v5c0 5-1 9-4 13 1-6-1-11-3-14zM21 3h-7v5c0 5 1 9 4 13-1-6 1-11 3-14z"/></svg>Fangs</button>
+              <button type="button" data-mode="1" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5 5 4 2 11l3 7m9-13 5-1 3 7-3 7M9 9l-2 3 2 7m6-10 2 3-2 7"/><circle cx="5" cy="19" r="1.35"/><circle cx="19" cy="19" r="1.35"/></svg>Pedipalps</button>
+              <button type="button" data-mode="2" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.3" cy="13" r="4.1"/><circle cx="16.7" cy="13" r="4.1"/><circle cx="3" cy="6" r="1.7"/><circle cx="21" cy="6" r="1.7"/></svg>Eyes</button>
+              <button type="button" data-mode="3" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5Q6 3 10 5v14q-3-2-7 0zM21 5q-3-2-7 0v14q4-2 7 0zM5 8h3m-3 3h3m-3 3h3M16 8h3m-3 3h3m-3 3h3"/></svg>Breathing</button>
+            </div>
+            <div class="ivc-duo">
+              <div class="ivc-card">
+                <div class="ivc-id"><small></small><strong></strong><i></i></div>
+                <button type="button" class="ivc-zoom">
+                  <canvas width="520" height="504" role="img"></canvas>
+                  <span class="ivc-bar"><span class="ivc-angle"></span>
+                  <span class="ivc-expand"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v4m8-4h4v4M8 16H4v-4m8 4h4v-4"/></svg><span>Show both</span></span></span>
+                </button>
+              </div>
+              <div class="ivc-card">
+                <div class="ivc-id"><small></small><strong></strong><i></i></div>
+                <button type="button" class="ivc-zoom">
+                  <canvas width="520" height="504" role="img"></canvas>
+                  <span class="ivc-bar"><span class="ivc-angle"></span>
+                  <span class="ivc-expand"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v4m8-4h4v4M8 16H4v-4m8 4h4v-4"/></svg><span>Show both</span></span></span>
+                </button>
+              </div>
+            </div>
+            <div class="ivc-actions">
+              <div class="ivc-move" role="group" aria-label="Fang movement">
+                <button type="button" class="ivc-play"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3h3v14H5zM12 3h3v14h-3z"/></svg><span>Pause</span></button>
+                <label class="ivc-track"><span>Open</span><input type="range" aria-label="Fold both spiders’ fangs" min="0" max="100" value="0" step="1" autocomplete="off"><span>Folded</span></label>
+              </div>
+              <div class="ivc-parts" role="group" aria-label="Select a detail" hidden></div>
+              <button type="button" class="ivc-swap">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h17l-5-5m6 13H4l5 5"/></svg><span>Try my <i>Linothele fallax</i></span>
+              </button>
+            </div>
+            <div class="ivc-caption" aria-live="polite" aria-atomic="true">
+              <strong class="ivc-what"></strong>
+              <p class="ivc-detail"></p>
+              <p class="ivc-extra" hidden></p>
+            </div>
+          </div>
+          <details class="ivc-notes">
+            <summary>About the drawings and sources</summary>
+            <div>
+              <p>I’ve used <a href="https://introvertebrates.com/species/sabrina-brachypelma-hamorii.html">Sabrina</a>, my Mexican red-knee tarantula, and <a href="https://introvertebrates.com/species/linothele-fallax.html">my <i>Linothele fallax</i></a> as examples of mygalomorphs. The zebra jumping spider is an araneomorph. “True spiders” is an informal name you might come across for that group. All three belong to the order Araneae.</p>
+              <p>These are simplified drawings of the species. I’ve enlarged each one separately. The movement shows how the fangs hinge, with the jaw bases held still. The dotted lines follow the tips. The timing is illustrative. A real bite involves the rest of the spider as well.</p>
+              <p>The face drawings focus on the front legs and pedipalps. I’ve left the other legs in shadow on Sabrina and out of the other two drawings. The eye maps flatten a curved surface and magnify the small eye clusters. The underside drawings show the abdomen with the front of the spider facing up. I’ve drawn just a few layers in each book lung and a few branches of the tracheae. Other organs are left out.</p>
+              <ul>
+                <li><a href="https://australian.museum/learn/species-identification/ask-an-expert/what-is-a-spiders/">Australian Museum</a> on jaws, pedipalps and breathing.</li>
+                <li><a href="https://doi.org/10.1071/IS16023">Mendoza and Francke</a> on <i>Brachypelma hamorii</i> and <a href="https://doi.org/10.5252/zoosystema2021v43a10">Drolshagen and Bäckstam</a> on <i>Linothele fallax</i>.</li>
+                <li><a href="https://animaldiversity.org/accounts/Salticus_scenicus/">Animal Diversity Web</a> on the zebra jumping spider and <a href="https://britishspiders.org.uk/system/files/2020-12/Course_notes_British_spider_families.pdf#page=19">British Arachnological Society</a> on the eye pattern of jumping spiders.</li>
+                <li><a href="https://pubmed.ncbi.nlm.nih.gov/18088909/">Schmitz and Perry</a> on the breathing organs of jumping spiders and <a href="https://doi.org/10.1242/jeb.204.24.4321">Schmitz</a> on breathing in <i>Salticus scenicus</i>.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+
         <div class="lineage-anatomy-grid">
           <article class="lineage-anatomy-card">
             <figure><a class="macro-link" href="assets/species/acanthoscurria-geniculata/alma-full-body.jpg" aria-label="Enlarge Alma’s full body" data-look="Alma · Brazilian white knee"><img src="assets/species/acanthoscurria-geniculata/alma-full-body.jpg" alt="Alma, my Acanthoscurria geniculata, with the pale bands on her legs clearly visible" width="1600" height="898" loading="lazy" decoding="async"></a><figcaption><a href="species/acanthoscurria-geniculata.html">Meet Alma</a> · <i>Acanthoscurria geniculata</i></figcaption></figure>
@@ -613,7 +677,6 @@
             <div><p class="lineage-label">Araneomorphae</p><h3>Most described spiders</h3><ul><li>Chelicerae oppose one another with an inward, pincer-like action.</li><li>Most have one pair of book lungs plus tracheae.</li><li>Body proportions, eye patterns, spinnerets, claws, and web use are extremely diverse.</li></ul></div>
           </article>
         </div>
-        <figure class="lineage-comparison-plate"><a class="macro-link" href="assets/learn/lineages-chelicerae.webp" aria-label="Enlarge the comparison of fang movements" data-look="Fang movement in two spider lineages."><img src="assets/learn/lineages-chelicerae.webp" alt="Simplified white-on-black comparison of opposing araneomorph chelicerae and parallel tarantula chelicerae" width="1024" height="1536" loading="lazy" decoding="async"></a><figcaption>Fangs seen from the front. This simplified drawing shows the direction of movement.</figcaption></figure>
         <aside class="anatomy-caution lineage-caution"><strong>Terminology:</strong> “true spider” is sometimes used informally for araneomorphs, but tarantulas and other mygalomorphs are equally members of the order Araneae.</aside>
       </div>
     </section>

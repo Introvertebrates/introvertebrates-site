@@ -26,7 +26,7 @@
         "description": "Where is a spider’s heart? Explore interactive body maps, a labelled side view of a tarantula’s organs and my close-ups of eyes, fangs and legs.",
         "image": ["https://introvertebrates.com/assets/collection/alma-acanthoscurria-geniculata.jpg", "https://introvertebrates.com/assets/anatomy/tarantula-internal-organs.png"],
         "datePublished": "2026-08-10",
-        "dateModified": "2026-12-26",
+        "dateModified": "2026-12-27",
         "author": {"@type": "Organization", "name": "Introvertebrates", "url": "https://introvertebrates.com/"},
         "publisher": {"@type": "Organization", "name": "Introvertebrates", "url": "https://introvertebrates.com/", "logo": {"@type": "ImageObject", "url": "https://introvertebrates.com/Only%20spider.png"}}
       },
@@ -59,6 +59,8 @@
   <script src="/assets/site-search.js" defer></script>
   <link rel="stylesheet" href="assets/learn/spider-comparison.css?v=78b73ca2">
   <script src="assets/learn/spider-comparison.js?v=eb03743a" defer></script>
+  <link rel="stylesheet" href="assets/learn/moult.css?v=94692c7c">
+  <script src="assets/learn/moult.js?v=603033c5" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -84,7 +86,7 @@
     <nav class="anatomy-index learn-shell" id="guide-index" aria-label="Spider anatomy guide">
       <span class="anatomy-index-label">In this guide</span>
       <div class="anatomy-index-links">
-        <a href="#body-map">Body map</a><a href="#front-end">Eyes &amp; mouthparts</a><a href="#eye-patterns">Eye patterns</a><a href="#legs">Legs</a><a href="#in-motion">In motion</a><a href="#senses">Senses</a><a href="#silk">Silk</a><a href="#respiration">Respiration</a><a href="#internal-anatomy">Inside</a><a href="#molting">Molting</a><a href="#lineages">Two lineages</a><a href="#sexual-anatomy">Sexual anatomy</a>
+        <a href="#body-map">Body map</a><a href="#front-end">Eyes &amp; mouthparts</a><a href="#eye-patterns">Eye patterns</a><a href="#legs">Legs</a><a href="#in-motion">In motion</a><a href="#senses">Senses</a><a href="#silk">Silk</a><a href="#respiration">Respiration</a><a href="#internal-anatomy">Inside</a><a href="#molting">Moulting</a><a href="#lineages">Two lineages</a><a href="#sexual-anatomy">Sexual anatomy</a>
       </div>
     </nav>
 
@@ -586,17 +588,78 @@
       </div>
     </section>
 
-    <section class="anatomy-section anatomy-section-deep" id="molting" aria-labelledby="molting-title">
-      <div class="learn-shell molt-layout">
-        <figure class="anatomy-photo-frame molt-photo"><a class="macro-link" href="assets/anatomy/brachypelma-auratum-molting.jpg" aria-label="Enlarge a Brachypelma auratum molting" data-look="Brachypelma auratum · Moulting"><img src="assets/anatomy/brachypelma-auratum-molting.jpg" alt="Brachypelma auratum lying on its back while emerging from its old exoskeleton during a molt" width="1600" height="1000" loading="lazy" decoding="async"></a><figcaption><a href="species/brachypelma-auratum.html"><i>Brachypelma auratum</i></a> on its back in the middle of a molt</figcaption></figure>
-        <div class="molt-copy">
-          <p class="eyebrow">Growth and molting</p>
-          <h2 id="molting-title">To grow, a spider leaves its skeleton behind.</h2>
-          <p>The exoskeleton cannot expand continuously. A new cuticle forms beneath the old one, the old cuticle opens, and the spider gradually withdraws. It then expands before the new covering hardens.</p>
-          <a class="guide-short" href="https://www.youtube.com/shorts/kiWHQJeJaBc" target="_blank" rel="noopener noreferrer"><span><small>YouTube Short</small>What does a spider have instead of bones?</span></a>
-          <ol class="molt-steps"><li><span>01</span><div><strong>Preparation</strong><p>A new cuticle develops beneath the old exoskeleton.</p></div></li><li><span>02</span><div><strong>Separation</strong><p>The old cuticle splits and the spider pulls its appendages free.</p></div></li><li><span>03</span><div><strong>Expansion</strong><p>The soft new body is expanded before hardening.</p></div></li><li><span>04</span><div><strong>Recovery</strong><p>Movement and feeding remain limited while the new cuticle and fangs harden.</p></div></li></ol>
-          <p class="anatomy-caution">Many tarantulas molt on their backs. The posture alone is not proof of death; unnecessary disturbance can injure a vulnerable animal.</p>
+    <section class="anatomy-section anatomy-section-deep iv-moult" id="molting" aria-labelledby="molting-title">
+      <div class="learn-shell">
+        <header class="em-head">
+          <p class="eyebrow">Growth and moulting</p>
+          <h2 id="molting-title">How does a tarantula moult?</h2>
+          <p>Getting all eight legs out of an old exoskeleton is quite a feat in itself. Then there are the pedipalps. And the fangs.</p>
+        </header>
+        <div class="em-home">
+          <div class="em-demo" data-moult role="region" aria-label="Interactive tarantula moult">
+            <div class="em-visual">
+              <img class="em-poster" src="assets/learn/moult.webp" alt="A tarantula on its back withdrawing its legs from the old exoskeleton, which is folding back to the left." width="1200" height="792" decoding="async" loading="lazy">
+              <canvas class="em-main" width="1000" height="660" hidden role="img" aria-label="Tarantula moulting sequence"></canvas>
+              <span class="em-orientation" hidden><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" stroke="currentColor" fill="none" stroke-width="1.2"/><circle cx="10" cy="10" r="2.3" fill="currentColor"/></svg><span></span></span>
+              <button class="em-pop" type="button" hidden aria-label="Enlarge animation" title="Enlarge animation" aria-haspopup="dialog"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/><path class="em-cross" d="M5 5L19 19M5 19L19 5"/></svg></button>
+              <i class="em-species">Brachypelma auratum</i>
+            </div>
+            <div class="em-player" hidden>
+              <button class="em-play" type="button" aria-label="Play moult" title="Play moult"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="em-triangle" d="M6 4.4Q6 2.7 7.6 3.6L20 11Q21.6 12 20 13L7.6 20.4Q6 21.3 6 19.6Z"/><path class="em-pause" d="M5 4h5v16H5zm9 0h5v16h-5z"/><path class="em-replay" stroke="currentColor" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" d="M4 10a8.4 8.4 0 1 1 .8 7M4 4v6h6"/></svg></button>
+              <div class="em-timeline">
+                <div class="em-rail" aria-hidden="true"><span></span><b style="left:15.1%"></b><b style="left:33%"></b><b style="left:64.5%"></b><b style="left:81.5%"></b></div>
+                <input aria-label="Scrub through the moult" type="range" min="0" max="1000" step="1" value="0">
+              </div>
+              <span class="em-time" aria-hidden="true">0:00 / 0:24</span>
+              <button type="button" class="em-rate" aria-label="Half speed" aria-pressed="false" title="Half speed">½×</button>
+            </div>
+            <div class="em-chapters" role="group" aria-label="Jump to a stage" hidden>
+              <button type="button" data-em-stage="0" aria-pressed="true"><b aria-hidden="true">01</b><span>Premoult</span></button>
+              <button type="button" data-em-stage="1" aria-pressed="false"><b aria-hidden="true">02</b><span>Separation</span></button>
+              <button type="button" data-em-stage="2" aria-pressed="false"><b aria-hidden="true">03</b><span>Extraction</span></button>
+              <button type="button" data-em-stage="3" aria-pressed="false"><b aria-hidden="true">04</b><span>Expansion</span></button>
+              <button type="button" data-em-stage="4" aria-pressed="false"><b aria-hidden="true">05</b><span>Hardening</span></button>
+            </div>
+            <div class="em-focus" role="group" aria-label="Highlight part of the illustration" hidden>
+              <span>Highlight</span>
+              <div>
+                <button type="button" data-em-mode="both" aria-pressed="true">Both</button>
+                <button type="button" data-em-mode="new" aria-pressed="false"><b></b>Spider</button>
+                <button type="button" data-em-mode="old" aria-pressed="false"><b></b>Old shell</button>
+              </div>
+            </div>
+            <div class="em-notes">
+              <div class="em-description" aria-live="polite" aria-atomic="true">
+                <div class="em-step"><p class="em-number">1 / 5 · Premoult</p><h3>A tight fit</h3><p>How do you fit a larger exoskeleton inside a smaller one? The new outer layer, called the cuticle, forms in folds underneath the old one.</p></div>
+                <div class="em-step"><p class="em-number">2 / 5 · Separation</p><h3>The shell opens</h3><p>Many tarantulas turn onto their backs to moult. The old shell splits along the sides and the carapace lifts away. That’s the plate covering the front part of the body.</p></div>
+                <div class="em-step"><p class="em-number">3 / 5 · Extraction</p><h3>Eight legs to pull free</h3><p>The spider gradually pulls each leg out of its old covering. The two shorter appendages by the mouth, the pedipalps, have to come out as well.</p></div>
+                <div class="em-step"><p class="em-number">4 / 5 · Expansion</p><h3>Room to grow</h3><p>The spider is out, but its new exoskeleton is still soft. Pressure from the spider’s blood, called haemolymph, helps stretch out the folds.</p></div>
+                <div class="em-step"><p class="em-number">5 / 5 · Hardening</p><h3>Even the fangs change</h3><p>The new fangs are pale at first and darken as they harden. What looks like a second tarantula is the empty exoskeleton, called the exuvia.</p></div>
+              </div>
+              <canvas class="em-detail" width="640" height="292" hidden role="img" aria-label="Moulting detail"></canvas>
+            </div>
+          </div>
         </div>
+        <dialog class="em-dialog" aria-label="Enlarged moulting animation"></dialog>
+        <p class="em-note"><span class="em-hint" hidden>Drag the slider or choose a stage. </span>The drawings are simplified and the timing is compressed. A moult can take hours.</p>
+        <div class="em-real">
+          <figure><a class="macro-link" href="assets/anatomy/brachypelma-auratum-molting.jpg" aria-label="Enlarge the photograph of Brachypelma auratum moulting" data-look="Brachypelma auratum · Moulting"><img src="assets/anatomy/brachypelma-auratum-molting.jpg" alt="Brachypelma auratum lying on its back partway through a moult" width="1600" height="1000" loading="lazy" decoding="async"></a><figcaption><a href="species/brachypelma-auratum.html"><i>Brachypelma auratum</i></a> partway through a moult</figcaption></figure>
+          <div>
+            <p class="eyebrow">From my collection</p>
+            <h3>In the middle of a moult</h3>
+            <p>I took this photo of a <i>Brachypelma auratum</i> I used to keep. Even the old covering of each fang is left behind in the moult.</p>
+            <p class="anatomy-caution">Many tarantulas moult on their backs. If yours is moulting, leave it undisturbed. <a href="spider-health.html#warning-signs">More on moulting and warning signs</a></p>
+            <a class="guide-short" href="https://www.youtube.com/shorts/kiWHQJeJaBc" target="_blank" rel="noopener noreferrer"><span><small>YouTube Short</small>What does a spider have instead of bones?</span></a>
+          </div>
+        </div>
+        <details class="em-sources"><summary>Sources and further reading</summary>
+          <ul>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/34334021/">The spider cuticle and how it expands · Philosophical Transactions of the Royal Society A</a></li>
+            <li><a href="https://australian.museum/learn/collections/museum-archives-library/photographic/ric-bolzan/">Ric Bolzan on photographing a Mexican red-knee tarantula moulting · Australian Museum</a></li>
+            <li><a href="https://www.nationalgeographic.com/animals/article/mexican-red-knee-tarantula-molting-exoskeleton-video">A Mexican red-knee tarantula moulting on video · National Geographic</a></li>
+            <li><a href="https://davethebugguy.org/2026/11/11/so-how-do-tarantulas-grow/">Photographs of a moult and the newly exposed fangs · Dave the Bug Guy</a></li>
+          </ul>
+        </details>
       </div>
     </section>
 

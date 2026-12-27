@@ -1,0 +1,22 @@
+{% assign topic_label = include.label %}
+{% assign topic_slug = site.data.research_topics[topic_label] %}
+{% assign topic_posts = "" | split: "," %}
+{% for paper in include.papers %}
+  {% if paper.category == topic_label or paper.additional_topics contains topic_label %}
+    {% assign topic_posts = topic_posts | push: paper %}
+  {% endif %}
+{% endfor %}
+<article class="research-topic-card" aria-labelledby="topic-{{ topic_slug }}-title">
+  <img class="research-topic-image" src="{{ include.image | escape }}" alt="" width="{{ include.width }}" height="{{ include.height }}" loading="lazy" decoding="async" style="--topic-image-position: {{ include.position }};">
+  <div class="research-topic-card-top">
+    <h3 id="topic-{{ topic_slug }}-title">{{ topic_label | escape }}</h3>
+    <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>
+  </div>
+  <p>{{ include.description | escape }}</p>
+  <ul aria-label="Recent {{ topic_label | escape }} research">
+    {% for topic_post in topic_posts limit: 2 %}
+    <li><a href="{{ topic_post.url | relative_url }}">{{ topic_post.title | escape }}</a></li>
+    {% endfor %}
+  </ul>
+  <a class="research-topic-browse" href="research.html?topic={{ topic_slug }}#research-archive">Browse this topic <span aria-hidden="true">→</span></a>
+</article>

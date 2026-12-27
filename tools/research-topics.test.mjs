@@ -16,10 +16,13 @@ test('the editor, topic cards, filter controls and topic links use the same voca
   const choices = [...read('admin/config.yml').matchAll(/options: (\[[^\n]+?\])/g)]
     .map(m => JSON.parse(m[1]));
   assert.ok(choices.filter(list => list.join('|') === Object.keys(topics).join('|')).length >= 2);
-  for (const [name, slug] of Object.entries(topics)) {
-    assert.ok(page.includes("paper.additional_topics contains '" + name + "'"));
-    assert.ok(page.includes('href="research.html?topic=' + slug + '#research-archive"'));
-  }
+  const card = read('_includes/research-topic-card.html');
+  const labelsOnPage = [...page.matchAll(/include research-topic-card\.html papers=visible_research\s+label="([^"]+)"/g)];
+  assert.deepEqual(labelsOnPage.map(match => match[1]), Object.keys(topics));
+  assert.equal(page.match(/for post in visible_research/g).length, 2);
+  assert.ok(card.includes('paper.category == topic_label or paper.additional_topics contains topic_label'));
+  assert.ok(card.includes('topic_posts | push: paper'));
+  assert.ok(card.includes('href="research.html?topic={{ topic_slug }}#research-archive"'));
   assert.ok(page.includes('include research-topic-links.html paper=post'));
   assert.ok(read('_layouts/research_article.html').includes('include research-topic-links.html paper=page'));
   assert.ok(read('assets/site-search.json').includes('post.additional_topics'));

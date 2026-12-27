@@ -459,102 +459,32 @@
         <p>Some papers fit more than one topic. You’ll find the spider that launches its web like a catapult under both Behaviour and Silk.</p>
       </header>
       <div class="research-topic-grid">
-      {% assign related_posts = site.research | where_exp: "paper", "paper.additional_topics contains 'Behaviour & cognition'" %}
-      {% assign topic_posts = site.research | where: "category", "Behaviour & cognition" | concat: related_posts | uniq | sort: "posted_date" | reverse %}
-      <article class="research-topic-card" aria-labelledby="topic-behaviour-title">
-        <img class="research-topic-image" src="assets/collection/linothele-fallax.jpg" alt="" width="1600" height="898" loading="lazy" decoding="async" style="--topic-image-position: 56%;">
-        <div class="research-topic-card-top">
-          <h3 id="topic-behaviour-title">Behaviour &amp; cognition</h3>
-          <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>
-        </div>
-        <p>Hunting strategies, navigation, sleep and the senses that guide spider behaviour.</p>
-        <ul aria-label="Recent Behaviour &amp; cognition research">
-          {% for topic_post in topic_posts limit: 2 %}
-          <li><a href="{{ topic_post.url | relative_url }}">{{ topic_post.title | escape }}</a></li>
-          {% endfor %}
-        </ul>
-        <a class="research-topic-browse" href="research.html?topic=behaviour#research-archive">Browse this topic <span aria-hidden="true">→</span></a>
-      </article>
-      {% assign related_posts = site.research | where_exp: "paper", "paper.additional_topics contains 'Ecology & conservation'" %}
-      {% assign topic_posts = site.research | where: "category", "Ecology & conservation" | concat: related_posts | uniq | sort: "posted_date" | reverse %}
-      <article class="research-topic-card" aria-labelledby="topic-ecology-title">
-        <img class="research-topic-image" src="assets/media/local-spider-grass.jpg" alt="" width="1600" height="898" loading="lazy" decoding="async" style="--topic-image-position: 39%;">
-        <div class="research-topic-card-top">
-          <h3 id="topic-ecology-title">Ecology &amp; conservation</h3>
-          <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>
-        </div>
-        <p>How spiders interact with habitats, respond to environmental change and face threats.</p>
-        <ul aria-label="Recent Ecology &amp; conservation research">
-          {% for topic_post in topic_posts limit: 2 %}
-          <li><a href="{{ topic_post.url | relative_url }}">{{ topic_post.title | escape }}</a></li>
-          {% endfor %}
-        </ul>
-        <a class="research-topic-browse" href="research.html?topic=ecology#research-archive">Browse this topic <span aria-hidden="true">→</span></a>
-      </article>
-      {% assign related_posts = site.research | where_exp: "paper", "paper.additional_topics contains 'Evolution & genetics'" %}
-      {% assign topic_posts = site.research | where: "category", "Evolution & genetics" | concat: related_posts | uniq | sort: "posted_date" | reverse %}
-      <article class="research-topic-card" aria-labelledby="topic-evolution-title">
-        <img class="research-topic-image" src="assets/collection/helle-idiothele-mira.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" style="--topic-image-position: 49%;">
-        <div class="research-topic-card-top">
-          <h3 id="topic-evolution-title">Evolution &amp; genetics</h3>
-          <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>
-        </div>
-        <p>Genomes, deep ancestry and the features shaped by millions of years of evolution.</p>
-        <ul aria-label="Recent Evolution &amp; genetics research">
-          {% for topic_post in topic_posts limit: 2 %}
-          <li><a href="{{ topic_post.url | relative_url }}">{{ topic_post.title | escape }}</a></li>
-          {% endfor %}
-        </ul>
-        <a class="research-topic-browse" href="research.html?topic=evolution#research-archive">Browse this topic <span aria-hidden="true">→</span></a>
-      </article>
-      {% assign related_posts = site.research | where_exp: "paper", "paper.additional_topics contains 'Taxonomy & discoveries'" %}
-      {% assign topic_posts = site.research | where: "category", "Taxonomy & discoveries" | concat: related_posts | uniq | sort: "posted_date" | reverse %}
-      <article class="research-topic-card" aria-labelledby="topic-taxonomy-title">
-        <img class="research-topic-image" src="assets/collection/ceratogyrus-darlingi.jpg" alt="" width="1600" height="900" loading="lazy" decoding="async" style="--topic-image-position: 50%;">
-        <div class="research-topic-card-top">
-          <h3 id="topic-taxonomy-title">Taxonomy &amp; discoveries</h3>
-          <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>
-        </div>
-        <p>Species discoveries, identification challenges and changing scientific names.</p>
-        <ul aria-label="Recent Taxonomy &amp; discoveries research">
-          {% for topic_post in topic_posts limit: 2 %}
-          <li><a href="{{ topic_post.url | relative_url }}">{{ topic_post.title | escape }}</a></li>
-          {% endfor %}
-        </ul>
-        <a class="research-topic-browse" href="research.html?topic=taxonomy#research-archive">Browse this topic <span aria-hidden="true">→</span></a>
-      </article>
-      {% assign related_posts = site.research | where_exp: "paper", "paper.additional_topics contains 'Venom & defence'" %}
-      {% assign topic_posts = site.research | where: "category", "Venom & defence" | concat: related_posts | uniq | sort: "posted_date" | reverse %}
-      <article class="research-topic-card" aria-labelledby="topic-defence-title">
-        <img class="research-topic-image" src="assets/collection/sabrina-homepage-close.jpg" alt="" width="1568" height="1200" loading="lazy" decoding="async" style="--topic-image-position: 54%;">
-        <div class="research-topic-card-top">
-          <h3 id="topic-defence-title">Venom &amp; defence</h3>
-          <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>
-        </div>
-        <p>Venom, protective structures and the ways arachnids survive attacks.</p>
-        <ul aria-label="Recent Venom &amp; defence research">
-          {% for topic_post in topic_posts limit: 2 %}
-          <li><a href="{{ topic_post.url | relative_url }}">{{ topic_post.title | escape }}</a></li>
-          {% endfor %}
-        </ul>
-        <a class="research-topic-browse" href="research.html?topic=defence#research-archive">Browse this topic <span aria-hidden="true">→</span></a>
-      </article>
-      {% assign related_posts = site.research | where_exp: "paper", "paper.additional_topics contains 'Silk & biomaterials'" %}
-      {% assign topic_posts = site.research | where: "category", "Silk & biomaterials" | concat: related_posts | uniq | sort: "posted_date" | reverse %}
-      <article class="research-topic-card" aria-labelledby="topic-silk-title">
-        <img class="research-topic-image" src="assets/media/orb-weaver-web.jpg" alt="" width="1600" height="898" loading="lazy" decoding="async" style="--topic-image-position: 47%;">
-        <div class="research-topic-card-top">
-          <h3 id="topic-silk-title">Silk &amp; biomaterials</h3>
-          <span class="research-topic-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}article{% else %}articles{% endif %}</span>
-        </div>
-        <p>Spider silk, web mechanics and the molecular designs behind remarkable fibres.</p>
-        <ul aria-label="Recent Silk &amp; biomaterials research">
-          {% for topic_post in topic_posts limit: 2 %}
-          <li><a href="{{ topic_post.url | relative_url }}">{{ topic_post.title | escape }}</a></li>
-          {% endfor %}
-        </ul>
-        <a class="research-topic-browse" href="research.html?topic=silk#research-archive">Browse this topic <span aria-hidden="true">→</span></a>
-      </article>
+        {% comment %}Filter after sorting so papers posted on the same day keep their archive order.{% endcomment %}
+        {% assign visible_research = site.research | sort: "posted_date" | reverse %}
+        {% include research-topic-card.html papers=visible_research
+           label="Behaviour & cognition"
+           image="assets/collection/linothele-fallax.jpg" width="1600" height="898" position="56%"
+           description="Hunting strategies, navigation, sleep and the senses that guide spider behaviour." %}
+        {% include research-topic-card.html papers=visible_research
+           label="Ecology & conservation"
+           image="assets/media/local-spider-grass.jpg" width="1600" height="898" position="39%"
+           description="How spiders interact with habitats, respond to environmental change and face threats." %}
+        {% include research-topic-card.html papers=visible_research
+           label="Evolution & genetics"
+           image="assets/collection/helle-idiothele-mira.jpg" width="1280" height="720" position="49%"
+           description="Genomes, deep ancestry and the features shaped by millions of years of evolution." %}
+        {% include research-topic-card.html papers=visible_research
+           label="Taxonomy & discoveries"
+           image="assets/collection/ceratogyrus-darlingi.jpg" width="1600" height="900" position="50%"
+           description="Species discoveries, identification challenges and changing scientific names." %}
+        {% include research-topic-card.html papers=visible_research
+           label="Venom & defence"
+           image="assets/collection/sabrina-homepage-close.jpg" width="1568" height="1200" position="54%"
+           description="Venom, protective structures and the ways arachnids survive attacks." %}
+        {% include research-topic-card.html papers=visible_research
+           label="Silk & biomaterials"
+           image="assets/media/orb-weaver-web.jpg" width="1600" height="898" position="47%"
+           description="Spider silk, web mechanics and the molecular designs behind remarkable fibres." %}
       </div>
     </section>
 
@@ -602,7 +532,6 @@
       <!-- Server-rendered article links keep the archive crawlable and useful without JavaScript.
            The enhanced filter/sort interface replaces these cards once it loads. -->
       <div class="entry-list" id="entry-list" aria-label="Research summaries">
-        {% assign visible_research = site.research | sort: "posted_date" | reverse %}
         {% for post in visible_research %}
         <article class="entry">
           <div class="entry-dates">
@@ -645,8 +574,7 @@
 
   <script id="research-data" type="application/json" data-fallback-url="assets/data/research-fallback.json">
     [
-      {% assign research_items = site.research | sort: "posted_date" | reverse %}
-      {% for post in research_items %}
+      {% for post in visible_research %}
       {
         "title": {{ post.title | jsonify }},
         "description": {{ post.description | jsonify }},

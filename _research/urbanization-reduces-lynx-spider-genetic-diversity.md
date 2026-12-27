@@ -2,6 +2,8 @@
 title: Urbanization is linked to genetic loss in a common lynx spider
 description: Population sampling across Taiwan finds lower diversity and stronger differentiation along an urban-rural gradient.
 category: Ecology & conservation
+additional_topics:
+  - Evolution & genetics
 posted_date: 2026-08-14
 source_date: 2026-02-25
 summary: "A lynx spider can still turn up in a city even as the local population loses genetic diversity. Among 245 Oxyopes sertatus from 17 sites in central Taiwan, spiders from more built-up places showed less genetic diversity and greater differences between populations."

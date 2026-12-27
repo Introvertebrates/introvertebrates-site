@@ -2,6 +2,7 @@
   const dataElement = document.getElementById("research-data");
   const entryList = document.getElementById("entry-list");
   const filterButtons = Array.from(document.querySelectorAll(".filter-chip"));
+  const topicSelect = document.getElementById("topic-select");
   const sortSelect = document.getElementById("sort-select");
   const searchInput = document.getElementById("research-search-input");
   const resultCount = document.getElementById("research-result-count");
@@ -15,17 +16,10 @@
   let entries = [];
   if (searchInput) searchInput.value = urlParams.get("q") || "";
 
-  const categoryToSlug = (category) => {
-    const categories = {
-      "Behaviour & cognition": "behaviour",
-      "Ecology & conservation": "ecology",
-      "Evolution & genetics": "evolution",
-      "Taxonomy & discoveries": "taxonomy",
-      "Venom & defence": "defence",
-      "Silk & biomaterials": "silk",
-    };
-    return categories[category] || "uncategorised";
-  };
+  // The same controls are available in both the published page and a local preview.
+  const topicSlugs = new Map(filterButtons
+    .filter(button => button.dataset.filter !== "all")
+    .map(button => [button.textContent.trim(), button.dataset.filter]));
 
   const appendText = (parent, tagName, className, text) => {
     const element = document.createElement(tagName);
@@ -38,12 +32,14 @@
   const buildEntry = (entry) => {
     const article = document.createElement("article");
     article.className = "entry";
-    article.dataset.category = categoryToSlug(entry.category);
+    const extras = Array.isArray(entry.additional_topics) ? entry.additional_topics : [];
+    const topics = [...new Set([entry.category, ...extras])].filter(label => topicSlugs.has(label));
+    article.dataset.topics = topics.map(label => topicSlugs.get(label)).join(" ");
     article.dataset.postedDate = entry.posted_date || "";
     article.dataset.sourceDate = entry.source_date || "";
     article.dataset.searchText = [
       entry.title, entry.description, entry.summary, entry.why_it_matters,
-      entry.category, entry.source_name, entry.search_body
+      ...topics, entry.source_name, entry.search_body
     ].filter(Boolean).join(" ").toLocaleLowerCase();
 
     const dates = appendText(article, "div", "entry-dates", "");
@@ -64,7 +60,11 @@
     } else {
       heading.textContent = title;
     }
-    appendText(header, "span", `badge ${article.dataset.category}`, entry.category || "Research");
+    const topicLinks = appendText(header, "div", "entry-topics", "");
+    for (const label of topics) {
+      const link = appendText(topicLinks, "a", "badge", label);
+      link.href = `research.html?topic=${topicSlugs.get(label)}#research-archive`;
+    }
 
     appendText(article, "p", "", entry.summary || "");
     const relevance = appendText(article, "p", "", "");
@@ -104,7 +104,8 @@
     return 0;
   });
 
-  const updateFilterButtons = () => {
+  const updateTopicControls = () => {
+    if (topicSelect) topicSelect.value = activeFilter;
     filterButtons.forEach((button) => {
       const selected = button.dataset.filter === activeFilter;
       button.classList.toggle("active", selected);
@@ -128,7 +129,7 @@
   const renderEntries = () => {
     const words = searchTerm.split(/\s+/).filter(Boolean);
     const filtered = entries.filter((entry) =>
-      (activeFilter === "all" || entry.dataset.category === activeFilter) &&
+      (activeFilter === "all" || entry.dataset.topics.split(" ").includes(activeFilter)) &&
       words.every((word) => entry.dataset.searchText.includes(word))
     );
     const sorted = sortEntries(filtered, activeSort);
@@ -162,14 +163,22 @@
     return Array.isArray(fallbackData) ? fallbackData : [];
   };
 
+  const selectTopic = (slug) => {
+    activeFilter = slug;
+    updateTopicControls();
+    updateAddress();
+    renderEntries();
+  };
+
   filterButtons.forEach((button) => {
-    button.addEventListener("click", () => {
-      activeFilter = button.dataset.filter;
-      updateFilterButtons();
-      updateAddress();
-      renderEntries();
-    });
+    const slug = button.dataset.filter;
+    if (topicSelect) {
+      const label = slug === "all" ? "All topics" : button.textContent.trim();
+      appendText(topicSelect, "option", "", label).value = slug;
+    }
+    button.addEventListener("click", () => selectTopic(slug));
   });
+  if (topicSelect) topicSelect.addEventListener("change", () => selectTopic(topicSelect.value));
 
   if (searchInput) {
     searchInput.addEventListener("input", () => {
@@ -189,7 +198,7 @@
       // Keep the server-rendered archive if the enhanced dataset is unavailable.
       if (sourceData.length === 0 && entryList.children.length > 0) return;
       entries = sourceData.map(buildEntry);
-      updateFilterButtons();
+      updateTopicControls();
       renderEntries();
     })
     .catch(() => {

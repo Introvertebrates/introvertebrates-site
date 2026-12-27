@@ -2,6 +2,8 @@
 title: Invasive brown widow egg sacs largely escape parasitoid wasps
 description: A 2026 field study in Israel found just one parasitized brown-widow egg sac among 1,895, far fewer than in three native widow species.
 category: Ecology & conservation
+additional_topics:
+  - Venom & defence
 posted_date: 2026-09-25
 source_date: 2026-09-19
 summary: "Out of 1,895 brown widow egg sacs, just one had been parasitised. That’s the figure that caught my attention. For three native widow species in the same Israeli survey, the proportion ranged from 7.4% to 23%."

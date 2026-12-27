@@ -6,12 +6,13 @@ layout: null
   "research": [
     {% assign papers = site.research | sort: 'posted_date' | reverse %}
     {% for post in papers %}
+    {% assign more_topics = post.additional_topics | join: ' ' %}
     {
       "title": {{ post.title | jsonify }},
       "detail": {{ post.description | jsonify }},
       "url": {{ post.url | relative_url | jsonify }},
       "image": {{ post.social_image | default: post.feature_image | jsonify }},
-      "terms": {{ post.summary | append: ' ' | append: post.category | jsonify }},
+      "terms": {{ post.summary | append: ' ' | append: post.category | append: ' ' | append: more_topics | jsonify }},
       "body": {{ post.content | strip_html | normalize_whitespace | jsonify }}
     }{% unless forloop.last %},{% endunless %}
     {% endfor %}

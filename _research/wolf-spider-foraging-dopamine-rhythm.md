@@ -3,6 +3,8 @@ title: "What helps a wolf spider hunt on schedule?"
 seo_title: "Dopamine and the daily hunting rhythm of a wolf spider"
 description: "A study of a rice-field wolf spider links daily patterns in gene activity to the brain chemistry that helps it find prey."
 category: Behaviour & cognition
+additional_topics:
+  - Evolution & genetics
 posted_date: 2026-12-11
 source_date: 2026-12-04
 summary: "How long does a wolf spider take to find its prey? In this experiment, the males in the control group took about 71 seconds on average. Males with reduced activity of a gene involved in making dopamine took about 114 seconds."

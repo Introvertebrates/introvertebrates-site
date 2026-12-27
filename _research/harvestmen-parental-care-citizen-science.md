@@ -3,6 +3,8 @@ title: Citizen-science records reshape the story of parental care in harvestmen
 seo_title: "Which harvestmen guard their eggs? Clues from photos"
 description: "Photographs taken by naturalists helped reveal how often mothers and fathers look after harvestman eggs."
 category: Behaviour & cognition
+additional_topics:
+  - Evolution & genetics
 posted_date: 2026-08-12
 last_modified_at: 2026-12-26
 source_date: 2026-06-15

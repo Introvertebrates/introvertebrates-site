@@ -4,6 +4,8 @@ seo_title: Redback spider self-sacrifice may have a simple genetic basis
 seo_description: A 2026 crossing study suggests the redback spider's mating somersault follows a surprisingly simple X-linked inheritance pattern.
 description: A 2026 crossing study suggests the redback spider's mating somersault follows a surprisingly simple X-linked inheritance pattern.
 category: Evolution & genetics
+additional_topics:
+  - Behaviour & cognition
 posted_date: 2026-09-11
 last_modified_at: 2026-12-26
 source_date: 2026-08-12

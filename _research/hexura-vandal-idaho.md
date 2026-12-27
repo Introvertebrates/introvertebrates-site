@@ -4,6 +4,9 @@ seo_title: "Hexura vandal, a new spider species from Idaho"
 seo_description: "A spider found in a damp forest in Idaho looked a little different from the two known Hexura species. What did its DNA tell the researchers?"
 description: Hexura vandal, a newly described mygalomorph from moist Idaho forest, extends its genus far east of its previously known range.
 category: Taxonomy & discoveries
+additional_topics:
+  - Ecology & conservation
+  - Evolution & genetics
 posted_date: 2026-09-04
 source_date: 2026-08-31
 summary: "Until this study, anyone looking for a spider in the genus Hexura would have had two described species to choose from. Then a third turned up in damp conifer forest in north-central Idaho. Both its anatomy and its DNA set Hexura vandal apart."

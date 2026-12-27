@@ -401,7 +401,7 @@
     }
   </style>
   <link rel="stylesheet" href="assets/homepage.css">
-  <link rel="stylesheet" href="assets/research.css?v=20261226-links">
+  <link rel="stylesheet" href="assets/research.css?v=20261227-topics">
   <link rel="stylesheet" href="/assets/site-search.css">
   <script src="/assets/site-search.js" defer></script>
 </head>
@@ -456,10 +456,11 @@
           <p class="eyebrow">Find a thread to follow</p>
           <h2 id="research-topics-title">Explore by topic.</h2>
         </div>
-        <p>Start with the science that interests you. Each topic includes recent discoveries and a link to the full set of articles.</p>
+        <p>Some papers fit more than one topic. You’ll find the spider that launches its web like a catapult under both Behaviour and Silk.</p>
       </header>
       <div class="research-topic-grid">
-      {% assign topic_posts = site.research | where: "category", "Behaviour & cognition" | sort: "posted_date" | reverse %}
+      {% assign related_posts = site.research | where_exp: "paper", "paper.additional_topics contains 'Behaviour & cognition'" %}
+      {% assign topic_posts = site.research | where: "category", "Behaviour & cognition" | concat: related_posts | uniq | sort: "posted_date" | reverse %}
       <article class="research-topic-card" aria-labelledby="topic-behaviour-title">
         <img class="research-topic-image" src="assets/collection/linothele-fallax.jpg" alt="" width="1600" height="898" loading="lazy" decoding="async" style="--topic-image-position: 56%;">
         <div class="research-topic-card-top">
@@ -474,7 +475,8 @@
         </ul>
         <a class="research-topic-browse" href="research.html?topic=behaviour#research-archive">Browse this topic <span aria-hidden="true">→</span></a>
       </article>
-      {% assign topic_posts = site.research | where: "category", "Ecology & conservation" | sort: "posted_date" | reverse %}
+      {% assign related_posts = site.research | where_exp: "paper", "paper.additional_topics contains 'Ecology & conservation'" %}
+      {% assign topic_posts = site.research | where: "category", "Ecology & conservation" | concat: related_posts | uniq | sort: "posted_date" | reverse %}
       <article class="research-topic-card" aria-labelledby="topic-ecology-title">
         <img class="research-topic-image" src="assets/media/local-spider-grass.jpg" alt="" width="1600" height="898" loading="lazy" decoding="async" style="--topic-image-position: 39%;">
         <div class="research-topic-card-top">
@@ -489,7 +491,8 @@
         </ul>
         <a class="research-topic-browse" href="research.html?topic=ecology#research-archive">Browse this topic <span aria-hidden="true">→</span></a>
       </article>
-      {% assign topic_posts = site.research | where: "category", "Evolution & genetics" | sort: "posted_date" | reverse %}
+      {% assign related_posts = site.research | where_exp: "paper", "paper.additional_topics contains 'Evolution & genetics'" %}
+      {% assign topic_posts = site.research | where: "category", "Evolution & genetics" | concat: related_posts | uniq | sort: "posted_date" | reverse %}
       <article class="research-topic-card" aria-labelledby="topic-evolution-title">
         <img class="research-topic-image" src="assets/collection/helle-idiothele-mira.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" style="--topic-image-position: 49%;">
         <div class="research-topic-card-top">
@@ -504,7 +507,8 @@
         </ul>
         <a class="research-topic-browse" href="research.html?topic=evolution#research-archive">Browse this topic <span aria-hidden="true">→</span></a>
       </article>
-      {% assign topic_posts = site.research | where: "category", "Taxonomy & discoveries" | sort: "posted_date" | reverse %}
+      {% assign related_posts = site.research | where_exp: "paper", "paper.additional_topics contains 'Taxonomy & discoveries'" %}
+      {% assign topic_posts = site.research | where: "category", "Taxonomy & discoveries" | concat: related_posts | uniq | sort: "posted_date" | reverse %}
       <article class="research-topic-card" aria-labelledby="topic-taxonomy-title">
         <img class="research-topic-image" src="assets/collection/ceratogyrus-darlingi.jpg" alt="" width="1600" height="900" loading="lazy" decoding="async" style="--topic-image-position: 50%;">
         <div class="research-topic-card-top">
@@ -519,7 +523,8 @@
         </ul>
         <a class="research-topic-browse" href="research.html?topic=taxonomy#research-archive">Browse this topic <span aria-hidden="true">→</span></a>
       </article>
-      {% assign topic_posts = site.research | where: "category", "Venom & defence" | sort: "posted_date" | reverse %}
+      {% assign related_posts = site.research | where_exp: "paper", "paper.additional_topics contains 'Venom & defence'" %}
+      {% assign topic_posts = site.research | where: "category", "Venom & defence" | concat: related_posts | uniq | sort: "posted_date" | reverse %}
       <article class="research-topic-card" aria-labelledby="topic-defence-title">
         <img class="research-topic-image" src="assets/collection/sabrina-homepage-close.jpg" alt="" width="1568" height="1200" loading="lazy" decoding="async" style="--topic-image-position: 54%;">
         <div class="research-topic-card-top">
@@ -534,7 +539,8 @@
         </ul>
         <a class="research-topic-browse" href="research.html?topic=defence#research-archive">Browse this topic <span aria-hidden="true">→</span></a>
       </article>
-      {% assign topic_posts = site.research | where: "category", "Silk & biomaterials" | sort: "posted_date" | reverse %}
+      {% assign related_posts = site.research | where_exp: "paper", "paper.additional_topics contains 'Silk & biomaterials'" %}
+      {% assign topic_posts = site.research | where: "category", "Silk & biomaterials" | concat: related_posts | uniq | sort: "posted_date" | reverse %}
       <article class="research-topic-card" aria-labelledby="topic-silk-title">
         <img class="research-topic-image" src="assets/media/orb-weaver-web.jpg" alt="" width="1600" height="898" loading="lazy" decoding="async" style="--topic-image-position: 47%;">
         <div class="research-topic-card-top">
@@ -562,7 +568,7 @@
       </header>
 
       <div class="controls" role="group" aria-label="Research controls">
-        <div class="filter-row" role="group" aria-label="Research categories">
+        <div class="filter-row" role="group" aria-label="Research topics">
           <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All</button>
           <button type="button" class="filter-chip" data-filter="behaviour" aria-pressed="false">Behaviour &amp; cognition</button>
           <button type="button" class="filter-chip" data-filter="ecology" aria-pressed="false">Ecology &amp; conservation</button>
@@ -572,6 +578,10 @@
           <button type="button" class="filter-chip" data-filter="silk" aria-pressed="false">Silk &amp; biomaterials</button>
         </div>
 
+        <label class="sort-control topic-picker">
+          <span>Topic</span>
+          <select id="topic-select"></select>
+        </label>
         <label class="research-search" for="research-search-input">
           <span>Search articles</span>
           <input id="research-search-input" type="search" placeholder="Try “jumping spider sleep”" autocomplete="off" aria-controls="entry-list">
@@ -601,7 +611,7 @@
           </div>
           <div class="entry-header">
             <div class="entry-title-wrap"><h2><a class="entry-title-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2></div>
-            <span class="badge">{{ post.category | default: 'Research' | escape }}</span>
+            {% include research-topic-links.html paper=post %}
           </div>
           <p>{{ post.summary | escape }}</p>
           <p><strong>Why it matters:</strong> {{ post.why_it_matters | escape }}</p>
@@ -641,6 +651,7 @@
         "title": {{ post.title | jsonify }},
         "description": {{ post.description | jsonify }},
         "category": {{ post.category | jsonify }},
+        "additional_topics": {{ post.additional_topics | jsonify }},
         "posted_date": {{ post.posted_date | date: "%-d %B %Y" | jsonify }},
         "source_date": {{ post.source_date | date: "%-d %B %Y" | jsonify }},
         "summary": {{ post.summary | jsonify }},
@@ -655,7 +666,7 @@
       {% endfor %}
     ]
   </script>
-  <script src="assets/research.js?v=20261226-links" defer></script>
+  <script src="assets/research.js?v=20261227-topics" defer></script>
 </body>
 </html>
 

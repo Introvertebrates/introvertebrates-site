@@ -3,6 +3,8 @@ title: Cellar spiders may solve prey-capture problems with insight
 seo_title: "How do cellar spiders handle several prey at once?"
 description: Cellar spiders used three different ways to manage several flies at once, a pattern that tentatively points to flexible problem-solving rather than a fixed routine.
 category: Behaviour & cognition
+additional_topics:
+  - Silk & biomaterials
 posted_date: 2026-10-02
 source_date: 2026-09-08
 summary: "One fly lands in a cellar spider’s web. While the spider is busy with it, two more arrive. What does it do with the extra flies? In trials with 121 spiders, some left them where they were, some gathered them up and some wrapped two together."

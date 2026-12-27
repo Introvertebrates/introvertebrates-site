@@ -2,6 +2,9 @@
 title: How social spiders catch bigger prey together
 description: Bigger Anelosimus eximius colonies catch larger insects. How much food does that leave for each spider?
 category: Behaviour & cognition
+additional_topics:
+  - Ecology & conservation
+  - Silk & biomaterials
 posted_date: 2026-12-25
 source_date: 2008-08-08
 guide_companion: true

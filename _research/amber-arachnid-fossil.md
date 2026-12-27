@@ -4,6 +4,8 @@ seo_title: "A 35-million-year-old harvestman preserved in amber"
 seo_description: "Two pieces of amber held a male harvestman and a possible female of the same species. What can we tell about them after 35 million years?"
 description: "Two pieces of amber reveal an ancient group of harvestmen that once lived in Europe."
 category: Taxonomy & discoveries
+additional_topics:
+  - Evolution & genetics
 posted_date: 2026-04-21
 source_date: 2026-03-18
 summary: "Two pieces of amber, one from the Baltic and one from Rovno, held a male harvestman and what may be a female of the same species. At roughly 34–38 million years old, Balticolasma wunderlichi gives us the first fossil record of this group of harvestmen, the Ortholasmatinae."

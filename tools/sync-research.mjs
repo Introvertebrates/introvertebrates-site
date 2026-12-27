@@ -5,14 +5,8 @@ import process from 'node:process';
 const root = process.cwd();
 const researchDir = path.join(root, '_research');
 const fallbackPath = path.join(root, 'assets', 'data', 'research-fallback.json');
-const validCategories = new Set([
-  'Behaviour & cognition',
-  'Ecology & conservation',
-  'Evolution & genetics',
-  'Taxonomy & discoveries',
-  'Venom & defence',
-  'Silk & biomaterials',
-]);
+const topicFile = new URL('../_data/research_topics.json', import.meta.url);
+const validCategories = new Set(Object.keys(JSON.parse(fs.readFileSync(topicFile, 'utf8'))));
 const requiredFields = [
   'title',
   'category',
@@ -47,7 +41,23 @@ function parseFrontMatter(filePath) {
     const keyMatch = rawLine.match(/^([A-Za-z0-9_]+):(?:\s*(.*))?$/);
     if (keyMatch) {
       currentKey = keyMatch[1];
+      if (currentKey === 'additional_topics') {
+        // The editor writes a YAML list. Also accept a single-line list in Markdown.
+        const value = (keyMatch[2] ?? '').trim();
+        if (value && !/^\[.*\]$/.test(value)) {
+          throw new Error(`${path.basename(filePath)}: additional_topics must be a list`);
+        }
+        const items = value.slice(1, -1).trim();
+        frontMatter.additional_topics = items ? items.split(',').map(decodeScalar) : [];
+        continue;
+      }
       frontMatter[currentKey] = decodeScalar(keyMatch[2] ?? '');
+      continue;
+    }
+    if (currentKey === 'additional_topics') {
+      const item = rawLine.match(/^\s*-\s+(.+)$/);
+      if (!item) throw new Error(`${path.basename(filePath)}: invalid additional_topics item`);
+      frontMatter.additional_topics.push(decodeScalar(item[1]));
       continue;
     }
     if (/^\s+/.test(rawLine) && currentKey) {
@@ -101,6 +111,13 @@ function buildEntries() {
     if (!validCategories.has(frontMatter.category)) {
       throw new Error(`${filename}: invalid category "${frontMatter.category}"`);
     }
+    const additionalTopics = frontMatter.additional_topics ?? [];
+    const seenTopics = new Set([frontMatter.category]);
+    for (const topic of additionalTopics) {
+      if (!validCategories.has(topic)) throw new Error(`${filename}: unknown topic "${topic}"`);
+      if (seenTopics.has(topic)) throw new Error(`${filename}: repeated topic "${topic}"`);
+      seenTopics.add(topic);
+    }
     try {
       new URL(frontMatter.source_url);
     } catch {
@@ -119,6 +136,7 @@ function buildEntries() {
       title: frontMatter.title,
       description: frontMatter.description || '',
       category: frontMatter.category,
+      ...(additionalTopics.length ? { additional_topics: additionalTopics } : {}),
       posted_date: displayDate(frontMatter.posted_date),
       source_date: displayDate(frontMatter.source_date),
       summary: frontMatter.summary,

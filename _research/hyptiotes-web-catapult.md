@@ -3,6 +3,8 @@ title: This spider turns its web into a spring-loaded catapult
 seo_title: "How Hyptiotes cavatus uses its web as a catapult"
 description: Hyptiotes cavatus launches its triangular web at prey, and a 2025 silk-gene study adds a new chapter to the remarkable mechanism.
 category: Behaviour & cognition
+additional_topics:
+  - Silk & biomaterials
 posted_date: 2026-10-09
 source_date: 2019-05-13
 summary: The triangle-weaver Hyptiotes cavatus tightens its web through repeated movements, stores energy in the silk, and releases it when prey strikes. In a 2019 study, the spider reached peak accelerations of about 79 g; a 2025 follow-up found unusually proline-rich silk proteins that may help explain the web's demanding mechanics.

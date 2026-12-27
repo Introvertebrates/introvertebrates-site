@@ -2,6 +2,8 @@
 title: Hunting style helps explain how spider eye arrangements evolved
 description: A plain-language Introvertebrates summary of a Current Biology study linking spider hunting ecology to repeated changes in eye orientation.
 category: Behaviour & cognition
+additional_topics:
+  - Evolution & genetics
 posted_date: 2026-08-12
 last_modified_at: 2026-12-26
 source_date: 2026-07-02

@@ -3,6 +3,9 @@ title: Meet the trapdoor spider whose home disappears beneath the sea
 seo_title: "A trapdoor spider that lives between the tides in Mauritius"
 description: Idioctis marevallum lives in rock tubes along the Mauritian shore, where waves strike its camouflaged trapdoor and high tide can submerge its home.
 category: Taxonomy & discoveries
+additional_topics:
+  - Ecology & conservation
+  - Silk & biomaterials
 posted_date: 2026-10-30
 last_modified_at: 2026-12-26
 source_date: 2026-04-21

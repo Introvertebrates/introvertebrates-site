@@ -3,6 +3,8 @@ title: "What happens when the spider behind a name goes missing?"
 seo_title: "How Araneus angulatus got a new reference specimen"
 description: "A male orb-weaver collected on a Swedish island now serves as the reference specimen for a spider name first published in 1757."
 category: Taxonomy & discoveries
+additional_topics:
+  - Evolution & genetics
 posted_date: 2026-12-25
 last_modified_at: 2026-12-26
 source_date: 2026-11-10

@@ -260,7 +260,7 @@
     }
   </style>
   <link rel="stylesheet" href="{{ '/assets/homepage.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/research.css' | relative_url }}?v=20261226-links">
+  <link rel="stylesheet" href="{{ '/assets/research.css' | relative_url }}?v=20261227-topics">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -321,7 +321,7 @@
         <span class="meta-item"><span class="meta-label">Posted:</span><span>{{ page.posted_date | date: "%-d %B %Y" }}</span></span>
         <span class="meta-item"><span class="meta-label">Source:</span><span>{{ page.source_date | date: "%-d %B %Y" }}</span></span>
       </div>
-      <div class="badge">{{ page.category }}</div>
+      {% include research-topic-links.html paper=page %}
       <h1>{{ page.title }}</h1>
       <p class="lead">{{ page.summary }}</p>
     </header>

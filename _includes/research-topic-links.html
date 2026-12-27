@@ -1,0 +1,12 @@
+{% assign labels = include.paper.category | split: "|" %}
+{% if include.paper.additional_topics %}
+  {% assign labels = labels | concat: include.paper.additional_topics | uniq %}
+{% endif %}
+<div class="entry-topics">
+  {% for label in labels %}
+    {% assign slug = site.data.research_topics[label] %}
+    {% if slug %}
+      <a class="badge" href="{{ '/research.html' | relative_url }}?topic={{ slug }}#research-archive">{{ label | escape }}</a>
+    {% endif %}
+  {% endfor %}
+</div>

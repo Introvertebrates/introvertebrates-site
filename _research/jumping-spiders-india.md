@@ -3,6 +3,8 @@ title: Researchers describe two new jumping spider species from India
 seo_title: "Two new Mogrus jumping spiders from western India"
 description: "Two new species, a first record for India and the first description of a male add to what we know about Mogrus jumping spiders."
 category: Taxonomy & discoveries
+additional_topics:
+  - Ecology & conservation
 posted_date: 2026-04-18
 last_modified_at: 2026-12-26
 source_date: 2026-04-10

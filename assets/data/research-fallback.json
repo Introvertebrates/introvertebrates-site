@@ -3,6 +3,10 @@
     "title": "How spiders wrap their prey",
     "description": "Across 113 species, researchers traced two ways spiders apply silk to prey and found that several kinds of silk glands contribute.",
     "category": "Behaviour & cognition",
+    "additional_topics": [
+      "Silk & biomaterials",
+      "Evolution & genetics"
+    ],
     "posted_date": "18 December 2026",
     "source_date": "10 December 2026",
     "summary": "Some spiders lay silk directly over their prey with their spinnerets. Others pull silk out with their hind legs and apply it to the prey. Maitry Jani and colleagues compared these techniques across the spider family tree and examined which glands supply the silk.",
@@ -17,6 +21,9 @@
     "title": "What helps a wolf spider hunt on schedule?",
     "description": "A study of a rice-field wolf spider links daily patterns in gene activity to the brain chemistry that helps it find prey.",
     "category": "Behaviour & cognition",
+    "additional_topics": [
+      "Evolution & genetics"
+    ],
     "posted_date": "11 December 2026",
     "source_date": "4 December 2026",
     "summary": "How long does a wolf spider take to find its prey? In this experiment, the males in the control group took about 71 seconds on average. Males with reduced activity of a gene involved in making dopamine took about 114 seconds.",
@@ -31,6 +38,10 @@
     "title": "Sydney funnel-web burrows are shaped by hidden anchors underground",
     "description": "Field surveys and plaster casts reveal how Atrax robustus builds twisting burrows along rocks and tree roots—and why not every funnel-web home has an obvious funnel.",
     "category": "Behaviour & cognition",
+    "additional_topics": [
+      "Ecology & conservation",
+      "Silk & biomaterials"
+    ],
     "posted_date": "20 November 2026",
     "source_date": "15 November 2026",
     "summary": "When a funnel-web disappears down a hole beside a tree, where does the burrow go? Plaster casts showed tunnels following roots and the contours of sandstone before opening into one or sometimes two chambers. The team mapped 170 occupied Sydney funnel-web burrows.",
@@ -45,6 +56,9 @@
     "title": "What happens when the spider behind a name goes missing?",
     "description": "A male orb-weaver collected on a Swedish island now serves as the reference specimen for a spider name first published in 1757.",
     "category": "Taxonomy & discoveries",
+    "additional_topics": [
+      "Evolution & genetics"
+    ],
     "posted_date": "25 December 2026",
     "source_date": "10 November 2026",
     "summary": "The original specimens behind the angular orb-weaver's scientific name went missing. Researchers chose a replacement from Gotska Sandön, Sweden, and gave it a DNA barcode that others can compare with their own finds.",
@@ -101,6 +115,9 @@
     "title": "Invasive brown widow egg sacs largely escape parasitoid wasps",
     "description": "A 2026 field study in Israel found just one parasitized brown-widow egg sac among 1,895, far fewer than in three native widow species.",
     "category": "Ecology & conservation",
+    "additional_topics": [
+      "Venom & defence"
+    ],
     "posted_date": "25 September 2026",
     "source_date": "19 September 2026",
     "summary": "Out of 1,895 brown widow egg sacs, just one had been parasitised. That’s the figure that caught my attention. For three native widow species in the same Israeli survey, the proportion ranged from 7.4% to 23%.",
@@ -129,6 +146,9 @@
     "title": "Cellar spiders may solve prey-capture problems with insight",
     "description": "Cellar spiders used three different ways to manage several flies at once, a pattern that tentatively points to flexible problem-solving rather than a fixed routine.",
     "category": "Behaviour & cognition",
+    "additional_topics": [
+      "Silk & biomaterials"
+    ],
     "posted_date": "2 October 2026",
     "source_date": "8 September 2026",
     "summary": "One fly lands in a cellar spider’s web. While the spider is busy with it, two more arrive. What does it do with the extra flies? In trials with 121 spiders, some left them where they were, some gathered them up and some wrapped two together.",
@@ -143,6 +163,10 @@
     "title": "A new Idaho spider reveals a hidden Rocky Mountain lineage",
     "description": "Hexura vandal, a newly described mygalomorph from moist Idaho forest, extends its genus far east of its previously known range.",
     "category": "Taxonomy & discoveries",
+    "additional_topics": [
+      "Ecology & conservation",
+      "Evolution & genetics"
+    ],
     "posted_date": "4 September 2026",
     "source_date": "31 August 2026",
     "summary": "Until this study, anyone looking for a spider in the genus Hexura would have had two described species to choose from. Then a third turned up in damp conifer forest in north-central Idaho. Both its anatomy and its DNA set Hexura vandal apart.",
@@ -157,6 +181,9 @@
     "title": "A spider and its web may work together like a gyroscope",
     "description": "Experiments and simulations suggest that an orb-weaver’s body movements and web architecture together provide clues about where prey struck.",
     "category": "Behaviour & cognition",
+    "additional_topics": [
+      "Silk & biomaterials"
+    ],
     "posted_date": "28 August 2026",
     "source_date": "19 August 2026",
     "summary": "Experiments, mechanical tests and simulations involving adult female Argiope trifasciata found that prey impacts produce characteristic pitch-and-roll movements in the spider’s body. The web’s architecture may turn these whole-body motions into clues about impact location.",
@@ -171,6 +198,9 @@
     "title": "A redback spider's suicidal mating somersault may have a surprisingly simple genetic basis",
     "description": "A 2026 crossing study suggests the redback spider's mating somersault follows a surprisingly simple X-linked inheritance pattern.",
     "category": "Evolution & genetics",
+    "additional_topics": [
+      "Behaviour & cognition"
+    ],
     "posted_date": "11 September 2026",
     "source_date": "12 August 2026",
     "summary": "A male redback can somersault towards the female’s mouthparts during mating. What I found particularly interesting was how that behaviour reappeared in descendants of crosses between Australian redbacks and New Zealand katipō. The pattern suggests a single region on the X chromosome could be involved. A second behaviour, tightening the abdomen, proved harder to explain.",
@@ -185,6 +215,9 @@
     "title": "Tarantulas actively use urticating hairs against ants",
     "description": "Experiments document the first active use of urticating setae by tarantulas against invertebrate attackers.",
     "category": "Venom & defence",
+    "additional_topics": [
+      "Behaviour & cognition"
+    ],
     "posted_date": "12 September 2026",
     "source_date": "3 August 2026",
     "summary": "In controlled encounters, tarantulas deliberately directed abdominal urticating setae toward attacking ants. This is the first experimental report of these defensive hairs being actively used against invertebrates rather than vertebrate predators.",
@@ -199,6 +232,9 @@
     "title": "Hunting style helps explain how spider eye arrangements evolved",
     "description": "A plain-language Introvertebrates summary of a Current Biology study linking spider hunting ecology to repeated changes in eye orientation.",
     "category": "Behaviour & cognition",
+    "additional_topics": [
+      "Evolution & genetics"
+    ],
     "posted_date": "12 August 2026",
     "source_date": "2 July 2026",
     "summary": "A broad comparative study found that spiders relying more heavily on vision while hunting repeatedly evolved more forward-facing eye arrangements, while the different eye pairs can shift somewhat independently over evolutionary time.",
@@ -227,6 +263,9 @@
     "title": "Citizen-science records reshape the story of parental care in harvestmen",
     "description": "Photographs taken by naturalists helped reveal how often mothers and fathers look after harvestman eggs.",
     "category": "Behaviour & cognition",
+    "additional_topics": [
+      "Evolution & genetics"
+    ],
     "posted_date": "12 August 2026",
     "source_date": "15 June 2026",
     "summary": "Imagine taking a photo of a harvestman guarding its eggs. Would you have thought to check whether it was the mother or the father? Adding observations from iNaturalist more than doubled the number of species in this group for which scientists could document parental care.",
@@ -241,6 +280,10 @@
     "title": "Meet the trapdoor spider whose home disappears beneath the sea",
     "description": "Idioctis marevallum lives in rock tubes along the Mauritian shore, where waves strike its camouflaged trapdoor and high tide can submerge its home.",
     "category": "Taxonomy & discoveries",
+    "additional_topics": [
+      "Ecology & conservation",
+      "Silk & biomaterials"
+    ],
     "posted_date": "30 October 2026",
     "source_date": "21 April 2026",
     "summary": "I’ve filmed Helle opening her trapdoor. Now imagine a trapdoor with waves breaking over it. On two small islands off Mauritius, a different spider, Idioctis marevallum, lives in silk-lined tubes in the rock. At high tide its front door can disappear under water.",
@@ -283,6 +326,9 @@
     "title": "Researchers describe two new jumping spider species from India",
     "description": "Two new species, a first record for India and the first description of a male add to what we know about Mogrus jumping spiders.",
     "category": "Taxonomy & discoveries",
+    "additional_topics": [
+      "Ecology & conservation"
+    ],
     "posted_date": "18 April 2026",
     "source_date": "10 April 2026",
     "summary": "Two new jumping spiders from western India, Mogrus shushka and Mogrus pune, are only half the story. The team also recorded Mogrus larisae in India for the first time and described the male of Mogrus rajasthanensis.",
@@ -325,6 +371,9 @@
     "title": "Amber fossils reveal a strange arachnid from 35 million years ago",
     "description": "Two pieces of amber reveal an ancient group of harvestmen that once lived in Europe.",
     "category": "Taxonomy & discoveries",
+    "additional_topics": [
+      "Evolution & genetics"
+    ],
     "posted_date": "21 April 2026",
     "source_date": "18 March 2026",
     "summary": "Two pieces of amber, one from the Baltic and one from Rovno, held a male harvestman and what may be a female of the same species. At roughly 34–38 million years old, Balticolasma wunderlichi gives us the first fossil record of this group of harvestmen, the Ortholasmatinae.",
@@ -353,6 +402,9 @@
     "title": "Urbanization is linked to genetic loss in a common lynx spider",
     "description": "Population sampling across Taiwan finds lower diversity and stronger differentiation along an urban-rural gradient.",
     "category": "Ecology & conservation",
+    "additional_topics": [
+      "Evolution & genetics"
+    ],
     "posted_date": "14 August 2026",
     "source_date": "25 February 2026",
     "summary": "A lynx spider can still turn up in a city even as the local population loses genetic diversity. Among 245 Oxyopes sertatus from 17 sites in central Taiwan, spiders from more built-up places showed less genetic diversity and greater differences between populations.",
@@ -367,6 +419,9 @@
     "title": "A wall-dwelling spider from Colombia was named after Pink Floyd",
     "description": "Meet Pikelinia floydmuraria, a Colombian crevice-weaver named after Pink Floyd, and see what it catches around buildings.",
     "category": "Taxonomy & discoveries",
+    "additional_topics": [
+      "Ecology & conservation"
+    ],
     "posted_date": "21 April 2026",
     "source_date": "18 February 2026",
     "summary": "A crack in a wall in Tolima, Colombia, makes a perfectly good home for a spider named after Pink Floyd. The description of Pikelinia floydmuraria includes both sexes and a look at what these little spiders eat. Some of the prey dwarfed the spider that caught it.",
@@ -381,6 +436,10 @@
     "title": "Why do male scorpions sting females during courtship?",
     "description": "A review examines whether scorpion sexual stings function through coercion, stimulation, signalling, or different mechanisms in different lineages.",
     "category": "Venom & defence",
+    "additional_topics": [
+      "Behaviour & cognition",
+      "Evolution & genetics"
+    ],
     "posted_date": "12 September 2026",
     "source_date": "17 December 2025",
     "summary": "Male scorpions in several groups perform sexual stings during courtship. A new review finds that the behaviour cannot yet be reduced to one explanation, ranging from a coercive knock-out effect to a possible stimulatory love-potion function.",
@@ -395,6 +454,9 @@
     "title": "Hunting style and geography help shape spider gut microbiota",
     "description": "A large survey compares gut microbial communities across web-builders, wandering hunters, and ambush spiders.",
     "category": "Ecology & conservation",
+    "additional_topics": [
+      "Behaviour & cognition"
+    ],
     "posted_date": "14 August 2026",
     "source_date": "13 December 2025",
     "summary": "Would you expect the tiny organisms living inside a spider to have anything to do with how it hunts? Among 1,090 spiders from 34 families in southwestern China, wandering and ambush hunters had more diverse gut microbes than web builders. Location and the presence of microbes living inside the spiders’ cells also mattered.",
@@ -423,6 +485,9 @@
     "title": "A tiny lineage-specific peptide can strengthen experimental silk fibres",
     "description": "Researchers trace a newly evolved peptide in golden orb-weaver silk glands and test its effect in wet-spun fibres.",
     "category": "Silk & biomaterials",
+    "additional_topics": [
+      "Evolution & genetics"
+    ],
     "posted_date": "14 August 2026",
     "source_date": "18 November 2025",
     "summary": "A 67-amino-acid secretory peptide called SpiCE-DS8 was found in the dragline-silk system of sampled Nephilinae spiders. In wet-spinning experiments, adding its conserved core increased beta-sheet ordering and improved several mechanical properties of silkworm and spidroin-containing fibres.",
@@ -437,6 +502,10 @@
     "title": "Tiny spiders build giant spider-shaped decoys",
     "description": "Two Cyclosa orb weavers arrange silk, debris, and prey remains into structures resembling spiders much larger than themselves.",
     "category": "Behaviour & cognition",
+    "additional_topics": [
+      "Silk & biomaterials",
+      "Venom & defence"
+    ],
     "posted_date": "12 September 2026",
     "source_date": "6 November 2025",
     "summary": "In Peru and the Philippines, scientists documented spider-shaped decoys made by Cyclosa. Some of the spiders even shook the web, making the decoy move.",
@@ -507,6 +576,9 @@
     "title": "Does a trapdoor keep a desert wolf spider’s burrow cool?",
     "description": "Experiments in the Negev compared covered and open burrows to find out how much the door changes the air at the bottom.",
     "category": "Ecology & conservation",
+    "additional_topics": [
+      "Behaviour & cognition"
+    ],
     "posted_date": "25 December 2026",
     "source_date": "18 October 2021",
     "summary": "I’d have expected a lid over a burrow in the desert to make quite a difference to the temperature inside. At midday in the Negev, the bottoms of open artificial burrows were less than 1 °C warmer than the covered ones. So what else might a wolf spider use its trapdoor for?",
@@ -521,6 +593,9 @@
     "title": "This spider hears flying prey—and catches it with a net",
     "description": "Ogre-faced spiders can detect airborne sound through their legs, using low-frequency cues to launch backward net-casting strikes at flying insects.",
     "category": "Behaviour & cognition",
+    "additional_topics": [
+      "Silk & biomaterials"
+    ],
     "posted_date": "23 October 2026",
     "source_date": "29 October 2020",
     "summary": "Experiments on Deinopis spinosa combined neural recordings with behavioural tests. The spiders detected airborne sound from at least two metres away, and low-frequency tones associated with flying insects could trigger a rapid backward strike with their handheld silk net.",
@@ -535,6 +610,9 @@
     "title": "This spider turns its web into a spring-loaded catapult",
     "description": "Hyptiotes cavatus launches its triangular web at prey, and a 2025 silk-gene study adds a new chapter to the remarkable mechanism.",
     "category": "Behaviour & cognition",
+    "additional_topics": [
+      "Silk & biomaterials"
+    ],
     "posted_date": "9 October 2026",
     "source_date": "13 May 2019",
     "summary": "The triangle-weaver Hyptiotes cavatus tightens its web through repeated movements, stores energy in the silk, and releases it when prey strikes. In a 2019 study, the spider reached peak accelerations of about 79 g; a 2025 follow-up found unusually proline-rich silk proteins that may help explain the web's demanding mechanics.",
@@ -633,6 +711,10 @@
     "title": "How social spiders catch bigger prey together",
     "description": "Bigger Anelosimus eximius colonies catch larger insects. How much food does that leave for each spider?",
     "category": "Behaviour & cognition",
+    "additional_topics": [
+      "Ecology & conservation",
+      "Silk & biomaterials"
+    ],
     "posted_date": "25 December 2026",
     "source_date": "8 August 2008",
     "summary": "In Ecuador, larger Anelosimus eximius colonies caught bigger insects but fewer prey items per spider. Using prey sizes and capture counts, researchers estimated that colonies of intermediate size brought in the most prey mass per spider.",

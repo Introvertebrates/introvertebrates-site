@@ -2,6 +2,8 @@
 title: Does a trapdoor keep a desert wolf spider’s burrow cool?
 description: Experiments in the Negev compared covered and open burrows to find out how much the door changes the air at the bottom.
 category: Ecology & conservation
+additional_topics:
+  - Behaviour & cognition
 posted_date: 2026-12-25
 source_date: 2021-10-18
 guide_companion: true

@@ -40,7 +40,7 @@ The easiest route is the website editor at `/admin/`, which writes directly to `
 
 - title
 - description
-- category
+- main topic (stored in `category`) and any optional `additional_topics`
 - posted date (stored as `YYYY-MM-DD`)
 - source date (stored as `YYYY-MM-DD`)
 - summary
@@ -49,7 +49,17 @@ The easiest route is the website editor at `/admin/`, which writes directly to `
 - source name
 - optional longer body
 
-Use one of the existing categories: `Behavior`, `New species / Taxonomy`, `General arachnology news`, `Ecology`, `Venom`, or `Captive relevance`.
+Choose the main topic first. Add another topic only if the paper has something to tell someone browsing it. For example, a study of a spider storing energy in its web belongs under both Behaviour and Silk. A study of traffic noise that happens to involve an orb-weaver does not need the Silk tag.
+
+In the editor, use **Main topic** and **Additional topics**. For Markdown, use the exact labels in [research_topics.json](../_data/research_topics.json). Leave out `additional_topics` when one topic covers the paper.
+
+```yaml
+category: Behaviour & cognition
+additional_topics:
+  - Silk & biomaterials
+```
+
+Each topic counts a paper once. All shows a single copy regardless of how many topics apply. Existing article and topic URLs stay the same.
 
 ## Local validation
 
@@ -63,9 +73,10 @@ Before publishing, check that it is in sync:
 
 ```powershell
 node tools/sync-research.mjs
+node --test tools/research-topics.test.mjs
 ```
 
-The validator also catches missing required fields, invalid categories, duplicate slugs, bad source URLs, and dates that cannot be sorted.
+The validator also catches missing required fields, unknown or repeated topics, duplicate slugs, bad source URLs, and dates that cannot be sorted.
 
 ## Editorial standard
 

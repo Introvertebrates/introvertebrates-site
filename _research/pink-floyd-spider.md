@@ -3,6 +3,8 @@ title: A wall-dwelling spider from Colombia was named after Pink Floyd
 seo_title: "Meet the Colombian spider named after Pink Floyd"
 description: "Meet Pikelinia floydmuraria, a Colombian crevice-weaver named after Pink Floyd, and see what it catches around buildings."
 category: Taxonomy & discoveries
+additional_topics:
+  - Ecology & conservation
 posted_date: 2026-04-21
 source_date: 2026-02-18
 summary: "A crack in a wall in Tolima, Colombia, makes a perfectly good home for a spider named after Pink Floyd. The description of Pikelinia floydmuraria includes both sexes and a look at what these little spiders eat. Some of the prey dwarfed the spider that caught it."

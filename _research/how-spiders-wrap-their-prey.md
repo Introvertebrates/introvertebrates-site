@@ -2,6 +2,9 @@
 title: "How spiders wrap their prey"
 description: "Across 113 species, researchers traced two ways spiders apply silk to prey and found that several kinds of silk glands contribute."
 category: Behaviour & cognition
+additional_topics:
+  - Silk & biomaterials
+  - Evolution & genetics
 posted_date: 2026-12-18
 source_date: 2026-12-10
 summary: "Some spiders lay silk directly over their prey with their spinnerets. Others pull silk out with their hind legs and apply it to the prey. Maitry Jani and colleagues compared these techniques across the spider family tree and examined which glands supply the silk."

@@ -28,7 +28,8 @@ const videos = [...feed.items, ...library.archive].map(item => {
   };
 });
 const research = json("assets/data/research-fallback.json").map(p => ({
-  title: p.title, detail: p.description, terms: p.summary, url: new URL(p.url, "https://introvertebrates.com/").pathname, body: p.search_body
+  title: p.title, detail: p.description, terms: [p.summary, p.category, ...(p.additional_topics || [])].join(" "),
+  url: new URL(p.url, "https://introvertebrates.com/").pathname, body: p.search_body
 }));
 const weekly = [{ title: "En oter i elva", url: "/kryp/ukas-dyr/example/", label: "Fargelegg oteren",
   sheet: "/kryp-fargelegging.html#colouring-oter" }];
@@ -82,6 +83,11 @@ test("names, scientific abbreviations and spelling variants find the right indiv
   assert.ok(urls("Siuzi digging").includes("/videos.html#clip-hlUmMUpgghw"));
   assert.equal(hits("zzxy-no-match").length, 0);
   assert.equal(hits("  ").length, 0);
+});
+
+test("specific research titles can be found by their secondary topics", () => {
+  assert.ok(urls("biomaterials catapult").includes("/research/hyptiotes-web-catapult/"));
+  assert.ok(urls("biomaterials gyroscope").includes("/research/spider-and-web-mechanical-gyroscope-prey-sensing/"));
 });
 
 test("one burrowing query connects the guide, keepers' footage, individual animals and two studies", () => {

@@ -34,7 +34,7 @@ Elvira er ikke den eneste blå tarantellen i samlingen. Ruby (*Chromatopelma cya
 
 ## Hvorfor er de blå?
 
-I en studie fra 2015 fant forskere at blåfarge hadde utviklet seg uavhengig minst åtte ganger hos taranteller. Forskerne vet fremdeles ikke sikkert hvilken funksjon blåfargen har hos de forskjellige artene. Kanskje framtidens forskere kan finne svaret?
+Var de aller første tarantellene blå? I [en studie fra 2015](https://doi.org/10.1126/sciadv.1500709) kom forskerne fram til at blåfargen kan ha oppstått minst åtte ganger. I [en annen studie fra 2020](https://doi.org/10.1098/rspb.2020.1688) kom forskerne fram til at tarantellene kanskje var blå allerede fra starten, og at flere arter har mistet fargen underveis. Hvorfor noen taranteller er blå, vet vi fremdeles ikke sikkert.
 
 ## Fotografiet endrer uttrykket
 

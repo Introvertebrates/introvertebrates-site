@@ -38,7 +38,7 @@
       name: "Clara",
       species: "Psalmopoeus irminia",
       src: "assets/collection/clara-psalmopoeus-irminia.jpg",
-      alt: "Clara, a Psalmopoeus irminia tarantula, peering through green leaves",
+      alt: "Clara, my Psalmopoeus irminia, among green leaves",
       href: "species/clara-psalmopoeus-irminia.html"
     },
     {
@@ -143,7 +143,7 @@
       name: "Assassin bug",
       species: "Psyttala horrida",
       src: "assets/collection/psyttala-horrida.jpg",
-      alt: "Adult Psyttala horrida assassin bug moving across the enclosure floor",
+      alt: "Adult Psyttala horrida assassin bug on the enclosure floor",
       href: "species/psyttala-horrida.html",
       variety: true
     },

@@ -32,7 +32,7 @@
       gallery: [
         { file: "sabrina-knee-detail-2026.jpg", alt: "Close portrait of Sabrina showing her eyes and vivid orange knee markings", caption: "Face and knee markings · 2026", width: 1600, height: 1067 },
         { file: "sabrina-habitat.jpg", alt: "Sabrina positioned among wood and dry enclosure planting", caption: "Sabrina in her habitat · 2026", width: 1600, height: 900 },
-        { file: "sabrina-retreat.jpg", alt: "Sabrina resting at the curved entrance to her retreat", caption: "At the retreat · 2024", width: 1600, height: 900 }
+        { file: "sabrina-retreat.jpg", alt: "Sabrina at the entrance to her retreat", caption: "At the retreat · 2024", width: 1600, height: 900 }
       ],
       video: { id: "IXY2w7nUmoA", kind: "short", title: "Meet Sabrina: My Mexican red-knee tarantula", note: "A short introduction to Sabrina and the markings that make Brachypelma hamorii so recognisable." }
     },
@@ -62,7 +62,7 @@
       gallery: [
         { file: "darlingi-retreat.jpg", alt: "Ceratogyrus darlingi partly visible within a webbed wooden retreat", caption: "Inside the retreat · 2025", width: 1600, height: 900 },
         { file: "gunnar-retreat-portrait.jpg", alt: "Gunnar, my Ceratogyrus darlingi, at his retreat", caption: "At the retreat entrance", width: 1600, height: 1335 },
-        { file: "darlingi-terrestrial.jpg", alt: "Ceratogyrus darlingi walking across pale sandy substrate", caption: "Terrestrial enclosure · 2025", width: 1600, height: 900 }
+        { file: "darlingi-terrestrial.jpg", alt: "Ceratogyrus darlingi on pale sandy substrate", caption: "Terrestrial enclosure · 2025", width: 1600, height: 900 }
       ],
       video: { id: "WvyBlNpTxQI", title: "Introducing Gunnar, my Ceratogyrus darlingi", note: "A closer introduction to Gunnar and his place in the Introvertebrates collection." }
     },
@@ -177,7 +177,7 @@
       intro: "Ruby is my Chromatopelma cyaneopubescens. I usually stick to Ruby. It’s considerably quicker to say.",
       gallery: [
         { file: "ruby-profile-2026.jpg", alt: "Full-body portrait of Ruby showing blue legs, a green carapace, and an orange abdomen", caption: "Full-body portrait · 2026", width: 1600, height: 1068 },
-        { file: "ruby-feeding.jpg", alt: "Ruby feeding on the enclosure surface with blue legs and an orange abdomen visible", caption: "Feeding response · 2026", width: 1600, height: 900 },
+        { file: "ruby-feeding.jpg", alt: "Ruby, my Chromatopelma cyaneopubescens, with blue legs and an orange abdomen", caption: "Feeding response · 2026", width: 1600, height: 900 },
         { file: "ruby-colour.jpg", alt: "Close dorsal view of Ruby showing blue legs and a warm orange abdomen", caption: "Colour and texture · 2025", width: 1600, height: 900 }
       ],
       video: { id: "SYVBvfz9fh8", kind: "short", title: "Ruby’s best strikes since day one", note: "A fast collection of Ruby’s feeding responses, presented as an Introvertebrates Short." }
@@ -207,7 +207,7 @@
       intro: "This is Runa, my Grammostola pulchripes. You may know the species as the Chaco golden knee.",
       gallery: [
         { file: "pulchripes-close.jpg", alt: "Close view of Grammostola pulchripes showing the pale bands on its legs", caption: "Golden-knee detail · 2024", width: 1600, height: 900 },
-        { file: "pulchripes-terrestrial.jpg", alt: "Grammostola pulchripes resting on reddish terrestrial substrate", caption: "Terrestrial view · 2024", width: 1600, height: 900 },
+        { file: "pulchripes-terrestrial.jpg", alt: "Grammostola pulchripes on reddish substrate", caption: "Terrestrial view · 2024", width: 1600, height: 900 },
         { file: "pulchripes-habitat.jpg", alt: "Grammostola pulchripes beside cork bark and dry enclosure planting", caption: "In the enclosure · 2024", width: 1600, height: 900 }
       ],
       video: { id: "Uveo9KLDKro", title: "Meet the Chaco golden-knee tarantula up close", note: "A species-focused introduction to Grammostola pulchripes and its distinctive golden bands." }
@@ -264,11 +264,11 @@
       image: "sonja-basking-portrait-2026.jpg",
       imageWidth: 1600,
       imageHeight: 900,
-      alt: "Sonja, a Mauremys reevesii turtle, resting on a basking ledge with her head, forelimbs and shell visible",
+      alt: "Sonja, my Mauremys reevesii, on a basking ledge",
       intro: "How did a turtle end up on a website called Introvertebrates? Well, this is Sonja, my Reeves’s turtle. She’s the only one in this collection with a backbone.",
       gallery: [
         { file: "sonja-close.jpg", alt: "Sonja lifting her head and forelegs toward the camera", caption: "Sonja up close · 2025", width: 1600, height: 900 },
-        { file: "sonja-shore.jpg", alt: "Sonja resting at the planted shoreline of her enclosure", caption: "Shoreline habitat · 2025", width: 1600, height: 898 }
+        { file: "sonja-shore.jpg", alt: "Sonja at the planted shoreline of her enclosure", caption: "Shoreline habitat · 2025", width: 1600, height: 898 }
       ],
       video: { id: "lEVuJhaAlNY", title: "Sonja’s new home", note: "A complete look at the home created for Sonja, the collection’s Reeves’s turtle." }
     },
@@ -298,7 +298,7 @@
       gallery: [
         { file: "bella-close.jpg", alt: "Close view of Bella showing her pale carapace and blue legs", caption: "Bella up close · 2024", width: 1600, height: 900 },
         { file: "bella-retreat.jpg", alt: "Bella facing outward from a rounded webbed retreat", caption: "At the retreat · 2024", width: 1600, height: 900 },
-        { file: "bella-webbing.jpg", alt: "Bella resting on a dense layer of white webbing", caption: "Webbed enclosure · 2024", width: 1600, height: 900 }
+        { file: "bella-webbing.jpg", alt: "Bella on white webbing", caption: "Webbed enclosure · 2024", width: 1600, height: 900 }
       ],
       video: { id: "fjac-dh_wAQ", kind: "short", title: "Discover Bella: Monocentropus balfouri", note: "A short individual introduction to Bella and her distinctive blue-and-cream colouring." }
     },
@@ -377,12 +377,12 @@
       image: "clara-psalmopoeus-irminia.jpg",
       imageWidth: 1600,
       imageHeight: 898,
-      alt: "Clara, a Psalmopoeus irminia tarantula, peering through green leaves",
+      alt: "Clara, my Psalmopoeus irminia, among green leaves",
       intro: "This is Clara, my Psalmopoeus irminia. She’s an arboreal tarantula from northern South America.",
       gallery: [
-        { file: "clara-climbing.jpg", alt: "Clara climbing vertically across bark inside the enclosure", caption: "Climbing posture · 2025", width: 1600, height: 900 },
-        { file: "clara-webbing.jpg", alt: "Clara standing at the entrance to a broad webbed retreat", caption: "At the webbed retreat · 2025", width: 1600, height: 900 },
-        { file: "clara-retreat.jpg", alt: "Clara partly concealed inside a narrow arboreal retreat", caption: "Inside the retreat · 2024", width: 1600, height: 900 },
+        { file: "clara-climbing.jpg", alt: "Clara on a vertical piece of bark", caption: "On bark · 2025", width: 1600, height: 900 },
+        { file: "clara-webbing.jpg", alt: "Clara at the entrance to her retreat", caption: "At the webbed retreat · 2025", width: 1600, height: 900 },
+        { file: "clara-retreat.jpg", alt: "Clara’s arboreal retreat", caption: "Inside the retreat · 2024", width: 1600, height: 900 },
         { file: "clara-eye-cluster.jpg", alt: "Close crop of Clara’s compact eye cluster, with reflections on the dark eyes", caption: "Clara’s eye cluster · close crop", width: 509, height: 343 }
       ],
       video: { id: "F8HVJVy4PdE", title: "Meet Clara: The Venezuelan sun tiger", note: "A full introduction to Clara and Psalmopoeus irminia on the Introvertebrates channel." }
@@ -410,8 +410,8 @@
       gallery: [
         { file: "psyttala-nymph.jpg", alt: "Orange and black Psyttala horrida nymph showing its wingless body", caption: "Nymph colour and wingless body · 2025", width: 1600, height: 900 },
         { file: "psyttala-on-bark-2026.jpg", alt: "Side view of Psyttala horrida with orange legs gripping vertical bark", caption: "Climbing bark", width: 1080, height: 1080 },
-        { file: "psyttala-foliage.jpg", alt: "Adult Psyttala horrida climbing across green foliage", caption: "Adult among foliage", width: 1600, height: 900 },
-        { file: "psyttala-ground.jpg", alt: "Adult Psyttala horrida moving across the enclosure floor", caption: "Adult on the enclosure floor · 2025", width: 1600, height: 900 }
+        { file: "psyttala-foliage.jpg", alt: "Adult Psyttala horrida on green foliage", caption: "Adult among foliage", width: 1600, height: 900 },
+        { file: "psyttala-ground.jpg", alt: "Adult Psyttala horrida on the enclosure floor", caption: "Adult on the enclosure floor · 2025", width: 1600, height: 900 }
       ],
       video: { id: "sr930b5ycrg", title: "Creating a beautiful assassin bug habitat", note: "The enclosure build and environmental thinking behind the assassin bugs in the collection." }
     },
@@ -436,7 +436,7 @@
       alt: "Two adult Pachnoda marginata sun beetles on a branch",
       intro: "These are my sun beetles, Pachnoda marginata. I keep a colony, so I get to follow the whole life cycle.",
       gallery: [
-        { file: "pachnoda-group.jpg", alt: "Several Pachnoda marginata beetles climbing together on dark wood", caption: "Colony group · 2024", width: 1600, height: 900 },
+        { file: "pachnoda-group.jpg", alt: "A group of Pachnoda marginata beetles on dark wood", caption: "Colony group · 2024", width: 1600, height: 900 },
         { file: "pachnoda-close.jpg", alt: "Close frontal view of a Pachnoda marginata beetle on wood", caption: "Head and pronotum detail · 2024", width: 1600, height: 900 },
         { file: "pachnoda-pair.jpg", alt: "Pair of Pachnoda marginata beetles meeting on a branch", caption: "Pair on a branch · 2024", width: 1600, height: 900 }
       ],
@@ -468,7 +468,7 @@
       gallery: [
         { src: "../assets/learn/behaviour/siuzi-carrying-soil.webp", alt: "Siuzi holding a clump of soil between her mouthparts at the entrance to her burrow", caption: "Carrying soil out of her burrow · Video still", width: 404, height: 303 },
         { file: "siuzi-face.jpg", alt: "Extreme close view of Siuzi’s face and mouthparts", caption: "Face detail · 2025", width: 1600, height: 900 },
-        { file: "siuzi-habitat.jpg", alt: "Siuzi holding a large roach after a feeding response", caption: "Feeding response · 2025", width: 1600, height: 898 },
+        { file: "siuzi-habitat.jpg", alt: "Siuzi with a large roach", caption: "Feeding response · 2025", width: 1600, height: 898 },
         { file: "siuzi-retreat.jpg", alt: "Siuzi facing outward from beneath a cork retreat", caption: "At the retreat · 2024", width: 1600, height: 900 }
       ],
       video: { id: "f3f4iNm1e7k", title: "When mold grows on a tarantula: A case study with Siuzi", note: "A detailed, individual case study documenting Siuzi and the response to an unusual health concern." }

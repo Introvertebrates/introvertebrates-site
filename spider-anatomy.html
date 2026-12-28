@@ -26,7 +26,7 @@
         "description": "Where is a spider’s heart? Explore interactive body maps, a labelled side view of a tarantula’s organs and my close-ups of eyes, fangs and legs.",
         "image": ["https://introvertebrates.com/assets/collection/alma-acanthoscurria-geniculata.jpg", "https://introvertebrates.com/assets/anatomy/tarantula-internal-organs.png"],
         "datePublished": "2026-08-10",
-        "dateModified": "2026-12-27",
+        "dateModified": "2026-12-28",
         "author": {"@type": "Organization", "name": "Introvertebrates", "url": "https://introvertebrates.com/"},
         "publisher": {"@type": "Organization", "name": "Introvertebrates", "url": "https://introvertebrates.com/", "logo": {"@type": "ImageObject", "url": "https://introvertebrates.com/Only%20spider.png"}}
       },
@@ -61,6 +61,8 @@
   <script src="assets/learn/spider-comparison.js?v=eb03743a" defer></script>
   <link rel="stylesheet" href="assets/learn/moult.css?v=94692c7c">
   <script src="assets/learn/moult.js?v=603033c5" defer></script>
+  <link rel="stylesheet" href="assets/learn/meal.css?v=bc0286fc24">
+  <script src="assets/learn/meal.js?v=a01594aa59" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -86,7 +88,7 @@
     <nav class="anatomy-index learn-shell" id="guide-index" aria-label="Spider anatomy guide">
       <span class="anatomy-index-label">In this guide</span>
       <div class="anatomy-index-links">
-        <a href="#body-map">Body map</a><a href="#front-end">Eyes &amp; mouthparts</a><a href="#eye-patterns">Eye patterns</a><a href="#legs">Legs</a><a href="#in-motion">In motion</a><a href="#senses">Senses</a><a href="#silk">Silk</a><a href="#respiration">Respiration</a><a href="#internal-anatomy">Inside</a><a href="#molting">Moulting</a><a href="#lineages">Two lineages</a><a href="#sexual-anatomy">Sexual anatomy</a>
+        <a href="#body-map">Body map</a><a href="#front-end">Eyes &amp; mouthparts</a><a href="#eye-patterns">Eye patterns</a><a href="#legs">Legs</a><a href="#in-motion">In motion</a><a href="#senses">Senses</a><a href="#silk">Silk</a><a href="#respiration">Respiration</a><a href="#internal-anatomy">Inside</a><a href="#how-tarantulas-eat">Feeding</a><a href="#molting">Moulting</a><a href="#lineages">Two lineages</a><a href="#sexual-anatomy">Sexual anatomy</a>
       </div>
     </nav>
 
@@ -539,7 +541,7 @@
           <ol class="side-cutaway-notes" aria-live="polite" aria-atomic="true">
             <li class="side-venom" data-note="venom"><strong>Venom gland</strong> Follow the thin line from the gland inside the chelicera to the opening near the tip of the fang. <a href="https://www.youtube.com/shorts/HDKe-BpfQZ4" target="_blank" rel="noopener noreferrer">Why do tarantulas use venom?</a></li>
             <li class="side-nerves" data-note="brain"><strong>Brain</strong> Look just behind the eyes. Food passes between the brain above and the nerve centres that connect to the legs below.</li>
-            <li class="side-gut" data-note="stomach"><strong>Sucking stomach</strong> A tarantula drinks its dinner. This little pump helps draw liquid food in through the mouth. <a href="https://www.youtube.com/shorts/HsXclIsdbiE" target="_blank" rel="noopener noreferrer">Watch my tarantula feed</a></li>
+            <li class="side-gut" data-note="stomach"><strong>Sucking stomach</strong> A tarantula drinks its dinner. This little pump helps draw liquid food in through the mouth. <a href="https://www.youtube.com/shorts/HsXclIsdbiE" target="_blank" rel="noopener noreferrer">Watch my tarantula feed</a> · <a href="#how-tarantulas-eat">Follow a meal through the gut →</a></li>
             <li class="side-heart" data-note="heart"><strong>Heart</strong> That long tube along her back pumps haemolymph around her body. <a href="https://www.youtube.com/shorts/9JT_HjQs2tY" target="_blank" rel="noopener noreferrer">What is haemolymph?</a></li>
             <li class="side-gut" data-note="midgut"><strong>Midgut</strong> See the little branches coming off the gut? Digestion continues in the midgut and its branches, where the spider absorbs nutrients from her meal.</li>
             <li class="side-lungs" data-note="lungs"><strong>Book lungs</strong> The other two book lungs are on her far side. <a href="#book-lung">Follow the air into a book lung</a> to see how oxygen reaches the haemolymph.</li>
@@ -584,6 +586,133 @@
             <button class="internal-key-item" type="button" data-system="silk" aria-pressed="false"><span class="internal-key-title"><i class="key-silk"></i>Silk glands <small>Rear abdomen</small></span><span class="internal-key-copy">Multiple glands feed spinnerets at the posterior end of the abdomen.</span></button>
             <button class="internal-key-item" type="button" data-system="reproduction" aria-pressed="false"><span class="internal-key-title"><i class="key-reproduction"></i>Reproductive organs <small>Abdomen</small></span><span class="internal-key-copy">Ovaries or testes lie inside the abdomen; exact form varies with sex and stage.</span></button>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="anatomy-section iv-meal" id="how-tarantulas-eat" aria-labelledby="meal-title">
+      <div class="learn-shell">
+        <header class="meal-heading">
+          <p class="meal-kicker"><span></span>Feeding</p>
+          <h2 id="meal-title">How do tarantulas eat?</h2>
+          <p>Helle’s caught a mealworm. Now what?</p>
+        </header>
+        <details class="meal-fallback">
+          <summary>Read how a tarantula eats</summary>
+          <p>Tarantulas have a small mouth tucked away behind their fangs. They release digestive fluid onto their prey and draw the liquid food back in through that same mouth. A little pump called the sucking stomach helps them do it.</p>
+          <a href="https://www.youtube.com/shorts/HsXclIsdbiE" target="_blank" rel="noopener noreferrer">Watch my tarantula feed ↗</a>
+        </details>
+        <div class="meal-interactive" hidden>
+          <div class="meal-index" role="group" aria-label="Feeding stages">
+            <button type="button" data-chapter="0" aria-current="step"><span>1</span>The catch</button>
+            <button type="button" data-chapter="1"><span>2</span>The bite</button>
+            <button type="button" data-chapter="2"><span>3</span><span class="meal-long">External digestion</span><span class="meal-short">Digestion</span></button>
+            <button type="button" data-chapter="3"><span>4</span><span class="meal-long">Follow the meal</span><span class="meal-short">The pump</span></button>
+          </div>
+          <div class="meal-grid">
+            <div class="meal-view">
+              <div class="meal-plate">
+                <canvas width="1080" height="720" role="img" aria-label="Front view of a tarantula’s mouthparts. A points to a fang. B points to the gap behind the fangs."></canvas>
+                <div class="meal-pins" role="group" aria-label="Where does the food go in?">
+                  <button data-site="1" type="button" aria-label="A. Through the fangs" aria-pressed="false">A</button>
+                  <button data-site="2" type="button" aria-label="B. Behind the fangs" aria-pressed="false">B</button>
+                </div>
+              </div>
+              <div class="meal-quiz">
+                <h3>Where do you think the food goes in?</h3>
+                <div class="meal-choices">
+                  <button type="button" data-site="1" aria-pressed="false"><span>A</span>Through the fangs</button>
+                  <button type="button" data-site="2" aria-pressed="false"><span>B</span>Behind the fangs</button>
+                </div>
+                <p class="meal-feedback" role="status">Tap A or B to find out.</p>
+              </div>
+              <div class="meal-console" hidden>
+                <div class="meal-tools">
+                  <button type="button" data-meal="play">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20Z"/></svg><span>Play</span>
+                  </button>
+                  <input type="range" min="0" max="1000" step="1" value="0" aria-label="Animation position">
+                  <button type="button" data-meal="labels" aria-pressed="true">Labels</button>
+                </div>
+                <p class="meal-caption" aria-live="off"></p>
+              </div>
+            </div>
+            <div class="meal-aside">
+              <div class="meal-chapters">
+                <div class="meal-chapter">
+                  <div class="meal-film">
+                    <video preload="none" muted playsinline width="768" height="576" poster="assets/learn/meal-catch.webp?v=b9ae1ff160" src="assets/learn/meal-catch.mp4?v=b070a8026c" aria-label="Helle lifts her trapdoor and catches a mealworm, at quarter speed. Silent footage."></video>
+                    <button class="meal-filmplay" type="button" aria-label="Play Helle’s catch at quarter speed">
+                      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20Z"/></svg><span>Play catch</span></span>
+                      <small>¼ speed</small>
+                    </button>
+                  </div>
+                  <div class="meal-copy">
+                    <p class="meal-overline">My footage</p>
+                    <h3>Helle <i>Idiothele mira</i></h3>
+                    <p>I’ve slowed this down to a quarter of the original speed. It’s still pretty quick. 😅</p>
+                    <a href="https://www.youtube.com/shorts/OSbbMSWjZMU" target="_blank" rel="noopener noreferrer">Watch the full Short ↗</a>
+                  </div>
+                </div>
+                <div class="meal-chapter" hidden>
+                  <div class="meal-copy">
+                    <p class="meal-overline">The bite</p>
+                    <h3>So what goes through the fangs?</h3>
+                    <p>Venom. Each fang has a little opening close to the tip. When Helle bites, she can inject venom through it to subdue her prey.</p>
+                    <p>Each fang sits on a jaw. These jaws are called <i>chelicerae</i>, and in tarantulas there’s a venom gland inside each one.</p>
+                    <p class="meal-key meal-coral">Venom travels out</p>
+                  </div>
+                </div>
+                <div class="meal-chapter" hidden>
+                  <div class="meal-copy">
+                    <p class="meal-overline">External digestion</p>
+                    <h3>She’s digesting it already.</h3>
+                    <p>Helle releases digestive fluid through her mouth. The enzymes in it start breaking down the mealworm’s tissues while she’s still holding it between her jaws. She can draw the liquid back in and repeat the whole thing.</p>
+                  </div>
+                  <div class="meal-film">
+                    <video preload="none" muted playsinline width="768" height="576" poster="assets/learn/meal-close.webp?v=2b2974b8ef" src="assets/learn/meal-close.mp4?v=74be884311" aria-label="A different tarantula, Chilobrachys sp. Kaeng Krachan, handling its prey. Silent footage at half speed."></video>
+                    <button class="meal-filmplay" type="button" aria-label="Play the feeding close-up at half speed">
+                      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20Z"/></svg><span>Play close-up</span></span>
+                      <small>½ speed</small>
+                    </button>
+                  </div>
+                  <div class="meal-copy meal-credit">
+                    <p>My <i>Chilobrachys</i> sp. “Kaeng Krachan” feeding.</p>
+                    <a href="https://www.youtube.com/shorts/HsXclIsdbiE" target="_blank" rel="noopener noreferrer">Tarantulas drink their dinner ↗</a>
+                  </div>
+                </div>
+                <div class="meal-chapter" hidden>
+                  <div class="meal-copy">
+                    <p class="meal-overline">Follow the meal</p>
+                    <h3>How does she drink it?</h3>
+                    <p>There’s a tiny pump in the front half of a tarantula. It’s called the <strong>sucking stomach</strong>, which is a pretty good description of what it does.</p>
+                    <p>As it expands, it draws liquid food in through the mouth. When it contracts, it pushes the food on into the midgut, where digestion continues.</p>
+                    <p class="meal-key meal-amber">Liquid food travels in</p>
+                    <a href="#tarantula-cutaway">Explore the other organs →</a>
+                  </div>
+                </div>
+              </div>
+              <div class="meal-pager">
+                <button type="button" data-meal="back" aria-label="Previous stage" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+                <button type="button" data-meal="next"><span>See the bite</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12H20m-7-7 7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </div>
+          <p class="meal-sr" role="status"></p>
+        </div>
+        <div class="meal-notes">
+          <a href="spider-behaviour.html#helle-trapdoor">Can you spot Helle’s trapdoor? →</a>
+          <details>
+            <summary>About the illustrations &amp; sources</summary>
+            <p>I’ve spaced out the mouthparts and left a gap between the mouth and the mealworm so you can follow the fluids. Helle holds her food much closer than this. The side view leaves out the legs on one side and most of the organs so you can follow the meal through that tiny waist.</p>
+            <p>In real life this takes a lot longer. A tarantula can work its prey between its jaws and move fluid back and forth several times during a single meal. The two clips are mine. Both are silent here, and you can watch the originals on YouTube.</p>
+            <ul>
+              <li><a href="https://australian.museum/learn/animals/spiders/spider-structure/" target="_blank" rel="noopener noreferrer">Australian Museum · Spider anatomy and digestion ↗</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/19132396/" target="_blank" rel="noopener noreferrer">The venom apparatus of the tarantula <i>Vitalius dubius</i> ↗</a></li>
+              <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5553785/" target="_blank" rel="noopener noreferrer">Walter and colleagues · Enzymes in spider digestive fluids ↗</a></li>
+              <li><a href="https://www.burkemuseum.org/collections-and-research/biology/arachnology-and-entomology/spider-myths/myth-spiders-only-suck" target="_blank" rel="noopener noreferrer">Burke Museum · How spiders process their prey ↗</a></li>
+            </ul>
+          </details>
         </div>
       </div>
     </section>

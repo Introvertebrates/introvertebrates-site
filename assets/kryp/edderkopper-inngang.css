@@ -1,0 +1,15 @@
+/* Kryp & Krabater. Shared with the three entry links. */
+.ka-entry{width:min(1160px,calc(100% - 64px));margin:clamp(26px,5vw,62px) auto;color:#f2efdf}
+.kryp-refined a.ka-banner{display:grid;grid-template-columns:37% 1fr 35px;gap:clamp(16px,3vw,32px);align-items:center;padding-right:26px;overflow:hidden;border:1px solid #bfdb9f44;border-radius:23px;background:#152622;color:#f2efdf;text-decoration:none}
+.ka-banner img{width:100%;height:100%;min-height:158px;object-fit:cover;object-position:50% center}
+.ka-banner .ka-name{font:normal clamp(25px,3.5vw,42px)/1.05 Georgia,serif;letter-spacing:-.035em;display:block;margin-bottom:9px}
+.ka-banner .ka-blurb{font:normal 17px/1.55 Arial,sans-serif;display:block;padding:26px 0;color:#d1dcd1}
+.ka-banner .ka-small{display:block;font:bold 12px/1.4 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#bfdb9f;margin-bottom:9px}
+.ka-banner:hover,.ka-banner:focus-visible{outline:2px solid #bfdb9f;outline-offset:3px}
+.ka-banner .ka-pointer{font-size:31px;color:#bfdb9f}
+@media(max-width:720px){
+ .ka-entry{width:calc(100% - 32px)}
+ .kryp-refined a.ka-banner{grid-template-columns:1fr 34px;padding-right:0;gap:0}
+ .ka-banner img{grid-column:1/-1;height:auto;min-height:0;aspect-ratio:2.8}
+ .ka-banner .ka-blurb{padding:20px;font-size:16px}
+}

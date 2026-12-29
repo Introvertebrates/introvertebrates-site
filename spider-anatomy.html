@@ -63,6 +63,8 @@
   <script src="assets/learn/moult.js?v=603033c5" defer></script>
   <link rel="stylesheet" href="assets/learn/meal.css?v=bc0286fc24">
   <script src="assets/learn/meal.js?v=a01594aa59" defer></script>
+  <link rel="stylesheet" href="assets/learn/breathing.css?v=d3539c61f3">
+  <script src="assets/learn/breathing.js?v=736ce1ef5e" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -341,17 +343,84 @@
       </div>
     </section>
 
-    <section class="anatomy-section anatomy-section-deep" id="respiration" aria-labelledby="respiration-title">
-      <div class="learn-shell anatomy-feature">
-        <figure class="anatomy-photo-frame anatomy-photo-frame-portrait">
-          <a class="macro-link" href="assets/anatomy/ventral-book-lung-region.jpg" aria-label="Enlarge the book lung covers" data-look="Book lungs sit on the underside of the abdomen."><img src="assets/anatomy/ventral-book-lung-region.jpg" alt="A tarantula seen from below through glass, with two pale book lung covers visible on the underside of its abdomen" width="1600" height="1000" loading="lazy" decoding="async"></a><figcaption>The book lung region of a tarantula</figcaption>
-        </figure>
-        <div class="anatomy-feature-copy">
-          <p class="eyebrow">Respiration</p>
-          <h2 id="respiration-title">Book lungs, tracheae, or both.</h2>
-          <p>A book lung gets its name from the thin layers inside it. They’re arranged a bit like the pages of a book.</p>
-          <p>Mygalomorphs generally have two pairs of book lungs. Most araneomorphs retain one anterior pair and have tracheae in place of the posterior pair, although respiratory arrangements vary across spiders.</p>
-          <a class="guide-short" href="https://www.youtube.com/shorts/uYOaXhuCcKI" target="_blank" rel="noopener noreferrer"><span><small>YouTube Short</small>Why are they called book lungs?</span></a>
+    <section class="anatomy-section anatomy-section-deep br" id="respiration" aria-labelledby="respiration-title">
+      <div class="learn-shell">
+        <header class="br-intro">
+          <p class="br-overline">Respiration</p>
+          <h2 id="respiration-title">How does a tarantula breathe?</h2>
+        </header>
+        <div class="br-lab" hidden>
+          <nav class="br-chapters" aria-label="Explore a tarantula’s book lungs">
+            <button type="button" data-br="0" aria-current="step"><span>1</span>Find a lung</button>
+            <button type="button" data-br="1"><span>2</span>Follow the air</button>
+            <button type="button" data-br="2"><span>3</span>The pages</button>
+            <button type="button" data-br="3"><span>4</span>Gas exchange</button>
+          </nav>
+          <div class="br-layout">
+            <div class="br-plate">
+              <div class="br-window">
+                <canvas class="br-drawing" aria-describedby="br-explanation" width="1000" height="700" role="img" aria-label="A tarantula from below, facing the top of the drawing."></canvas>
+                <button type="button" class="br-expand" aria-label="Enlarge the illustration" title="Enlarge the illustration">
+                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg>
+                </button>
+              </div>
+              <div class="br-rail">
+                <button type="button" class="br-film">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 21 12 6 21Z"/></svg>Play all four steps
+                </button>
+                <div class="br-playback" hidden>
+                  <button class="br-motion" aria-label="Play" type="button">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z"/></svg>
+                  </button>
+                  <label class="br-track">
+                    <span class="br-position"><span>Playback</span><output aria-hidden="true">0%</output></span>
+                    <input type="range" min="0" max="1000" value="0" step="10" aria-label="Animation position" aria-valuetext="0%">
+                  </label>
+                </div>
+                <button class="br-labels" type="button" aria-pressed="true"><span aria-hidden="true"></span>Labels</button>
+              </div>
+            </div>
+            <div class="br-side">
+              <div class="br-copy">
+                <p class="br-chapter">View from below</p>
+                <h3 class="br-heading">Can you find a lung?</h3>
+                <p class="br-explain" id="br-explanation">You’re looking at a tarantula from underneath. Tap where you think the air gets in.</p>
+              </div>
+              <div class="br-gases" role="group" aria-label="Choose the gas to follow" hidden>
+                <button type="button" data-gas="both" aria-pressed="true">Both</button>
+                <button type="button" data-gas="o2" aria-label="Oxygen only" aria-pressed="false"><span aria-hidden="true"></span>O₂</button>
+                <button type="button" data-gas="co2" aria-label="Carbon dioxide only" aria-pressed="false"><span aria-hidden="true"></span>CO₂</button>
+              </div>
+              <p class="br-tip" hidden></p>
+              <div class="br-actions">
+                <button type="button" class="br-prev">Hint</button>
+                <button type="button" class="br-go"><span>Show me</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </div>
+          <div class="br-sr" role="status" aria-atomic="true"></div>
+        </div>
+        <dialog class="br-dialog" aria-label="Magnified breathing illustration"></dialog>
+        <p class="br-unavailable" hidden>The animation couldn’t load. The diagram below shows how a book lung works.</p>
+        <div class="br-follow">
+          <figure class="br-photo">
+            <a class="macro-link" href="assets/anatomy/ventral-book-lung-region.jpg" aria-label="Enlarge the book lung covers" data-look="Book lungs sit on the underside of the abdomen."><img src="assets/anatomy/ventral-book-lung-region.jpg" alt="A tarantula seen from below through glass, with two pale book lung covers visible on the underside of its abdomen" width="1600" height="1000" loading="lazy" decoding="async"></a><figcaption>The book lung region of a tarantula</figcaption>
+          </figure>
+          <div class="br-real">
+            <p class="br-overline">From my collection</p>
+            <h3>Do all spiders have four book lungs?</h3>
+            <p>Tarantulas and most other mygalomorphs have two pairs. Most “true spiders” have just the front pair, with a system of fine tubes called tracheae in place of the rear pair. There are exceptions.</p>
+            <div class="br-links">
+              <a href="https://www.youtube.com/shorts/uYOaXhuCcKI" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" viewBox="0 0 28 20"><rect x="1" y="1" width="26" height="18" rx="5"/><path d="M11 5.5 19 10 11 14.5Z"/></svg>
+                <span><small>YouTube Short</small>Why are they called book lungs?</span>
+              </a>
+              <a class="br-compare" href="#lineages">Compare two spiders <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+        <details class="br-diagram" open>
+          <summary>Inside a book lung <span>Three-step diagram</span></summary>
           <section class="lung-schematic" id="book-lung" aria-labelledby="lung-label">
             <h3 class="schematic-label" id="lung-label">Inside a book lung</h3>
             <svg viewBox="0 0 612 264" role="img" aria-label="Simplified section of a book lung. Air enters through a slit on the left and reaches the dark spaces between the pale layers. Oxygen diffuses into the haemolymph inside each layer and carbon dioxide travels out.">
@@ -387,7 +456,21 @@
               <p data-step="exchange"><strong>Exchange</strong> Follow the blue arrow. Oxygen passes through the thin wall into the haemolymph. Carbon dioxide goes the other way, back into the air, as the pink arrow shows.</p>
             </div>
           </section>
-        </div>
+        </details>
+        <details class="br-sources">
+          <summary>About the drawings and sources</summary>
+          <div>
+            <p>I’ve drawn a tarantula from below, then shown one book lung in section. The pale patches are covers. The opening is the slit along the back edge of each one.</p>
+            <p>I’ve drawn just a few of the layers and pulled them apart so you can see what’s between them. The spacing, colours and timing are illustrative. Tiny struts help hold the air spaces open. The last view leaves those out so you can follow the gases across the wall.</p>
+            <p>The arrows show the overall direction of diffusion. I’ve coloured the two gases differently to make them easier to follow. The molecules move in all sorts of directions.</p>
+            <ul>
+              <li><a href="https://britishspiders.org.uk/system/files/library/080601.pdf" target="_blank" rel="noopener noreferrer">Reisinger, Focke &amp; Linzen (1990) · Tarantula lung structure ↗</a></li>
+              <li><a href="https://doi.org/10.26049/ASP77-2-2019-05" target="_blank" rel="noopener noreferrer">Küntzel, Dunlop &amp; Scholtz (2019) · Spider book lungs and their evolution ↗</a></li>
+              <li><a href="https://australian.museum/learn/animals/spiders/spider-structure/" target="_blank" rel="noopener noreferrer">Australian Museum · Spider structure and respiration ↗</a></li>
+              <li><a href="https://assets.press.princeton.edu/chapters/s11293.pdf#page=10" target="_blank" rel="noopener noreferrer">Amazing Arachnids · Gas exchange and circulation ↗</a></li>
+            </ul>
+          </div>
+        </details>
       </div>
     </section>
 

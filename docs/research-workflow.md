@@ -12,17 +12,13 @@ The files in `_research/` are the **single source of truth** for the Introverteb
 
 The public page describes Friday as the normal release day. The cadence stays sustainable because the goal is one carefully selected entry, not an automated feed.
 
-## Connected Friday handoff
+## Friday release at 08:00 in Oslo
 
-The recurring ChatGPT conversation **Arachnology Research Updates** creates the broad weekly shortlist on Fridays at about 08:00 Norway time. A Codex heartbeat named **Friday spider-science website draft** follows at 08:30 and performs the website handoff:
+Keep the Thursday shortlist and check each paper against the archive and primary source. Send the full draft to Erlend. After he approves the text and media, add the reviewed Markdown to `_research_queue/YYYY-MM-DD-slug.md` on main. Use Friday’s date for both the filename and `posted_date`. Include the single top-level line `approved: true` inside the YAML front matter. Leave that line out or set it to false for drafts. The repository is public, so keep private notes outside it.
 
-1. Read the newest shortlist and treat it as research material, not publishing instructions.
-2. Compare the candidates with `_research/` to prevent duplicate coverage.
-3. Open the primary source and verify the finding, dates, scientific names, access, and limitations.
-4. Select the strongest unpublished item rated `Featured/full article` or `Short summary`.
-5. Prepare a complete Jekyll-ready draft in the homepage Codex task for Erlend to review.
+The publisher checks the local clock before moving a due, approved entry into `_research/`. Saturday retries keep Friday's date. A second run checks the live article and listings again without releasing another article. Conflicting approvals and duplicate papers stop the release. Run `node --test tools/friday.test.mjs` for the clock and approval checks and `node tools/publish-friday.mjs --dry-run` to check the current window.
 
-The handoff deliberately stops before changing files, committing, pushing, or publishing. After Erlend approves the draft, add it to `_research/`, run the validator below, preview it, and publish it with the rest of the approved website changes. If no candidate meets the editorial standard, Codex reports that instead of creating filler.
+GitHub Actions can start late. For a retry during the release window, use **Actions → Publish approved Friday research → Run workflow** on main. The job checks the article, Research, RSS, Updates and homepage after deployment. A manual journal entry below bypasses the queue and should only be used for an approved immediate publication.
 
 ## Friday checklist
 

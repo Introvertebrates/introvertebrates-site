@@ -50,7 +50,7 @@
     <div class="updates-list">
       {% for post in research_updates limit: 8 %}
       <article class="updates-list-card">
-        <p class="home-latest-meta"><span>{{ post.category | escape }}</span><time datetime="{{ post.posted_date | date: '%Y-%m-%d' }}">{{ post.posted_date | date: "%-d %B %Y" }}</time></p>
+        <p class="home-latest-meta"><span>{{ post.category | escape }}</span><time datetime="{{ post.posted_date | date: '%Y-%m-%d' }}">{{ post.posted_date | date: "%B %-d, %Y" }}</time></p>
         <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
         <p>{{ post.description | escape }}</p>
       </article>

@@ -457,15 +457,15 @@
           <p class="eyebrow">Find a thread to follow</p>
           <h2 id="research-topics-title">Explore by topic.</h2>
         </div>
-        <p>Some papers fit more than one topic. You’ll find the spider that launches its web like a catapult under both Behaviour and Silk.</p>
+        <p>Some papers fit more than one topic. You’ll find the spider that launches its web like a catapult under both Behavior and Silk.</p>
       </header>
       <div class="research-topic-grid">
         {% comment %}Filter after sorting so papers posted on the same day keep their archive order.{% endcomment %}
         {% assign visible_research = site.research | sort: "posted_date" | reverse %}
         {% include research-topic-card.html papers=visible_research
-           label="Behaviour & cognition"
+           label="Behavior & cognition"
            image="assets/collection/linothele-fallax.jpg" width="1600" height="898" position="56%"
-           description="Hunting strategies, navigation, sleep and the senses that guide spider behaviour." %}
+           description="Hunting strategies, navigation, sleep and the senses that guide spider behavior." %}
         {% include research-topic-card.html papers=visible_research
            label="Ecology & conservation"
            image="assets/media/local-spider-grass.jpg" width="1600" height="898" position="39%"
@@ -479,13 +479,13 @@
            image="assets/collection/ceratogyrus-darlingi.jpg" width="1600" height="900" position="50%"
            description="Species discoveries, identification challenges and changing scientific names." %}
         {% include research-topic-card.html papers=visible_research
-           label="Venom & defence"
+           label="Venom & defense"
            image="assets/collection/sabrina-homepage-close.jpg" width="1568" height="1200" position="54%"
            description="Venom, protective structures and the ways arachnids survive attacks." %}
         {% include research-topic-card.html papers=visible_research
            label="Silk & biomaterials"
            image="assets/media/orb-weaver-web.jpg" width="1600" height="898" position="47%"
-           description="Spider silk, web mechanics and the molecular designs behind remarkable fibres." %}
+           description="Spider silk, web mechanics and the molecular designs behind remarkable fibers." %}
       </div>
     </section>
 
@@ -501,11 +501,11 @@
       <div class="controls" role="group" aria-label="Research controls">
         <div class="filter-row" role="group" aria-label="Research topics">
           <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All</button>
-          <button type="button" class="filter-chip" data-filter="behaviour" aria-pressed="false">Behaviour &amp; cognition</button>
+          <button type="button" class="filter-chip" data-filter="behaviour" aria-pressed="false">Behavior &amp; cognition</button>
           <button type="button" class="filter-chip" data-filter="ecology" aria-pressed="false">Ecology &amp; conservation</button>
           <button type="button" class="filter-chip" data-filter="evolution" aria-pressed="false">Evolution &amp; genetics</button>
           <button type="button" class="filter-chip" data-filter="taxonomy" aria-pressed="false">Taxonomy &amp; discoveries</button>
-          <button type="button" class="filter-chip" data-filter="defence" aria-pressed="false">Venom &amp; defence</button>
+          <button type="button" class="filter-chip" data-filter="defence" aria-pressed="false">Venom &amp; defense</button>
           <button type="button" class="filter-chip" data-filter="silk" aria-pressed="false">Silk &amp; biomaterials</button>
         </div>
 
@@ -536,8 +536,8 @@
         {% for post in visible_research %}
         <article class="entry">
           <div class="entry-dates">
-            <span class="entry-date-item"><span class="entry-date-label">Posted:</span> <span>{{ post.posted_date | date: "%-d %B %Y" }}</span></span>
-            <span class="entry-date-item"><span class="entry-date-label">Source:</span> <span>{{ post.source_date | date: "%-d %B %Y" }}</span></span>
+            <span class="entry-date-item"><span class="entry-date-label">Posted:</span> <span>{{ post.posted_date | date: "%B %-d, %Y" }}</span></span>
+            <span class="entry-date-item"><span class="entry-date-label">Source:</span> <span>{{ post.source_date | date: "%B %-d, %Y" }}</span></span>
           </div>
           <div class="entry-header">
             <div class="entry-title-wrap"><h2><a class="entry-title-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2></div>
@@ -580,8 +580,8 @@
         "description": {{ post.description | jsonify }},
         "category": {{ post.category | jsonify }},
         "additional_topics": {{ post.additional_topics | jsonify }},
-        "posted_date": {{ post.posted_date | date: "%-d %B %Y" | jsonify }},
-        "source_date": {{ post.source_date | date: "%-d %B %Y" | jsonify }},
+        "posted_date": {{ post.posted_date | date: "%B %-d, %Y" | jsonify }},
+        "source_date": {{ post.source_date | date: "%B %-d, %Y" | jsonify }},
         "summary": {{ post.summary | jsonify }},
         "why_it_matters": {{ post.why_it_matters | jsonify }},
         "source_url": {{ post.source_url | jsonify }},

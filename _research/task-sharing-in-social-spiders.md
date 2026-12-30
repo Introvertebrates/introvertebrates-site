@@ -3,7 +3,7 @@ title: Who joins a hunt in a spider colony?
 seo_title: "Do the same social spiders join every hunt?"
 seo_description: "Do the same spiders keep coming out to hunt? Researchers followed individual spiders in colonies of Stegodyphus sarasinorum and Anelosimus eximius."
 description: Researchers watched two social spiders over three days to see who came out to hunt and who came out again.
-category: Behaviour & cognition
+category: Behavior & cognition
 posted_date: 2026-12-25
 source_date: 2012-11-19
 guide_companion: true
@@ -20,17 +20,17 @@ related_links:
   - title: "When spiderlings stay with their mother"
     url: "/research/spider-mothers-and-subsociality/"
     note: "Compare a temporary family group with a colony that persists across generations."
-  - title: "Social and communal behaviour"
+  - title: "Social and communal behavior"
     url: "/spider-behaviour.html#social"
-    note: "Return to the Spider Behaviour guide."
+    note: "Return to the Spider Behavior guide."
 ---
 
 <h2>The web goes quiet again. Who comes out next time?</h2>
 
-<p>Watch a communal web when prey lands and you’ll see which spiders rush out. Would you recognise the same ones tomorrow? Virginia Settepani and colleagues marked individual spiders from two social species and watched who joined in across three days.</p>
+<p>Watch a communal web when prey lands and you’ll see which spiders rush out. Would you recognize the same ones tomorrow? Virginia Settepani and colleagues marked individual spiders from two social species and watched who joined in across three days.</p>
 
 <figure class="article-feature-photo article-diagram">
-  <img src="/assets/research/task-sharing-in-social-spiders.webp" alt="On the left, coloured marks identify the same Stegodyphus sarasinorum individuals across repeated trials. On the right, life-stage symbols highlight adult and subadult female Anelosimus eximius as more likely to attack than juveniles." width="1440" height="960" loading="lazy" decoding="async">
+  <img src="/assets/research/task-sharing-in-social-spiders.webp" alt="On the left, colored marks identify the same Stegodyphus sarasinorum individuals across repeated trials. On the right, life-stage symbols highlight adult and subadult female Anelosimus eximius as more likely to attack than juveniles." width="1440" height="960" loading="lazy" decoding="async">
   <figcaption>Repeated trials identified an individual tendency in one species and a life-stage difference in the other. The symbols illustrate patterns of participation. <a href="/assets/research/task-sharing-in-social-spiders.webp">View the full-size diagram</a>.</figcaption>
 </figure>
 

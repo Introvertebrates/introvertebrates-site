@@ -2,16 +2,16 @@
 title: Tiny spiders build giant spider-shaped decoys
 seo_title: "How Cyclosa spiders build giant decoys in their webs"
 description: Two Cyclosa orb weavers arrange silk, debris, and prey remains into structures resembling spiders much larger than themselves.
-category: Behaviour & cognition
+category: Behavior & cognition
 additional_topics:
   - Silk & biomaterials
-  - Venom & defence
+  - Venom & defense
 posted_date: 2026-09-12
 source_date: 2025-11-06
 summary: "In Peru and the Philippines, scientists documented spider-shaped decoys made by Cyclosa. Some of the spiders even shook the web, making the decoy move."
-why_it_matters: The behaviour is an extraordinary example of extended phenotype and possible predator deception, but the defensive advantage still needs direct experimental testing.
+why_it_matters: The behavior is an extraordinary example of extended phenotype and possible predator deception, but the defensive advantage still needs direct experimental testing.
 social_image: "/assets/research/cyclosa-web-decoy-schematic.webp"
-social_image_alt: "Schematic of an orb web with debris arranged in a large spider-like shape and a much smaller living spider near its centre."
+social_image_alt: "Schematic of an orb web with debris arranged in a large spider-like shape and a much smaller living spider near its center."
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12589895/
 source_name: Ecology and Evolution
 related_links:
@@ -26,7 +26,7 @@ related_links:
 <p>Some spiders sat within or near the construction and vibrated the web, causing the decoy to move. The result can look less like a pile of debris and more like a giant spider occupying the web.</p>
 
 <figure class="article-feature-photo article-diagram">
-  <img src="/assets/research/cyclosa-web-decoy-schematic.webp" alt="Schematic of an orb web with debris arranged in a large spider-like shape and a much smaller living spider near its centre." width="1200" height="650" loading="lazy" decoding="async">
+  <img src="/assets/research/cyclosa-web-decoy-schematic.webp" alt="Schematic of an orb web with debris arranged in a large spider-like shape and a much smaller living spider near its center." width="1200" height="650" loading="lazy" decoding="async">
   <figcaption>The large outline represents silk and gathered debris. The living spider is much smaller. The shape and size are schematic. <a href="/assets/research/cyclosa-web-decoy-schematic.webp">View the full-size illustration</a>.</figcaption>
 </figure>
 
@@ -36,4 +36,4 @@ related_links:
 
 <h2>Why it matters</h2>
 
-<p>The leading idea is that the decoys misdirect or discourage predators, perhaps making a tiny spider appear too large or causing an attack to hit the wrong target. The paper formally documents the behaviour, but it does not yet prove which predators are fooled or how much protection the structures provide. That unanswered part is precisely what makes the next experiment so interesting.</p>
+<p>The leading idea is that the decoys misdirect or discourage predators, perhaps making a tiny spider appear too large or causing an attack to hit the wrong target. The paper formally documents the behavior, but it does not yet prove which predators are fooled or how much protection the structures provide. That unanswered part is precisely what makes the next experiment so interesting.</p>

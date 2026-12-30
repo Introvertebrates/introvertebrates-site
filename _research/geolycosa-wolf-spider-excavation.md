@@ -1,7 +1,7 @@
 ---
 title: How burrowing wolf spiders dig with their fangs
 description: High-speed footage reveals how Geolycosa wolf spiders loosen soil, pack it and carry it out of their burrows.
-category: Behaviour & cognition
+category: Behavior & cognition
 posted_date: 2026-12-25
 source_date: 2011-01-01
 guide_companion: true
@@ -36,6 +36,6 @@ related_links:
 
 <h2>What happens at the entrance?</h2>
 
-<p>Some pellets went into a raised rim, or turret, and were held in place with silk. Others were flung by the front legs. In the lab and in the field, the researchers recorded pellets landing about <strong>6 to 50 centimetres</strong> from the entrance.</p>
+<p>Some pellets went into a raised rim, or turret, and were held in place with silk. Others were flung by the front legs. In the lab and in the field, the researchers recorded pellets landing about <strong>6 to 50 centimeters</strong> from the entrance.</p>
 
 <p>I know Siuzi carried the soil out. How she loosened it further down the burrow is a question my footage can’t answer.</p>

@@ -46,4 +46,4 @@ related_links:
 
 <p>Here's what I like about this story. If future researchers split those spiders into several species, we already know which group keeps Clerck's name. It's the one that includes the male from Gotska Sandön.</p>
 
-<p><a href="https://doi.org/10.3390/taxonomy6040071">Read the open-access study by Coddington and colleagues</a>, published on 10 November 2026 in <em>Taxonomy</em>.</p>
+<p><a href="https://doi.org/10.3390/taxonomy6040071">Read the open-access study by Coddington and colleagues</a>, published on November 10, 2026 in <em>Taxonomy</em>.</p>

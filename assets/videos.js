@@ -16,8 +16,8 @@
     return text.toLowerCase().normalize("NFD")
       .replace(/\p{M}/gu, "").replace(/['’]/g, "")
       .replace(/[^\p{L}\p{N}]+/gu, " ")
-      .replace(/\b(molt|mold|behavior|color|hemolymph)/g, word => ({
-        molt: "moult", mold: "mould", behavior: "behaviour", color: "colour", hemolymph: "haemolymph"
+      .replace(/\b(molt|mold|behavior|defense|color|hemolymph)/g, word => ({
+        molt: "moult", mold: "mould", behavior: "behaviour", defense: "defence", color: "colour", hemolymph: "haemolymph"
       })[word])
       .replace(/\b(spider|tarantula|bug|beetle|turtle|insect|roach|web|burrow|trapdoor|leg|eye|fang|claw|hair|video)s\b/g, "$1")
       .trim();

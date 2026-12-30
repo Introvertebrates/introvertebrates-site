@@ -31,7 +31,7 @@ test('the editor, topic cards, filter controls and topic links use the same voca
 test('both web mechanics studies also belong to Silk and keep their original category', () => {
   for (const slug of ['hyptiotes-web-catapult', 'spider-and-web-mechanical-gyroscope-prey-sensing']) {
     const paper = entries.find(entry => entry.slug === slug);
-    assert.equal(paper.category, 'Behaviour & cognition');
+    assert.equal(paper.category, 'Behavior & cognition');
     assert.ok(labels(paper).includes('Silk & biomaterials'));
   }
   assert.equal(new Set(entries.map(paper => paper.url)).size, entries.length);
@@ -124,4 +124,18 @@ test('topic links, text search, sorting and an empty result work together', asyn
   const dates = cards().map(card => Date.parse(card.dataset.sourceDate));
   assert.ok(dates.length > 1);
   assert.deepEqual(dates, [...dates].sort((a, b) => a - b));
+});
+
+test('American topic labels keep shared links, original search terms and matching results', async () => {
+  assert.equal(topics['Behavior & cognition'], 'behaviour');
+  assert.equal(topics['Venom & defense'], 'defence');
+  for (const [uk, us] of [['behaviour','behavior'],['defence','defense'],['colour','color'],['fibre','fiber']]) {
+    const { cards, search, location } = await archive('?q=' + uk);
+    const previous = cards().map(card => card.dataset.searchText);
+    assert.ok(previous.length, uk);
+    search.value = us;
+    search.input();
+    assert.equal(location.searchParams.get('q'), us);
+    assert.deepEqual(cards().map(card => card.dataset.searchText), previous);
+  }
 });

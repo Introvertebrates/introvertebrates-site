@@ -2,12 +2,12 @@
 title: This spider hears flying prey—and catches it with a net
 seo_title: "How ogre-faced spiders hear and catch flying insects"
 description: Ogre-faced spiders can detect airborne sound through their legs, using low-frequency cues to launch backward net-casting strikes at flying insects.
-category: Behaviour & cognition
+category: Behavior & cognition
 additional_topics:
   - Silk & biomaterials
 posted_date: 2026-10-23
 source_date: 2020-10-29
-summary: Experiments on Deinopis spinosa combined neural recordings with behavioural tests. The spiders detected airborne sound from at least two metres away, and low-frequency tones associated with flying insects could trigger a rapid backward strike with their handheld silk net.
+summary: Experiments on Deinopis spinosa combined neural recordings with behavioral tests. The spiders detected airborne sound from at least two meters away, and low-frequency tones associated with flying insects could trigger a rapid backward strike with their handheld silk net.
 why_it_matters: Ogre-faced spiders are famous for enormous night-sensitive eyes, but this study revealed a second long-range sensory system. Their legs detect airborne sound, helping them intercept prey outside the visual hunting zone below them—without ears and without hearing exactly as humans do.
 source_url: https://doi.org/10.1016/j.cub.2020.09.048
 source_name: Current Biology
@@ -58,7 +58,7 @@ related_links:
 </p>
 
 <p>
-  The spiders responded at sound levels of 60 decibels or more from a speaker two metres away—the greatest distance tested. That does not establish their maximum range, but it shows that the sense can operate well beyond the spider's immediate reach.
+  The spiders responded at sound levels of 60 decibels or more from a speaker two meters away—the greatest distance tested. That does not establish their maximum range, but it shows that the sense can operate well beyond the spider's immediate reach.
 </p>
 
 <h2>Low sounds triggered the net</h2>
@@ -68,7 +68,7 @@ related_links:
 </p>
 
 <p>
-  The higher tones in the behavioural trials, 2,300 and 4,400 hertz, never triggered a backward strike. The separate nerve recordings showed that the spiders could detect a much wider range of sounds.
+  The higher tones in the behavioral trials, 2,300 and 4,400 hertz, never triggered a backward strike. The separate nerve recordings showed that the spiders could detect a much wider range of sounds.
 </p>
 
 <p>
@@ -82,7 +82,7 @@ related_links:
 </p>
 
 <p>
-  The behavioural trials showed that sound alone could trigger the characteristic aerial-prey attack. They did not establish exactly how accurately a spider can locate an insect, how several cues are combined during a real hunt, or whether it recognises particular prey species by sound.
+  The behavioral trials showed that sound alone could trigger the characteristic aerial-prey attack. They did not establish exactly how accurately a spider can locate an insect, how several cues are combined during a real hunt, or whether it recognizes particular prey species by sound.
 </p>
 
 <h2>More than an impressive pair of eyes</h2>
@@ -98,6 +98,6 @@ related_links:
 <h2>Read the study and watch the strike</h2>
 
 <ul>
-  <li><a href="https://doi.org/10.1016/j.cub.2020.09.048" target="_blank" rel="noopener noreferrer">Primary paper: <em>Ogre-Faced, Net-Casting Spiders Use Auditory Cues to Detect Airborne Prey</em></a>, published online 29 October 2020 in <em>Current Biology</em>.</li>
-  <li><a href="https://news.cornell.edu/stories/2020/10/buzz-kill-spiders-hear-airborne-prey-their-legs" target="_blank" rel="noopener noreferrer">Cornell University's report includes slow-motion footage of the hunting behaviour</a>.</li>
+  <li><a href="https://doi.org/10.1016/j.cub.2020.09.048" target="_blank" rel="noopener noreferrer">Primary paper: <em>Ogre-Faced, Net-Casting Spiders Use Auditory Cues to Detect Airborne Prey</em></a>, published online October 29, 2020 in <em>Current Biology</em>.</li>
+  <li><a href="https://news.cornell.edu/stories/2020/10/buzz-kill-spiders-hear-airborne-prey-their-legs" target="_blank" rel="noopener noreferrer">Cornell University's report includes slow-motion footage of the hunting behavior</a>.</li>
 </ul>

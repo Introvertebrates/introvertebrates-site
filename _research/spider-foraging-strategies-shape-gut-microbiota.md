@@ -3,7 +3,7 @@ title: Hunting style and geography help shape spider gut microbiota
 description: A large survey compares gut microbial communities across web-builders, wandering hunters, and ambush spiders.
 category: Ecology & conservation
 additional_topics:
-  - Behaviour & cognition
+  - Behavior & cognition
 posted_date: 2026-08-14
 source_date: 2025-12-13
 summary: "Would you expect the tiny organisms living inside a spider to have anything to do with how it hunts? Among 1,090 spiders from 34 families in southwestern China, wandering and ambush hunters had more diverse gut microbes than web builders. Location and the presence of microbes living inside the spiders’ cells also mattered."

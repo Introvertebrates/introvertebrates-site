@@ -2,13 +2,13 @@
 title: This spider turns its web into a spring-loaded catapult
 seo_title: "How Hyptiotes cavatus uses its web as a catapult"
 description: Hyptiotes cavatus launches its triangular web at prey, and a 2025 silk-gene study adds a new chapter to the remarkable mechanism.
-category: Behaviour & cognition
+category: Behavior & cognition
 additional_topics:
   - Silk & biomaterials
 posted_date: 2026-10-09
 source_date: 2019-05-13
 summary: The triangle-weaver Hyptiotes cavatus tightens its web through repeated movements, stores energy in the silk, and releases it when prey strikes. In a 2019 study, the spider reached peak accelerations of about 79 g; a 2025 follow-up found unusually proline-rich silk proteins that may help explain the web's demanding mechanics.
-why_it_matters: A spider's web can be an actively powered hunting device. Combining the catapult experiments with later silk research connects behaviour, biomechanics and evolution, while leaving the precise link between silk composition and performance open for testing.
+why_it_matters: A spider's web can be an actively powered hunting device. Combining the catapult experiments with later silk research connects behavior, biomechanics and evolution, while leaving the precise link between silk composition and performance open for testing.
 source_url: https://doi.org/10.1073/pnas.1821419116
 source_name: PNAS
 related_links:
@@ -24,9 +24,9 @@ related_links:
   - title: "Amazing spider facts: webs as information networks"
     url: "/spider-facts.html#fact-grid"
     note: "More examples of silk working as a sensory and mechanical system."
-  - title: "Spider behaviour: silk, webs and retreats"
+  - title: "Spider behavior: silk, webs and retreats"
     url: "/spider-behaviour.html#silk"
-    note: "Put this specialised hunting strategy into the wider context of silk use."
+    note: "Put this specialized hunting strategy into the wider context of silk use."
 social_image: "/assets/research/hyptiotes-catapult-web-sequence.png"
 social_image_alt: "Three panels show a triangle-weaver stretching, holding, and releasing its spring-loaded web."
 ---
@@ -73,7 +73,7 @@ social_image_alt: "Three panels show a triangle-weaver stretching, holding, and 
 <h2>A 2025 clue in the silk genes</h2>
 
 <p>
-  A follow-up published on <strong>4 November 2025</strong> in <a href="https://doi.org/10.1093/pnasnexus/pgaf318" target="_blank" rel="noopener noreferrer"><em>PNAS Nexus</em></a> examined the material behind the mechanism. Researchers found an expanded set of silk genes encoding exceptionally proline-rich proteins, and confirmed unusually high proline content in the silk itself.
+  A follow-up published on <strong>November 4, 2025</strong> in <a href="https://doi.org/10.1093/pnasnexus/pgaf318" target="_blank" rel="noopener noreferrer"><em>PNAS Nexus</em></a> examined the material behind the mechanism. Researchers found an expanded set of silk genes encoding exceptionally proline-rich proteins, and confirmed unusually high proline content in the silk itself.
 </p>
 
 <p>
@@ -87,7 +87,7 @@ social_image_alt: "Three panels show a triangle-weaver stretching, holding, and 
 <h2>A web as part of the hunting system</h2>
 
 <p>
-  The catapult mechanics were published in 2019; the genetic follow-up adds a later chapter. Together, they make this an unusually clear example of how an animal's behaviour and the material it produces can become one hunting system.
+  The catapult mechanics were published in 2019; the genetic follow-up adds a later chapter. Together, they make this an unusually clear example of how an animal's behavior and the material it produces can become one hunting system.
 </p>
 
 <p>
@@ -97,6 +97,6 @@ social_image_alt: "Three panels show a triangle-weaver stretching, holding, and 
 <h2>Read the papers and watch the mechanism</h2>
 
 <ul>
-  <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6575565/" target="_blank" rel="noopener noreferrer">2019 catapult study: <em>External power amplification drives prey capture in a spider web</em></a>, published 13 May 2019 in <em>PNAS</em>. Its supplementary-material links include the researchers' high-speed videos.</li>
-  <li><a href="https://academic.oup.com/pnasnexus/article/4/11/pgaf318/8313349" target="_blank" rel="noopener noreferrer">2025 silk-gene study: <em>Triangle weaver spiders construct spring-loaded webs using a novel set of genes for exceptionally proline-rich silk</em></a>, published 4 November 2025 in <em>PNAS Nexus</em>.</li>
+  <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6575565/" target="_blank" rel="noopener noreferrer">2019 catapult study: <em>External power amplification drives prey capture in a spider web</em></a>, published May 13, 2019 in <em>PNAS</em>. Its supplementary-material links include the researchers' high-speed videos.</li>
+  <li><a href="https://academic.oup.com/pnasnexus/article/4/11/pgaf318/8313349" target="_blank" rel="noopener noreferrer">2025 silk-gene study: <em>Triangle weaver spiders construct spring-loaded webs using a novel set of genes for exceptionally proline-rich silk</em></a>, published November 4, 2025 in <em>PNAS Nexus</em>.</li>
 </ul>

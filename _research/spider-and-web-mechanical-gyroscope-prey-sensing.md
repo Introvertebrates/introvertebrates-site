@@ -1,7 +1,7 @@
 ---
 title: A spider and its web may work together like a gyroscope
 description: Experiments and simulations suggest that an orb-weaver’s body movements and web architecture together provide clues about where prey struck.
-category: Behaviour & cognition
+category: Behavior & cognition
 additional_topics:
   - Silk & biomaterials
 posted_date: 2026-08-28

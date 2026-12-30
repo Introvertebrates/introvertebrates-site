@@ -5,12 +5,12 @@ seo_description: A 2026 crossing study suggests the redback spider's mating some
 description: A 2026 crossing study suggests the redback spider's mating somersault follows a surprisingly simple X-linked inheritance pattern.
 category: Evolution & genetics
 additional_topics:
-  - Behaviour & cognition
+  - Behavior & cognition
 posted_date: 2026-09-11
 last_modified_at: 2026-12-26
 source_date: 2026-08-12
-summary: "A male redback can somersault towards the female’s mouthparts during mating. What I found particularly interesting was how that behaviour reappeared in descendants of crosses between Australian redbacks and New Zealand katipō. The pattern suggests a single region on the X chromosome could be involved. A second behaviour, tightening the abdomen, proved harder to explain."
-why_it_matters: The study suggests that an extraordinary and apparently complex mating behaviour can evolve through a surprisingly simple genetic mechanism. It also shows that different parts of the redback's self-sacrificial mating strategy can be inherited independently rather than as one tightly linked package.
+summary: "A male redback can somersault toward the female’s mouthparts during mating. What I found particularly interesting was how that behavior reappeared in descendants of crosses between Australian redbacks and New Zealand katipō. The pattern suggests a single region on the X chromosome could be involved. A second behavior, tightening the abdomen, proved harder to explain."
+why_it_matters: The study suggests that an extraordinary and apparently complex mating behavior can evolve through a surprisingly simple genetic mechanism. It also shows that different parts of the redback's self-sacrificial mating strategy can be inherited independently rather than as one tightly linked package.
 social_image: "/assets/research/redback-mating-cross-results.webp"
 social_image_alt: "The redback-style mating somersault fit a single-locus X-linked pattern in the crosses. Abdominal constriction followed a more complex pattern."
 source_url: https://doi.org/10.1098/rsbl.2026.0211
@@ -26,7 +26,7 @@ related_links:
 <h2>How is the redback’s mating somersault inherited?</h2>
 
 <p>
-  Male Australian redback spiders (<em>Latrodectus hasselti</em>) perform one of the stranger mating behaviours known in spiders. During copulation, the male somersaults his abdomen toward the female's fangs, actively placing himself in a position where she can begin to eat him. The behaviour is often described as self-sacrifice because being cannibalized can increase the male's reproductive success.
+  Male Australian redback spiders (<em>Latrodectus hasselti</em>) perform one of the stranger mating behaviors known in spiders. During copulation, the male somersaults his abdomen toward the female's fangs, actively placing himself in a position where she can begin to eat him. The behavior is often described as self-sacrifice because being cannibalized can increase the male's reproductive success.
 </p>
 
 <p>
@@ -34,7 +34,7 @@ related_links:
 </p>
 
 <p>
-  Their close New Zealand relative, the katipō (<em>Latrodectus katipo</em>), does not show these self-sacrificial mating traits. That difference gave researchers a rare opportunity to ask how such an elaborate behaviour is inherited.
+  Their close New Zealand relative, the katipō (<em>Latrodectus katipo</em>), does not show these self-sacrificial mating traits. That difference gave researchers a rare opportunity to ask how such an elaborate behavior is inherited.
 </p>
 
 <p>
@@ -53,7 +53,7 @@ related_links:
 <h2>What makes that interesting</h2>
 
 <p>
-  At first glance, deliberately flipping into a mate's fangs looks like the kind of behaviour that should require a complicated network of genetic changes. The study suggests otherwise. An extremely unusual behavioural trait can apparently be inherited through a comparatively simple genetic mechanism.
+  At first glance, deliberately flipping into a mate's fangs looks like the kind of behavior that should require a complicated network of genetic changes. The study suggests otherwise. An extremely unusual behavioral trait can apparently be inherited through a comparatively simple genetic mechanism.
 </p>
 
 <p>
@@ -61,19 +61,19 @@ related_links:
 </p>
 
 <p>
-  That makes the redback–katipō comparison particularly valuable for understanding how complex behaviour evolves. Evolution does not necessarily have to produce an entire behavioural package at once. Separate components can have different genetic histories and still end up working together as a remarkably specialized mating strategy.
+  That makes the redback–katipō comparison particularly valuable for understanding how complex behavior evolves. Evolution does not necessarily have to produce an entire behavioral package at once. Separate components can have different genetic histories and still end up working together as a remarkably specialized mating strategy.
 </p>
 
 <h2>Why it matters</h2>
 
 <p>
-  The study gives researchers an unusually clear route into the genetics of spider behaviour. Redbacks and katipō are close relatives, yet their males differ dramatically in what happens during mating. Crossing them allows researchers to move beyond simply describing the behaviour and begin asking how it arose and how quickly it could change during evolution.
+  The study gives researchers an unusually clear route into the genetics of spider behavior. Redbacks and katipō are close relatives, yet their males differ dramatically in what happens during mating. Crossing them allows researchers to move beyond simply describing the behavior and begin asking how it arose and how quickly it could change during evolution.
 </p>
 
 <p>
-  It is also a good warning against reducing the result to a "suicide gene." The researchers identified an inheritance pattern consistent with a single X-linked locus for the somersault; they have not yet identified one specific gene that causes the behaviour. Work on the underlying genes is still continuing.
+  It is also a good warning against reducing the result to a "suicide gene." The researchers identified an inheritance pattern consistent with a single X-linked locus for the somersault; they have not yet identified one specific gene that causes the behavior. Work on the underlying genes is still continuing.
 </p>
 
 <p>
-  What the study does show is arguably more interesting anyway: even one of the most extreme mating behaviours in spiders may rest on a genetic architecture far simpler than its appearance suggests.
+  What the study does show is arguably more interesting anyway: even one of the most extreme mating behaviors in spiders may rest on a genetic architecture far simpler than its appearance suggests.
 </p>

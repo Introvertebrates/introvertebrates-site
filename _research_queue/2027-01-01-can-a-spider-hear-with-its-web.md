@@ -2,7 +2,7 @@
 approved: true
 title: Can a spider hear with its web?
 description: A tiny loudspeaker, an orb web and a spider that ducked. How researchers tested whether an orb-weaver can pick up sound through silk.
-category: Behaviour & cognition
+category: Behavior & cognition
 additional_topics:
   - Silk & biomaterials
 posted_date: 2027-01-01
@@ -34,15 +34,15 @@ related_links:
 
 <h2>What made the spider duck?</h2>
 
-<p>They played a steady 200 Hz tone for three seconds from a loudspeaker three metres away. Six of the twelve orb-weavers they tested crouched down. When they played the same tone louder to another group, eleven out of twelve reacted. Some of them turned.</p>
+<p>They played a steady 200 Hz tone for three seconds from a loudspeaker three meters away. Six of the twelve orb-weavers they tested crouched down. When they played the same tone louder to another group, eleven out of twelve reacted. Some of them turned.</p>
 
 <p>That still leaves a fairly important question. Did the spider feel the air moving against its body, or did it feel the silk moving under its feet?</p>
 
 <h2>Move the loudspeaker closer. Much closer.</h2>
 
-<p>This is the part of the experiment I really like. They put a tiny loudspeaker about two millimetres from the web. The spider was sitting five centimetres away.</p>
+<p>This is the part of the experiment I really like. They put a tiny loudspeaker about two millimeters from the web. The spider was sitting five centimeters away.</p>
 
-<p>That doesn’t sound like much of a distance. But by the time the sound reached the spider through the air, the researchers measured so little air movement that they wouldn’t expect the spider to pick it up directly. The silk next to the loudspeaker, on the other hand, was moving. And that movement travelled along the threads to the spider.</p>
+<p>That doesn’t sound like much of a distance. But by the time the sound reached the spider through the air, the researchers measured so little air movement that they wouldn’t expect the spider to pick it up directly. The silk next to the loudspeaker, on the other hand, was moving. And that movement traveled along the threads to the spider.</p>
 
 <p>Four of the twelve spiders ducked.</p>
 

@@ -35,7 +35,7 @@ def homepage_items(entries, previous, catalog, check_accessible=None):
             **item,
             'published': published.astimezone(dt.timezone.utc).isoformat(),
             'date': published.astimezone(dt.timezone.utc).isoformat(),
-            'date_label': f'{day.day} {calendar.month_name[day.month]} {day.year}',
+            'date_label': f'{calendar.month_name[day.month]} {day.day}, {day.year}',
             'type': 'video',
             'label': 'YouTube Short' if short else 'New on YouTube',
             'description': item['summary'],

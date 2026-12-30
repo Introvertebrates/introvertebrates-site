@@ -319,8 +319,8 @@
     <header class="article-header">
       <div class="meta-row">
         <span class="meta-item"><a href="/#about">Edited by Erlend</a></span>
-        <span class="meta-item"><span class="meta-label">Posted:</span><span>{{ page.posted_date | date: "%-d %B %Y" }}</span></span>
-        <span class="meta-item"><span class="meta-label">Source:</span><span>{{ page.source_date | date: "%-d %B %Y" }}</span></span>
+        <span class="meta-item"><span class="meta-label">Posted:</span><span>{{ page.posted_date | date: "%B %-d, %Y" }}</span></span>
+        <span class="meta-item"><span class="meta-label">Source:</span><span>{{ page.source_date | date: "%B %-d, %Y" }}</span></span>
       </div>
       {% include research-topic-links.html paper=page %}
       <h1>{{ page.title }}</h1>

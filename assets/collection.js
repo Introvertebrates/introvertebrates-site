@@ -18,7 +18,10 @@
       .replace(/\p{M}/gu, "")
       .replace(/['’]/g, "")
       .replace(/[^\p{L}\p{N}]+/gu, " ")
-      .replace(/\bmolt/g, "moult")
+      .replace(/\b(pre)?moult/g, "$1molt")
+      .replace(/\bcolour/g, "color")
+      .replace(/\bbehaviour/g, "behavior")
+      .replace(/\bdefence/g, "defense")
       .replace(/\b(spider|tarantula|beetle|bug|turtle|insect|invertebrate)s\b/g, "$1")
       .trim();
   }

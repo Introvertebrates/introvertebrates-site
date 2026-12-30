@@ -1,7 +1,7 @@
 ---
 title: Tarantulas may navigate more flexibly than we assumed
 description: Nine field observations suggest flexible, experience-based spatial orientation in wild tarantulas, while leaving the underlying mechanisms unresolved.
-category: Behaviour & cognition
+category: Behavior & cognition
 posted_date: 2026-04-18
 source_date: 2026-03-30
 summary: Nine field observations of arboreal and fossorial tarantulas describe repeated visits to productive locations and rapid, directed returns to retreats. The patterns are consistent with experience-based spatial orientation, but controlled experiments are still needed.
@@ -35,7 +35,7 @@ related_links:
 
 <h2>Why it matters</h2>
 
-<p>Natural-history observations are valuable because they reveal behaviours worth testing under controlled conditions. Here, the strongest conclusion is not “tarantulas are secretly geniuses,” but that their navigation may be more adaptable than the usual fuzzy-robot stereotype allows.</p>
+<p>Natural-history observations are valuable because they reveal behaviors worth testing under controlled conditions. Here, the strongest conclusion is not “tarantulas are secretly geniuses,” but that their navigation may be more adaptable than the usual fuzzy-robot stereotype allows.</p>
 
 <p>One way to test route choice is to give a spider two paths and see which one it takes after removing the target. That’s what researchers did in the <a href="/research/jumping-spider-planned-detours/">jumping spider detour experiment</a>.</p>
 

@@ -2,7 +2,7 @@
 title: Sydney funnel-web burrows are shaped by hidden anchors underground
 seo_title: "How Sydney funnel-web spiders build their burrows"
 description: Field surveys and plaster casts reveal how Atrax robustus builds twisting burrows along rocks and tree roots—and why not every funnel-web home has an obvious funnel.
-category: Behaviour & cognition
+category: Behavior & cognition
 additional_topics:
   - Ecology & conservation
   - Silk & biomaterials
@@ -41,14 +41,14 @@ social_image_alt: "Two cutaways show Sydney funnel-web burrows following sandsto
 </p>
 
 <p>
-  The underground casts made the association even clearer. Every cast burrow followed a rock or tree root, including burrows whose anchor had been hidden below the surface. Some ran beneath more than 50 centimetres of sandstone; others curved around roots, stumps or gaps between boulders.
+  The underground casts made the association even clearer. Every cast burrow followed a rock or tree root, including burrows whose anchor had been hidden below the surface. Some ran beneath more than 50 centimeters of sandstone; others curved around roots, stumps or gaps between boulders.
 </p>
 
 <p>
   The study describes this as a microhabitat association, not definitive proof that each spider consciously compares sites and selects the best one. Structural constraints could contribute to the pattern. Even so, the consistency above and below ground shows that solid features are fundamental to how these burrows are positioned and shaped.
 </p>
 
-<h2>A tunnel moulded by rock and root</h2>
+<h2>A tunnel molded by rock and root</h2>
 
 <p>
   Rather than descending as neat vertical shafts, the burrows varied widely in direction, depth and form. Those beside sandstone generally followed the rock's horizontal plane, while burrows associated with trees tended to trace roots more vertically. Most consisted of a tunnel ending in a widened chamber, and several had a second chamber partway along.
@@ -72,7 +72,7 @@ social_image_alt: "Two cutaways show Sydney funnel-web burrows following sandsto
 <h2>Not every funnel-web builds an obvious funnel</h2>
 
 <p>
-  Every measured burrow had radiating silk triplines. These strong, non-sticky lines extend the spider's sensory reach beyond the entrance, transmitting vibrations when potential prey moves nearby. The longest recorded tripline reached 51 centimetres.
+  Every measured burrow had radiating silk triplines. These strong, non-sticky lines extend the spider's sensory reach beyond the entrance, transmitting vibrations when potential prey moves nearby. The longest recorded tripline reached 51 centimeters.
 </p>
 
 <p>
@@ -88,7 +88,7 @@ social_image_alt: "Two cutaways show Sydney funnel-web burrows following sandsto
   <figcaption>This is <em>Linothele fallax</em>, a South American curtain-web spider from my collection. I filmed the spider catching a roach. <a href="https://www.youtube.com/shorts/93NbTdoMkYI" target="_blank" rel="noopener noreferrer">Watch the Short</a>. <a href="/species/linothele-fallax.html">See the species profile</a>.</figcaption>
 </figure>
 
-<h2>Dense neighbourhoods in the forest</h2>
+<h2>Dense neighborhoods in the forest</h2>
 
 <p>
   The researchers found aggregations containing between nine and 42 burrows. These clusters occurred in patches dominated by <em>Allocasuarina</em> trees, although the study was not designed to test landscape-wide habitat preferences and cannot establish that the trees themselves caused the aggregations.

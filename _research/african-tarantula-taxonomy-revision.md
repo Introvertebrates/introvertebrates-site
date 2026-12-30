@@ -11,7 +11,7 @@ social_image_alt: "Three historical names, Hysterocrates crassipes, Hysterocrate
 source_url: https://doi.org/10.13156/arac.2026.20.6.10
 source_name: Arachnology
 related_links:
-  - title: "Blue tarantulas may be easier to tell apart by colour than by body shape"
+  - title: "Blue tarantulas may be easier to tell apart by color than by body shape"
     url: "/research/blue-tarantulas-may-be-easier-to-tell-apart-by-color-than-by-body-shape/"
 ---
 

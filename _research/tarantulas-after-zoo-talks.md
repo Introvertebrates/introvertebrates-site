@@ -1,7 +1,7 @@
 ---
 title: What did three tarantulas do after a zoo talk?
 description: Did handling for public talks affect how three female Brachypelma hamorii used their shelters? A London Zoo study also tracked movements that included grooming.
-category: Behaviour & cognition
+category: Behavior & cognition
 posted_date: 2026-12-26
 source_date: 2022-04-11
 guide_companion: true
@@ -20,7 +20,7 @@ related_links:
     note: "Compare the way a different researcher recorded grooming."
   - title: "Grooming and cleaning"
     url: "/spider-behaviour.html#grooming"
-    note: "Watch a wolf spider draw a leg towards its mouthparts."
+    note: "Watch a wolf spider draw a leg toward its mouthparts."
 ---
 
 <figure class="article-feature-photo">

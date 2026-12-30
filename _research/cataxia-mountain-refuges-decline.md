@@ -24,13 +24,13 @@ related_links:
 </p>
 
 <p>
-  These are not spiders built for rapid escape or recolonisation. A young <em>Cataxia</em> establishes a silk-lined burrow and may remain close to it for years. Females are long-lived, while dispersal between isolated mountains and gullies is limited. The same traits that allowed distinct species to persist in separate “sky islands” also leave them dangerously exposed when those refuges shrink.
+  These are not spiders built for rapid escape or recolonization. A young <em>Cataxia</em> establishes a silk-lined burrow and may remain close to it for years. Females are long-lived, while dispersal between isolated mountains and gullies is limited. The same traits that allowed distinct species to persist in separate “sky islands” also leave them dangerously exposed when those refuges shrink.
 </p>
 
 <h2>Returning after 22 years</h2>
 
 <p>
-  Researchers returned to sites surveyed in 2002 and repeated searches across more than 250 kilometres of rugged terrain. They counted and mapped the spiders' characteristic burrow entrances, then used those observations to estimate changes in abundance and occupied area.
+  Researchers returned to sites surveyed in 2002 and repeated searches across more than 250 kilometers of rugged terrain. They counted and mapped the spiders' characteristic burrow entrances, then used those observations to estimate changes in abundance and occupied area.
 </p>
 
 <p>
@@ -57,7 +57,7 @@ related_links:
 </p>
 
 <p>
-  This is one reason long-lived invertebrates can decline quietly. Their disappearance does not necessarily arrive as a sudden crash. It can unfold as an ageing collection of survivors, increasingly isolated from one another, with fewer young spiders appearing after each breeding season.
+  This is one reason long-lived invertebrates can decline quietly. Their disappearance does not necessarily arrive as a sudden crash. It can unfold as an aging collection of survivors, increasingly isolated from one another, with fewer young spiders appearing after each breeding season.
 </p>
 
 <h2>Fire, drying and shrinking refuges</h2>
@@ -67,7 +67,7 @@ related_links:
 </p>
 
 <p>
-  Fire can change more than the vegetation above a burrow. Intense or repeated burns can remove shade and leaf litter, dry the soil, destabilise steep slopes and alter the humid microclimate these spiders depend on. A population may survive the immediate passage of fire yet lose the sheltered conditions needed for juveniles to establish afterwards.
+  Fire can change more than the vegetation above a burrow. Intense or repeated burns can remove shade and leaf litter, dry the soil, destabilize steep slopes and alter the humid microclimate these spiders depend on. A population may survive the immediate passage of fire yet lose the sheltered conditions needed for juveniles to establish afterwards.
 </p>
 
 <p>
@@ -99,7 +99,7 @@ related_links:
 </p>
 
 <p>
-  Continued surveys are essential. Burrow counts, age structure and microclimate monitoring can reveal whether surviving populations are stabilising, still contracting or failing to replace old adults. Formal conservation assessments may also follow, but the new study does not by itself grant all four species a particular legal or IUCN category.
+  Continued surveys are essential. Burrow counts, age structure and microclimate monitoring can reveal whether surviving populations are stabilizing, still contracting or failing to replace old adults. Formal conservation assessments may also follow, but the new study does not by itself grant all four species a particular legal or IUCN category.
 </p>
 
 <h2>Still present is not the same as safe</h2>

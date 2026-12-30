@@ -3,10 +3,10 @@ title: Invasive brown widow egg sacs largely escape parasitoid wasps
 description: A 2026 field study in Israel found just one parasitized brown-widow egg sac among 1,895, far fewer than in three native widow species.
 category: Ecology & conservation
 additional_topics:
-  - Venom & defence
+  - Venom & defense
 posted_date: 2026-09-25
 source_date: 2026-09-19
-summary: "Out of 1,895 brown widow egg sacs, just one had been parasitised. That’s the figure that caught my attention. For three native widow species in the same Israeli survey, the proportion ranged from 7.4% to 23%."
+summary: "Out of 1,895 brown widow egg sacs, just one had been parasitized. That’s the figure that caught my attention. For three native widow species in the same Israeli survey, the proportion ranged from 7.4% to 23%."
 why_it_matters: Escaping natural enemies may help the brown widow spread, while releasing these parasitoids as biological control could harm native widows far more than the invader.
 source_url: https://doi.org/10.1007/s10530-026-03928-x
 source_name: Biological Invasions
@@ -50,7 +50,7 @@ related_links:
 </p>
 
 <p>
-  The field study did not isolate every defence. Earlier laboratory work found that the brown widow’s distinctive spike-covered silk can hinder a wasp trying to lay eggs through the sac wall. Females can also actively guard their sacs and drive approaching parasitoids away. The near absence of parasitism may therefore reflect a combination of habitat, egg-sac architecture, maternal defence and host quality.
+  The field study did not isolate every defense. Earlier laboratory work found that the brown widow’s distinctive spike-covered silk can hinder a wasp trying to lay eggs through the sac wall. Females can also actively guard their sacs and drive approaching parasitoids away. The near absence of parasitism may therefore reflect a combination of habitat, egg-sac architecture, maternal defense and host quality.
 </p>
 
 <h2>An advantage during invasion</h2>
@@ -70,13 +70,13 @@ related_links:
 </p>
 
 <p>
-  That is a warning rather than the result of a management trial. The study did not release parasitoids or measure population-level control. It shows that the proposed agent attacks the native species far more readily under the sampled conditions—exactly the imbalance that a responsible control programme would need to avoid.
+  That is a warning rather than the result of a management trial. The study did not release parasitoids or measure population-level control. It shows that the proposed agent attacks the native species far more readily under the sampled conditions—exactly the imbalance that a responsible control program would need to avoid.
 </p>
 
 <h2>Important caveats</h2>
 
 <p>
-  The species were not distributed evenly among identical habitats, and the parasitoid was detected only in the central Negev. Earlier controlled experiments support the idea that the brown widow’s advantage is not explained by habitat alone, but the new field survey cannot assign a precise share of the difference to each defence.
+  The species were not distributed evenly among identical habitats, and the parasitoid was detected only in the central Negev. Earlier controlled experiments support the idea that the brown widow’s advantage is not explained by habitat alone, but the new field survey cannot assign a precise share of the difference to each defense.
 </p>
 
 <p>

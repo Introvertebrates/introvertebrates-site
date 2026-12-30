@@ -3,7 +3,7 @@ title: Does a trapdoor keep a desert wolf spider’s burrow cool?
 description: Experiments in the Negev compared covered and open burrows to find out how much the door changes the air at the bottom.
 category: Ecology & conservation
 additional_topics:
-  - Behaviour & cognition
+  - Behavior & cognition
 posted_date: 2026-12-25
 source_date: 2021-10-18
 guide_companion: true
@@ -12,14 +12,14 @@ why_it_matters: The ground at the entrance can get hot in the sun. The spider sp
 source_url: https://doi.org/10.3390/insects12100943
 source_name: Insects
 social_image: "/assets/research/desert-wolf-spider-burrow-climate.webp"
-social_image_alt: "Cutaway of covered and open Negev study burrows with sensors in the air towards the bottom."
+social_image_alt: "Cutaway of covered and open Negev study burrows with sensors in the air toward the bottom."
 related_links:
   - title: "How burrowing wolf spiders dig with their fangs"
     url: "/research/geolycosa-wolf-spider-excavation/"
     note: "See how other wolf spiders loosen soil and haul it out of the tunnel."
   - title: "Burrowing and modifying the environment"
     url: "/spider-behaviour.html#burrowing"
-    note: "Return to the Spider Behaviour guide."
+    note: "Return to the Spider Behavior guide."
 ---
 
 <h2>Measure where the spider waits</h2>
@@ -35,6 +35,6 @@ related_links:
 
 <h2>A small difference below ground</h2>
 
-<p>At midday, the larger test burrows warmed by <strong>less than 1&nbsp;°C more</strong> at the bottom when opened than when left covered. The researchers also compared the amount of water vapour in the air. That measurement showed no clear difference between the two conditions. The results apply to the bottoms of these narrow burrows over short summer trials.</p>
+<p>At midday, the larger test burrows warmed by <strong>less than 1&nbsp;°C more</strong> at the bottom when opened than when left covered. The researchers also compared the amount of water vapor in the air. That measurement showed no clear difference between the two conditions. The results apply to the bottoms of these narrow burrows over short summer trials.</p>
 
 <p>When researchers lifted their doors, the spiders often spun a little silk mesh across the entrance. Could that help keep predators out? The team raised the possibility. It’s a question I’d like to see tested, especially given how little lifting the cover changed the air at the bottom of the test burrows.</p>

@@ -1,7 +1,7 @@
 ---
 title: "How spiders wrap their prey"
 description: "Across 113 species, researchers traced two ways spiders apply silk to prey and found that several kinds of silk glands contribute."
-category: Behaviour & cognition
+category: Behavior & cognition
 additional_topics:
   - Silk & biomaterials
   - Evolution & genetics
@@ -37,7 +37,7 @@ related_links:
 
 <h2>Two ways to apply silk</h2>
 
-<p>Maitry Jani and colleagues compared prey wrapping across 113 spider species, combining their own observations with published records. In <strong>direct silk-laying</strong>, the spider brings its spinnerets to the prey and puts silk straight onto it. In <strong>hind-leg wrapping</strong>, the last pair of legs draws silk from the spinnerets and applies it. When a spider wraps also varies. Some deploy silk during the attack, while others add it after biting or immobilising the prey.</p>
+<p>Maitry Jani and colleagues compared prey wrapping across 113 spider species, combining their own observations with published records. In <strong>direct silk-laying</strong>, the spider brings its spinnerets to the prey and puts silk straight onto it. In <strong>hind-leg wrapping</strong>, the last pair of legs draws silk from the spinnerets and applies it. When a spider wraps also varies. Some deploy silk during the attack, while others add it after biting or immobilizing the prey.</p>
 
 <figure class="article-feature-photo article-diagram">
   <img src="/assets/research/spider-prey-wrapping-techniques.png" alt="In direct silk-laying, the spinnerets touch the prey and deposit silk. In hind-leg wrapping, the spider uses a hind leg to draw silk from the spinnerets and lay it onto the prey." width="1500" height="810" loading="lazy" decoding="async">
@@ -48,6 +48,6 @@ related_links:
 
 <h2>How old are these techniques?</h2>
 
-<p>When the researchers mapped the behaviours onto the spider family tree, they found evidence that wrapping evolved in multiple branches and was lost repeatedly. The model that best fit their data favoured a sequence in which direct silk-laying appeared before hind-leg wrapping. That order is an inference from living species. The high-speed footage answers a different question directly: how spiders alive today move silk from their spinnerets onto their prey.</p>
+<p>When the researchers mapped the behaviors onto the spider family tree, they found evidence that wrapping evolved in multiple branches and was lost repeatedly. The model that best fit their data favored a sequence in which direct silk-laying appeared before hind-leg wrapping. That order is an inference from living species. The high-speed footage answers a different question directly: how spiders alive today move silk from their spinnerets onto their prey.</p>
 
-<p><a href="https://doi.org/10.1002/ece3.74340">Read the original study by Jani and colleagues</a>, published on 10 December 2026 in <em>Ecology and Evolution</em>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13855387/">Open full text at PubMed Central</a>.</p>
+<p><a href="https://doi.org/10.1002/ece3.74340">Read the original study by Jani and colleagues</a>, published on December 10, 2026 in <em>Ecology and Evolution</em>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13855387/">Open full text at PubMed Central</a>.</p>

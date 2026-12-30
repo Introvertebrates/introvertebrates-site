@@ -29,6 +29,14 @@
     return element;
   };
 
+  // Keep old bookmarked queries and original paper titles searchable in either spelling.
+  const searchText = text => text.toLowerCase()
+    .replace(/\bbehaviour/g, "behavior").replace(/\bdefence/g, "defense")
+    .replace(/\bcolour/g, "color").replace(/\b(pre)?moult/g, "$1molt")
+    .replace(/\bfibre/g, "fiber").replace(/\bhaemolymph/g, "hemolymph")
+    .replace(/\bcentre/g, "center").replace(/\borganisation/g, "organization")
+    .replace(/\bspecialis/g, "specializ").replace(/\brecognis/g, "recogniz");
+
   const buildEntry = (entry) => {
     const article = document.createElement("article");
     article.className = "entry";
@@ -37,10 +45,10 @@
     article.dataset.topics = topics.map(label => topicSlugs.get(label)).join(" ");
     article.dataset.postedDate = entry.posted_date || "";
     article.dataset.sourceDate = entry.source_date || "";
-    article.dataset.searchText = [
+    article.dataset.searchText = searchText([
       entry.title, entry.description, entry.summary, entry.why_it_matters,
       ...topics, entry.source_name, entry.search_body
-    ].filter(Boolean).join(" ").toLocaleLowerCase();
+    ].filter(Boolean).join(" "));
 
     const dates = appendText(article, "div", "entry-dates", "");
     const posted = appendText(dates, "span", "entry-date-item", "");
@@ -127,7 +135,7 @@
   };
 
   const renderEntries = () => {
-    const words = searchTerm.split(/\s+/).filter(Boolean);
+    const words = searchText(searchTerm).split(/\s+/).filter(Boolean);
     const filtered = entries.filter((entry) =>
       (activeFilter === "all" || entry.dataset.topics.split(" ").includes(activeFilter)) &&
       words.every((word) => entry.dataset.searchText.includes(word))

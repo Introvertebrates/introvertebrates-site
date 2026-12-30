@@ -2,7 +2,7 @@
 title: "What helps a wolf spider hunt on schedule?"
 seo_title: "Dopamine and the daily hunting rhythm of a wolf spider"
 description: "A study of a rice-field wolf spider links daily patterns in gene activity to the brain chemistry that helps it find prey."
-category: Behaviour & cognition
+category: Behavior & cognition
 additional_topics:
   - Evolution & genetics
 posted_date: 2026-12-11
@@ -38,4 +38,4 @@ related_links:
 
 <p>The daily patterns suggest a link between the spider's internal clock and the chemistry involved in hunting. The experiment directly tested the role of the enzyme's gene. Establishing whether the clock controls that gene would take a direct test of the clock itself. A lab difference in search time also leaves an open question for rice fields: whether the time of day makes a meaningful difference to how many pests these spiders catch.</p>
 
-<p>Read the <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/1749-4877.70246">open-access study by Fengjie Liu and colleagues</a>, published on 4 December 2026 in <em>Integrative Zoology</em>.</p>
+<p>Read the <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/1749-4877.70246">open-access study by Fengjie Liu and colleagues</a>, published on December 4, 2026 in <em>Integrative Zoology</em>.</p>

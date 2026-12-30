@@ -3,12 +3,12 @@ title: What happens when a jumping spider falls asleep?
 seo_title: "Do jumping spiders sleep with their eyes open?"
 seo_description: "Jumping spiders have no eyelids to close. So how did researchers spot signs of REM-like sleep? Have a look at what moves behind those big eyes."
 description: Translucent spiderlings revealed regular bouts of moving retinas, twitching limbs and curled legs—a striking pattern resembling REM sleep.
-category: Behaviour & cognition
+category: Behavior & cognition
 posted_date: 2026-10-16
 last_modified_at: 2026-12-26
 source_date: 2022-08-08
 summary: "Jumping spiders sleep with their eyes open. They don’t have eyelids to close. What I find fascinating is that if you look at a spiderling at just the right age, you can actually see the retinas moving inside its head."
-why_it_matters: REM-like behaviour in a tiny, distantly related visual hunter could help researchers investigate how active sleep evolved and what it does. The observations are compelling, but they do not establish that spider sleep is physiologically identical to human REM sleep—or that spiders dream.
+why_it_matters: REM-like behavior in a tiny, distantly related visual hunter could help researchers investigate how active sleep evolved and what it does. The observations are compelling, but they do not establish that spider sleep is physiologically identical to human REM sleep—or that spiders dream.
 social_image: "/assets/research/jumping-spider-retinal-motion.webp"
 social_image_alt: "Two schematics of a spiderling’s principal eye show the same lens fixed at the front and the retinal tube angled in a different direction behind it."
 source_url: https://doi.org/10.1073/pnas.2204754119
@@ -20,9 +20,9 @@ related_links:
   - title: "How spider eyes work"
     url: "/spider-anatomy.html#front-end"
     note: "An illustrated guide to the eyes and other front-end structures."
-  - title: "Spider behaviour: rest and sleep"
+  - title: "Spider behavior: rest and sleep"
     url: "/spider-behaviour.html#sleep"
-    note: "Place the sleep discoveries in the wider context of spider behaviour."
+    note: "Place the sleep discoveries in the wider context of spider behavior."
 ---
 
 <h2>How can you tell when a jumping spider is asleep?</h2>
@@ -43,7 +43,7 @@ related_links:
 <h2>Regular bouts through the night</h2>
 
 <p>
-  The study filmed <strong>34 spiderlings</strong>, each between one and nine days after emerging and only about 1–2 millimetres long, from 19:00 to 07:00 under infrared light.
+  The study filmed <strong>34 spiderlings</strong>, each between one and nine days after emerging and only about 1–2 millimeters long, from 19:00 to 07:00 under infrared light.
 </p>
 
 <p>
@@ -55,13 +55,13 @@ related_links:
 </p>
 
 <p>
-  The researchers also distinguished these episodes from coordinated behaviours such as stretching, cleaning and adjusting a supporting silk line. Those orderly movements probably represented brief awakenings rather than the same active resting state.
+  The researchers also distinguished these episodes from coordinated behaviors such as stretching, cleaning and adjusting a supporting silk line. Those orderly movements probably represented brief awakenings rather than the same active resting state.
 </p>
 
 <h2>Why call it REM-like?</h2>
 
 <p>
-  In vertebrates, rapid eye movement sleep combines periodic eye movements with reduced muscle tone and small twitches. The spiderlings showed a striking behavioural parallel: moving retinas, twitching and broad leg curls that may reflect a temporary loss of hydraulic pressure in the legs.
+  In vertebrates, rapid eye movement sleep combines periodic eye movements with reduced muscle tone and small twitches. The spiderlings showed a striking behavioral parallel: moving retinas, twitching and broad leg curls that may reflect a temporary loss of hydraulic pressure in the legs.
 </p>
 
 <p>
@@ -69,7 +69,7 @@ related_links:
 </p>
 
 <p>
-  Together, these repeated and coordinated behaviours provide evidence for an <strong>REM sleep-like state</strong> in a terrestrial invertebrate. They do not prove that a spider's internal physiology matches mammalian REM sleep exactly.
+  Together, these repeated and coordinated behaviors provide evidence for an <strong>REM sleep-like state</strong> in a terrestrial invertebrate. They do not prove that a spider's internal physiology matches mammalian REM sleep exactly.
 </p>
 
 
@@ -77,7 +77,7 @@ related_links:
   <p class="eyebrow">2026 follow-up</p>
   <h2>Testing for sleep in a second species</h2>
   <p>
-    This 2022 study discovered the REM-like pattern, but it could not establish whether the spiders were truly asleep. A 2026 study tested that question in <em>Portia fimbriata</em> and found a circadian rhythm, organised two-stage sleep, reduced responsiveness during REM-like periods and rebound sleep after disruption.
+    This 2022 study discovered the REM-like pattern, but it could not establish whether the spiders were truly asleep. A 2026 study tested that question in <em>Portia fimbriata</em> and found a circadian rhythm, organized two-stage sleep, reduced responsiveness during REM-like periods and rebound sleep after disruption.
   </p>
   <p>
     <a href="/research/jumping-spiders-two-stage-sleep/"><strong>Read the follow-up: Experiments confirm two-stage sleep in jumping spiders →</strong></a>
@@ -87,7 +87,7 @@ related_links:
 <h2>Do jumping spiders dream?</h2>
 
 <p>
-  The honest answer is that we do not know. The study measured visible behaviour, not the spider's brain activity or subjective experience. Retinal movement and twitching are intriguing parallels, but neither can tell us what—if anything—the animal experiences during the episode.
+  The honest answer is that we do not know. The study measured visible behavior, not the spider's brain activity or subjective experience. Retinal movement and twitching are intriguing parallels, but neither can tell us what—if anything—the animal experiences during the episode.
 </p>
 
 <p>
@@ -97,7 +97,7 @@ related_links:
 <h2>A broader view of sleep</h2>
 
 <p>
-  Sleep-like states occur widely across the animal kingdom, but active sleep phases have been studied most thoroughly in mammals and birds. Finding comparable behavioural rhythms in a lineage so distant from vertebrates raises a larger question: are REM-like states ancient, have they evolved repeatedly, or do different nervous systems arrive at similar solutions for different reasons?
+  Sleep-like states occur widely across the animal kingdom, but active sleep phases have been studied most thoroughly in mammals and birds. Finding comparable behavioral rhythms in a lineage so distant from vertebrates raises a larger question: are REM-like states ancient, have they evolved repeatedly, or do different nervous systems arrive at similar solutions for different reasons?
 </p>
 
 <p>
@@ -117,6 +117,6 @@ related_links:
 <h2>Read the study and watch the spiders</h2>
 
 <ul>
-  <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9388130/" target="_blank" rel="noopener noreferrer">Open full text: <em>Regularly occurring bouts of retinal movements suggest an REM sleep–like state in jumping spiders</em></a>, published 8 August 2022 in <em>PNAS</em>.</li>
+  <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9388130/" target="_blank" rel="noopener noreferrer">Open full text: <em>Regularly occurring bouts of retinal movements suggest an REM sleep–like state in jumping spiders</em></a>, published August 8, 2022 in <em>PNAS</em>.</li>
   <li>The paper includes supplementary videos showing tracked retinal tubes, an hour of spiderling rest at 64× speed, leg curling and individual twitches.</li>
 </ul>

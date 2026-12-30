@@ -24,7 +24,7 @@ related_links:
 
 <p>Next time you see a spider run up something smooth, take a look at its feet if it stops long enough. In the running crab spider <em>Philodromus dispar</em>, there’s a tuft of adhesive hairs right at the tip of each foot. Under an electron microscope, you can see even finer branches coming off those hairs. Many have flat ends that can lie close against the surface.</p>
 
-<p>Jonas O. Wolff and Stanislav N. Gorb studied the pads and then tested live, tethered spiders on smooth and textured epoxy resin. They measured how hard each spider pulled as it tried to walk. Several textures reduced grip, especially surfaces with bumps around <strong>0.3 to 1 micrometre</strong> across. That’s a fraction of the width of a typical human hair.</p>
+<p>Jonas O. Wolff and Stanislav N. Gorb studied the pads and then tested live, tethered spiders on smooth and textured epoxy resin. They measured how hard each spider pulled as it tried to walk. Several textures reduced grip, especially surfaces with bumps around <strong>0.3 to 1 micrometer</strong> across. That’s a fraction of the width of a typical human hair.</p>
 
 <figure class="article-feature-photo article-diagram">
   <img src="/assets/research/spider-foot-grip-surface-roughness.webp" alt="A side view identifies a claw and the hair tuft at the spider’s foot. Enlarged sketches show flattened tips resting on smooth resin and touching fewer points on a finely textured surface." width="1440" height="960" loading="lazy" decoding="async">

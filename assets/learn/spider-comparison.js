@@ -1050,11 +1050,11 @@ const copy=[
   [
     ['An extra pair of legs?','It’s easy to mistake the pedipalps for another pair of legs, especially on a tarantula. There’s one on either side of the jaws. Spiders use them to feel their surroundings and handle food. Mature males also use them to transfer sperm.'],
     ['The first of four pairs','These are the front walking legs. The pedipalps are the shorter appendages between the front legs and the jaws. Try switching between the two.'],
-    ['Where does the fang start?','Each chelicera has a thick base and a hinged fang. The bases point forwards in the mygalomorphs and hang down in the jumping spider.'],
+    ['Where does the fang start?','Each chelicera has a thick base and a hinged fang. The bases point forward in the mygalomorphs and hang down in the jumping spider.'],
     ['Where’s the hinge?','The whole curved part is the fang. The circle at its base marks the hinge. Select Fangs at the top to see it move.']
   ],
   [
-    ['Eight eyes each','The zebra jumping spider has four eyes facing forwards. Where are the other four? Select the two rear pairs in turn. I’ve enlarged the eye groups separately so you can compare the positions.'],
+    ['Eight eyes each','The zebra jumping spider has four eyes facing forward. Where are the other four? Select the two rear pairs in turn. I’ve enlarged the eye groups separately so you can compare the positions.'],
     ['Anterior median eyes','These are the principal eyes. On the zebra jumping spider they take up a good portion of the face. Now compare them with the pair in the same position on the other spider.'],
     ['Anterior lateral eyes','These sit on either side of the principal eyes. Together the two pairs make up the row of four you can see from the front of the jumping spider.'],
     ['Posterior median eyes','These are easy to miss on a jumping spider. They’re the tiny pair halfway along the sides, between the front and rear corners.'],
@@ -1123,7 +1123,7 @@ function mount(host){
     const idx=selected[mode];
     Array.from(parts.children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===idx)));
     const name=left?'My <i>Linothele fallax</i>':'Sabrina';
-    const [title,explain]=mode?copy[mode][idx]:['Where did the fangs go?',name+' folds both fangs back under the jaws, side by side. From the front they almost disappear. The little side view shows where they go. The jumping spider’s fangs swing towards each other like a pair of pincers.'];
+    const [title,explain]=mode?copy[mode][idx]:['Where did the fangs go?',name+' folds both fangs back under the jaws, side by side. From the front they almost disappear. The little side view shows where they go. The jumping spider’s fangs swing toward each other like a pair of pincers.'];
     q('.ivc-what').textContent=title;
     q('.ivc-detail').innerHTML=explain;
     const extra=q('.ivc-extra');extra.hidden=!left;
@@ -1136,7 +1136,7 @@ function mount(host){
       card.hidden=zoom>=0&&zoom!==i;
       head.children[0].textContent=lineage;head.children[1].textContent=common;head.children[2].textContent=sci;
       const view=[i?'Front · both fangs':'Side · one fang',mode===1?labels[1][idx][1]:'Front view','Front at bottom',idx?'Cutaway from below':'Slits on underside'][mode];
-      const alt=[i?'The two fangs fold towards one another.':'The fangs fold backwards in parallel. Side view of one hinge.',
+      const alt=[i?'The two fangs fold toward one another.':'The fangs fold backward in parallel. Side view of one hinge.',
         (mode===1?labels[1][idx][1]:'')+' highlighted on both sides of the face.',
         (i?'Two large principal eyes, two smaller ones beside them and four more along the sides.':'Eight eyes in a tight cluster on a small mound.')+(mode===2&&idx?' '+title+' highlighted.':''),
         i?'One pair of book lungs and a shared opening for the tracheae near the spinnerets.':'Two pairs of book lungs, each with a separate opening.'][mode];

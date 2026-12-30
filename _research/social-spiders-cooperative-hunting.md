@@ -1,7 +1,7 @@
 ---
 title: How social spiders catch bigger prey together
 description: Bigger Anelosimus eximius colonies catch larger insects. How much food does that leave for each spider?
-category: Behaviour & cognition
+category: Behavior & cognition
 additional_topics:
   - Ecology & conservation
   - Silk & biomaterials
@@ -15,12 +15,12 @@ source_name: Proceedings of the National Academy of Sciences
 social_image: "/assets/research/social-spiders-cooperative-hunting.webp"
 social_image_alt: "A diagram shows two trends as a colony grows, fewer prey items per spider and larger prey per catch."
 related_links:
-  - title: "Social and communal behaviour"
+  - title: "Social and communal behavior"
     url: "/spider-behaviour.html#social"
-    note: "Return to the Spider Behaviour guide."
+    note: "Return to the Spider Behavior guide."
 ---
 
-<h2>Sharing the web changes the maths</h2>
+<h2>Sharing the web changes the math</h2>
 
 <p>An insect hits the web of <em>Anelosimus eximius</em> and several spiders rush out. Working together lets them catch insects a single spider could struggle with. Add enough spiders to a web and there are a lot of mouths to feed. Eric C. Yip, Kimberly S. Powers and Leticia Avilés went to see how much food different colonies actually caught.</p>
 

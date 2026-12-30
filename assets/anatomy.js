@@ -41,7 +41,7 @@
     pedipalps: {
       kicker: 'Second appendage pair',
       name: 'Pedipalps',
-      description: 'Shorter than the walking legs, pedipalps help with sensing and handling food. In mature males, their tips carry specialised reproductive organs.',
+      description: 'Shorter than the walking legs, pedipalps help with sensing and handling food. In mature males, their tips carry specialized reproductive organs.',
       link: '#pedipalps',
       label: 'Learn about pedipalps'
     },
@@ -113,7 +113,7 @@
     trochanter: ['Segment 2', 'Trochanter', 'A short segment between the coxa and femur. Its small size can make it easy to overlook in photographs.'],
     femur: ['Segment 3', 'Femur', 'Usually one of the longest and most substantial segments, extending outward from the short basal segments.'],
     patella: ['Segment 4', 'Patella', 'A shorter joint segment between the femur and tibia—the spider-leg equivalent of a clearly defined intermediate link.'],
-    tibia: ['Segment 5', 'Tibia', 'A long segment beyond the patella. In mature males of some species it may carry specialised structures, but these vary.'],
+    tibia: ['Segment 5', 'Tibia', 'A long segment beyond the patella. In mature males of some species it may carry specialized structures, but these vary.'],
     metatarsus: ['Segment 6', 'Metatarsus', 'The long penultimate segment between tibia and tarsus. Its proportions vary with lineage and lifestyle.'],
     tarsus: ['Segment 7 · the foot', 'Tarsus', 'The terminal segment bears the claws and may carry dense adhesive hairs. The exact arrangement differs among spiders.']
   };

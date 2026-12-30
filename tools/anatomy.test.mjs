@@ -169,3 +169,11 @@ test('the viewer preserves modified clicks, resets zoom and returns focus to the
   assert.equal(links[1].focused, true);
   assert.ok(!classes.has('viewing-anatomy'));
 });
+
+test('the molt player still finds its controls after copy edits', () => {
+  const player = read('assets/learn/moult.js');
+  assert.ok(player.includes("document.querySelector('[data-moult]')"));
+  assert.match(main, /<div [^>]*\bdata-moult\b[^>]*aria-label="Interactive tarantula molt"/);
+  assert.equal(main.match(/data-em-stage="/g).length, 5);
+  assert.ok(player.includes("Natural colors"));
+});

@@ -3,11 +3,11 @@ title: Experiments confirm two-stage sleep in jumping spiders
 seo_title: "Jumping Spider Sleep: Evidence for Two Stages"
 seo_description: Researchers tested Portia fimbriata and found circadian rhythms, reduced responses during REM-like sleep and rebound after disruption. Here is what they found.
 description: Tests of Portia fimbriata found circadian timing, reduced responsiveness and rebound after disruption—evidence that its REM-like episodes occur within regulated sleep.
-category: Behaviour & cognition
+category: Behavior & cognition
 posted_date: 2026-11-13
 source_date: 2026-10-26
-summary: Follow-up experiments with Portia fimbriata found a free-running circadian rhythm, organised sleep architecture, reduced responsiveness during REM-like periods and rebound sleep after disruption. Together, those tests show that the spider's quiet and active resting states meet behavioural criteria for regulated, two-stage sleep.
-why_it_matters: A 2022 study revealed REM-like movements in resting jumping spiders but could not prove that the animals were asleep. The new experiments provide that missing behavioural evidence, broadening the study of sleep beyond vertebrates and familiar laboratory models without claiming that spiders dream.
+summary: Follow-up experiments with Portia fimbriata found a free-running circadian rhythm, organized sleep architecture, reduced responsiveness during REM-like periods and rebound sleep after disruption. Together, those tests show that the spider's quiet and active resting states meet behavioral criteria for regulated, two-stage sleep.
+why_it_matters: A 2022 study revealed REM-like movements in resting jumping spiders but could not prove that the animals were asleep. The new experiments provide that missing behavioral evidence, broadening the study of sleep beyond vertebrates and familiar laboratory models without claiming that spiders dream.
 social_image: "/assets/research/jumping-spider-sleep-evidence.webp"
 social_image_alt: "Four findings in Portia fimbriata: a rest-activity rhythm persisted under constant conditions, quiet and REM-like stages alternated, responsiveness was reduced during REM-like periods, and sleep rebounded after disruption."
 source_url: https://doi.org/10.1073/pnas.2618030123
@@ -19,9 +19,9 @@ related_links:
   - title: "Spider eyes and sensory anatomy"
     url: "/spider-anatomy.html#front-end"
     note: "Explore the structures that make retinal tracking possible."
-  - title: "Spider behaviour: rest and sleep"
+  - title: "Spider behavior: rest and sleep"
     url: "/spider-behaviour.html#sleep"
-    note: "Explore sleep alongside other aspects of spider behaviour."
+    note: "Explore sleep alongside other aspects of spider behavior."
 ---
 
 <p>
@@ -33,7 +33,7 @@ related_links:
 </p>
 
 <p>
-  A new study of the jumping spider <em>Portia fimbriata</em> has now supplied the missing experiments. The researchers found circadian timing, organised sleep architecture, reduced responsiveness during REM-like periods and recovery sleep after disruption. Together, these independent tests support a behavioural demonstration of <strong>two-stage sleep</strong> in a spider.
+  A new study of the jumping spider <em>Portia fimbriata</em> has now supplied the missing experiments. The researchers found circadian timing, organized sleep architecture, reduced responsiveness during REM-like periods and recovery sleep after disruption. Together, these independent tests support a behavioral demonstration of <strong>two-stage sleep</strong> in a spider.
 </p>
 
 <div class="research-update">
@@ -46,7 +46,7 @@ related_links:
 <h2>What scientists need before calling a state sleep</h2>
 
 <p>
-  Remaining still at night is not enough. Behavioural sleep is normally identified through several converging criteria: a regular rest–activity rhythm, a characteristic resting posture, reduced responsiveness that can still be reversed, and compensation after sleep has been disrupted.
+  Remaining still at night is not enough. Behavioral sleep is normally identified through several converging criteria: a regular rest–activity rhythm, a characteristic resting posture, reduced responsiveness that can still be reversed, and compensation after sleep has been disrupted.
 </p>
 
 <p>
@@ -60,7 +60,7 @@ related_links:
 </p>
 
 <p>
-  Their nights were also structured. Quiet sleep alternated with recurring REM-like episodes, producing two recognisable behavioural stages rather than one undifferentiated period of immobility.
+  Their nights were also structured. Quiet sleep alternated with recurring REM-like episodes, producing two recognizable behavioral stages rather than one undifferentiated period of immobility.
 </p>
 
 <h2>Harder to wake during the REM-like stage</h2>
@@ -80,18 +80,18 @@ related_links:
 </p>
 
 <p>
-  Circadian control, state-dependent responsiveness and rebound are separate lines of evidence. Their agreement is what turns the case from “these spiders look as though they may have REM-like sleep” into a behavioural demonstration that they sleep in two stages.
+  Circadian control, state-dependent responsiveness and rebound are separate lines of evidence. Their agreement is what turns the case from “these spiders look as though they may have REM-like sleep” into a behavioral demonstration that they sleep in two stages.
 </p>
 
 <figure class="article-feature-photo article-diagram">
   <img src="/assets/research/jumping-spider-sleep-evidence.webp" alt="Four findings in Portia fimbriata: a rest-activity rhythm persisted under constant conditions, quiet and REM-like stages alternated, responsiveness was reduced during REM-like periods, and sleep rebounded after disruption." width="1200" height="650" loading="lazy" decoding="async">
-  <figcaption>Timing, repeated stages, responsiveness and rebound give four separate ways to test whether the resting behaviour qualifies as sleep. <a href="/assets/research/jumping-spider-sleep-evidence.webp">View the full-size illustration</a>.</figcaption>
+  <figcaption>Timing, repeated stages, responsiveness and rebound give four separate ways to test whether the resting behavior qualifies as sleep. <a href="/assets/research/jumping-spider-sleep-evidence.webp">View the full-size illustration</a>.</figcaption>
 </figure>
 
 <h2>REM-like does not mean human REM</h2>
 
 <p>
-  The study measured behaviour, not electrical activity inside the spiders' brains. “REM-like” therefore describes functional and visible parallels—recurring active episodes within sleep and reduced responsiveness—not proof that the underlying neural state is identical to vertebrate REM sleep.
+  The study measured behavior, not electrical activity inside the spiders' brains. “REM-like” therefore describes functional and visible parallels—recurring active episodes within sleep and reduced responsiveness—not proof that the underlying neural state is identical to vertebrate REM sleep.
 </p>
 
 <p>
@@ -105,13 +105,13 @@ related_links:
 </p>
 
 <p>
-  That makes them valuable for asking how often active sleep has evolved, what functions it serves and whether very different nervous systems arrive at similar sleep architecture independently. The answer is no longer simply that sleeping spiders twitch. We now have behavioural evidence that those movements belong to a genuine, regulated sleep state.
+  That makes them valuable for asking how often active sleep has evolved, what functions it serves and whether very different nervous systems arrive at similar sleep architecture independently. The answer is no longer simply that sleeping spiders twitch. We now have behavioral evidence that those movements belong to a genuine, regulated sleep state.
 </p>
 
 <h2>Read both studies</h2>
 
 <ul>
-  <li><a href="https://doi.org/10.1073/pnas.2618030123" target="_blank" rel="noopener noreferrer"><em>Behavioral evidence for two-stage sleep in spiders</em></a>, published online 26 October 2026 in <em>PNAS</em>.</li>
+  <li><a href="https://doi.org/10.1073/pnas.2618030123" target="_blank" rel="noopener noreferrer"><em>Behavioral evidence for two-stage sleep in spiders</em></a>, published online October 26, 2026 in <em>PNAS</em>.</li>
   <li><a href="/research/jumping-spiders-rem-like-sleep/">Introvertebrates: the 2022 discovery of REM-like retinal movements and twitching</a>.</li>
   <li><a href="/spider-facts.html">Amazing Spider Facts: the shorter evidence-based version</a>.</li>
 </ul>

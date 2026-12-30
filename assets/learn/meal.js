@@ -343,7 +343,7 @@ let art,chapter=0,choice=0,position=0,labels=true,playing=false,frame=0,stamp=0,
 const message=()=>{
  if(chapter===1)return position<.32?'The two fangs come down together.':position<.69?'A narrow duct carries venom from the gland down the fang.':'Venom leaves through a tiny opening near the tip.';
  if(chapter===2)return position<.26?'Digestive fluid comes out through the mouth.':position<.75?'Enzymes in the fluid break down tissues inside the mealworm.':'The tarantula can now draw the liquid food back in.';
- if(chapter===3)return position===1?'Digestion continues in the branched midgut.':(position*3)%1<.48?'The sucking stomach expands and draws liquid food in.':'The pump contracts, moving food towards the midgut.';
+ if(chapter===3)return position===1?'Digestion continues in the branched midgut.':(position*3)%1<.48?'The sucking stomach expands and draws liquid food in.':'The pump contracts, moving food toward the midgut.';
  return ''
 };
 function draw(){

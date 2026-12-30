@@ -2,7 +2,7 @@
 title: These spiderlings hunt and still come home for milk
 seo_title: "The jumping spider that feeds her young milk"
 description: Young Toxeus magnus start hunting at around 20 days old. In a study of this jumping spider, their mother continued to feed them for nearly three more weeks.
-category: Behaviour & cognition
+category: Behavior & cognition
 posted_date: 2026-12-26
 source_date: 2018-11-30
 guide_companion: true
@@ -31,7 +31,7 @@ related_links:
 
 <h2>Where’s the food coming from?</h2>
 
-<p>For the first 20 days or so, Zhanqi Chen and his colleagues saw no prey being brought into the nest. They didn’t see the spiderlings go out hunting either. Yet the spiderlings grew from just under a millimetre long to about 3.5 mm.</p>
+<p>For the first 20 days or so, Zhanqi Chen and his colleagues saw no prey being brought into the nest. They didn’t see the spiderlings go out hunting either. Yet the spiderlings grew from just under a millimeter long to about 3.5 mm.</p>
 
 <p>The answer was on the underside of their mother’s abdomen. A protein-rich liquid came from a groove called the <em>epigastric furrow</em>. From the second week onwards, the young drank straight from that groove. The researchers called the secretion milk because of the job it does.</p>
 
@@ -46,4 +46,4 @@ related_links:
 
 <p>With their mother still there, about three quarters of the spiderlings reached adulthood either way. When the researchers removed her on day 20, only about half did.</p>
 
-<p>What else did she do? She repaired the silk and carried out the shed exoskeletons after her young moulted. We don’t know how much each job mattered. But I do find it quite amusing that even after the youngsters could catch their own dinner, their mother was still clearing up after them.</p>
+<p>What else did she do? She repaired the silk and carried out the shed exoskeletons after her young molted. We don’t know how much each job mattered. But I do find it quite amusing that even after the youngsters could catch their own dinner, their mother was still clearing up after them.</p>

@@ -143,7 +143,7 @@ const sanitizePublicSnapshot = (snapshot) => {
       ? source.metrics.slice(0, 8).map((metric) => ({
           label: nonSpiderProfileKeys.has(definition.key) && metric?.label === "Recorded leg span"
             ? "Recorded size"
-            : limitedText(metric?.label, 50).replace(/^Recorded molts$/, "Recorded moults"),
+            : limitedText(metric?.label, 50).replace(/^Recorded moults$/, "Recorded molts"),
           value: limitedText(metric?.value, 80),
           ...(limitedText(metric?.detail, 120) ? { detail: limitedText(metric.detail, 120) } : {})
         })).filter((metric) => metric.label && metric.value
@@ -163,7 +163,7 @@ const sanitizePublicSnapshot = (snapshot) => {
   const wholeNumber = (value) => Number.isInteger(value) && value >= 0 ? value : 0;
   const sourceHighlights = Array.isArray(sourceCollection.highlights)
     ? sourceCollection.highlights.slice(0, 8).map((highlight) => ({
-        label: limitedText(highlight?.label, 60).replace(/^Recorded molts$/, "Recorded moults"),
+        label: limitedText(highlight?.label, 60).replace(/^Recorded moults$/, "Recorded molts"),
         value: limitedText(highlight?.value, 80),
         ...(limitedText(highlight?.detail, 140) ? { detail: limitedText(highlight.detail, 140) } : {}),
         ...(allowedKeys.has(highlight?.profileKey) ? { profileKey: highlight.profileKey } : {})
@@ -252,7 +252,7 @@ for (const definition of profileDefinitions) {
 
   const molts = specimens.flatMap((specimen) => Array.isArray(specimen?.molts) ? specimen.molts : []);
   if (molts.length > 0) {
-    metrics.push({ label: "Recorded moults", value: String(molts.length), detail: "Confirmed Codex entries" });
+    metrics.push({ label: "Recorded molts", value: String(molts.length), detail: "Confirmed Codex entries" });
   }
 
   const feedings = specimens.flatMap((specimen) => Array.isArray(specimen?.feedings) ? specimen.feedings : []);
@@ -335,7 +335,7 @@ const highlights = [
     value: String(activeSpecimens.length),
     detail: `${activeSpecies.size} species currently represented`
   },
-  ...(recordedMolts > 0 ? [{ label: "Recorded moults", value: String(recordedMolts), detail: "Confirmed Codex entries" }] : []),
+  ...(recordedMolts > 0 ? [{ label: "Recorded molts", value: String(recordedMolts), detail: "Confirmed Codex entries" }] : []),
   ...(confirmedFeedings > 0 ? [{ label: "Feeding records", value: String(confirmedFeedings), detail: "Accepted or refused" }] : [])
 ];
 

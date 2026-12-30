@@ -4,9 +4,11 @@ The files in `_research/` are the **single source of truth** for the Introverteb
 
 `assets/data/research-fallback.json` exists only so the Research page can still be previewed without running Jekyll. Do not edit it by hand.
 
+Use American English for site copy and month-first dates in English. Keep official paper titles, journal names, direct quotations, scientific names, units, and existing URLs as supplied.
+
 ## Recommended rhythm
 
-- **Monday–Thursday:** save promising arachnology papers, museum/university releases, taxonomic descriptions, and research with clear relevance to spider biology, behaviour, ecology, venom, or captive understanding.
+- **Monday–Thursday:** save promising arachnology papers, museum/university releases, taxonomic descriptions, and research with clear relevance to spider biology, behavior, ecology, venom, or captive understanding.
 - **Friday publishing pass (10–20 minutes):** choose the strongest saved item, read the primary source, and publish one concise entry. If no source meets the editorial standard, skip the week instead of adding filler.
 - **Quarterly review:** check source links, remove accidental duplication, review category balance, and update summaries if later evidence changes the interpretation.
 
@@ -45,12 +47,12 @@ The easiest route is the website editor at `/admin/`, which writes directly to `
 - source name
 - optional longer body
 
-Choose the main topic first. Add another topic only if the paper has something to tell someone browsing it. For example, a study of a spider storing energy in its web belongs under both Behaviour and Silk. A study of traffic noise that happens to involve an orb-weaver does not need the Silk tag.
+Choose the main topic first. Add another topic only if the paper has something to tell someone browsing it. For example, a study of a spider storing energy in its web belongs under both Behavior and Silk. A study of traffic noise that happens to involve an orb-weaver does not need the Silk tag.
 
 In the editor, use **Main topic** and **Additional topics**. For Markdown, use the exact labels in [research_topics.json](../_data/research_topics.json). Leave out `additional_topics` when one topic covers the paper.
 
 ```yaml
-category: Behaviour & cognition
+category: Behavior & cognition
 additional_topics:
   - Silk & biomaterials
 ```

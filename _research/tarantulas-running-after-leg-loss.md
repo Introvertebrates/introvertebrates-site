@@ -1,11 +1,11 @@
 ---
 title: "Back up to speed on six legs"
 description: "Young tarantulas regained their speed within a day of leg loss. High-speed video revealed how Davus pentaloris ran before and after regeneration."
-category: Behaviour & cognition
+category: Behavior & cognition
 posted_date: 2026-12-27
 source_date: 2025-06-17
 guide_companion: true
-summary: "If one of my tarantulas loses a leg, it may grow another one when it moults. That could be quite a while, though. What if it needs to make a run for it tomorrow?"
+summary: "If one of my tarantulas loses a leg, it may grow another one when it molts. That could be quite a while, though. What if it needs to make a run for it tomorrow?"
 why_it_matters: "The remaining legs can take over some of the work long before replacements grow. Running speed is just one measure of recovery."
 source_url: https://doi.org/10.1242/jeb.250243
 source_name: "Journal of Experimental Biology"

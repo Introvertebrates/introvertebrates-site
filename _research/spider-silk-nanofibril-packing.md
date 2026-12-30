@@ -1,37 +1,37 @@
 ---
 title: Frozen silk reveals tightly aligned spider nanofibrils
-description: Cryo-electron tomography compares the nanoscale organisation of spider, silkworm, and artificial silk.
+description: Cryo-electron tomography compares the nanoscale organization of spider, silkworm, and artificial silk.
 category: Silk & biomaterials
 posted_date: 2026-08-14
 source_date: 2026-03-07
-summary: "A strand of spider silk looks like a single thread. Take a much closer look and you’ll find even finer fibres inside it. Three-dimensional images of the natural silk in this study show those fibres running almost parallel, with barely a gap between them."
-why_it_matters: Spider silk performance depends on more than its protein recipe. This study directly visualises how nanoscale building blocks are organised, helping connect silk formation with the properties that engineers struggle to reproduce in artificial fibres.
+summary: "A strand of spider silk looks like a single thread. Take a much closer look and you’ll find even finer fibers inside it. Three-dimensional images of the natural silk in this study show those fibers running almost parallel, with barely a gap between them."
+why_it_matters: Spider silk performance depends on more than its protein recipe. This study directly visualizes how nanoscale building blocks are organized, helping connect silk formation with the properties that engineers struggle to reproduce in artificial fibers.
 source_url: https://www.nature.com/articles/s41467-026-70477-1
 source_name: Nature Communications
 feature_image: "/assets/learn/archive/orb-web-structure-2026.jpg"
 feature_image_alt: "A spider suspended among radial and curved strands of an orb web"
-feature_image_caption: "An orb web photographed for Introvertebrates. Illustrative only: the study measured microscopic fibre structure, not this web."
+feature_image_caption: "An orb web photographed for Introvertebrates. Illustrative only: the study measured microscopic fiber structure, not this web."
 feature_image_width: 882
 feature_image_height: 882
 related_links:
   - title: "Silk glands and spinnerets"
     url: "/spider-anatomy.html#silk"
     note: "Explore how spiders produce and place silk."
-  - title: "A peptide that changes experimental silk fibres"
+  - title: "A peptide that changes experimental silk fibers"
     url: "/research/small-peptide-strengthens-spider-silk/"
-    note: "Related research on silk composition and laboratory fibres."
+    note: "Related research on silk composition and laboratory fibers."
 ---
-<h2>Looking inside an intact fibre</h2>
+<h2>Looking inside an intact fiber</h2>
 
-<p>Silk is extremely dense, which makes its internal organisation difficult to inspect without altering it. The researchers prepared sections no thicker than about 100 nanometres using cryo-focused ion beam milling, then reconstructed their structure with cryo-electron tomography.</p>
+<p>Silk is extremely dense, which makes its internal organization difficult to inspect without altering it. The researchers prepared sections no thicker than about 100 nanometers using cryo-focused ion beam milling, then reconstructed their structure with cryo-electron tomography.</p>
 
-<p>The work compared force-drawn silk from the spider <i>Araneus ventricosus</i>, silkworm silk, and an artificial fibre made from regenerated silk protein. It therefore describes those sampled materials rather than every silk type produced by every spider.</p>
+<p>The work compared force-drawn silk from the spider <i>Araneus ventricosus</i>, silkworm silk, and an artificial fiber made from regenerated silk protein. It therefore describes those sampled materials rather than every silk type produced by every spider.</p>
 
 <h2>Different packing, not just different ingredients</h2>
 
-<p>Spider silk showed densely packed nanofibrils with their long axes closely aligned along the fibre and with minimal visible gaps. Silkworm silk also contained aligned nanofibrils, but its internal gaps varied more from region to region. The artificial silk lacked the ordered packing seen in the natural fibres.</p>
+<p>Spider silk showed densely packed nanofibrils with their long axes closely aligned along the fiber and with minimal visible gaps. Silkworm silk also contained aligned nanofibrils, but its internal gaps varied more from region to region. The artificial silk lacked the ordered packing seen in the natural fibers.</p>
 
-<p>The authors argue that this hierarchy—from protein building blocks to nanofibrils and then to a full fibre—helps explain why reproducing natural silk requires more than manufacturing the correct proteins.</p>
+<p>The authors argue that this hierarchy—from protein building blocks to nanofibrils and then to a full fiber—helps explain why reproducing natural silk requires more than manufacturing the correct proteins.</p>
 
 <h2>What remains unresolved</h2>
 

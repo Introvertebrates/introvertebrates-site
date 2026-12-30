@@ -38,4 +38,4 @@ related_links:
 
 <h2>Why it belongs here</h2>
 
-<p>Introvertebrates already compares Mygalomorphae and Araneomorphae without calling either group "primitive" or less truly spider-like. This paper adds another layer: the two branches differ not only in familiar anatomy and natural history, but also in the way their genomes have expanded and reorganised over deep time.</p>
+<p>Introvertebrates already compares Mygalomorphae and Araneomorphae without calling either group "primitive" or less truly spider-like. This paper adds another layer: the two branches differ not only in familiar anatomy and natural history, but also in the way their genomes have expanded and reorganized over deep time.</p>

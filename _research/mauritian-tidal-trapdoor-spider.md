@@ -31,7 +31,7 @@ related_links:
 </p>
 
 <p>
-  The spider occupies narrow tubes in coralline rock. These cavities were not necessarily excavated by the spider itself; the researchers suggest that marine animals such as molluscs or worms may originally have bored them into the rock. The spider lines a tube with silk and builds a hinged door that blends into the surrounding shore.
+  The spider occupies narrow tubes in coralline rock. These cavities were not necessarily excavated by the spider itself; the researchers suggest that marine animals such as mollusks or worms may originally have bored them into the rock. The spider lines a tube with silk and builds a hinged door that blends into the surrounding shore.
 </p>
 
 <p>
@@ -97,7 +97,7 @@ related_links:
 </p>
 
 <p>
-  Coastal disturbance, invasive species and extreme weather could plausibly matter to such a specialised animal, but those risks still need to be investigated rather than assumed. The immediate priority is to learn where else the spider occurs, how many suitable rock-tube habitats remain, and how its populations respond to environmental change.
+  Coastal disturbance, invasive species and extreme weather could plausibly matter to such a specialized animal, but those risks still need to be investigated rather than assumed. The immediate priority is to learn where else the spider occurs, how many suitable rock-tube habitats remain, and how its populations respond to environmental change.
 </p>
 
 <h2>A discovery hiding in plain tide</h2>

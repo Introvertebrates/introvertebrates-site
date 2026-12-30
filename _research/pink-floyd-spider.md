@@ -35,4 +35,4 @@ related_links:
 
 <h2>Why it matters</h2>
 
-<p>This species broadens the idea of where discovery happens. Taxonomy is not confined to distant rainforest expeditions; meaningful new species and behavioural observations can be hiding in the cracks of familiar buildings.</p>
+<p>This species broadens the idea of where discovery happens. Taxonomy is not confined to distant rainforest expeditions; meaningful new species and behavioral observations can be hiding in the cracks of familiar buildings.</p>

@@ -2,13 +2,13 @@
 title: What’s a wolf spider doing when it stops walking?
 seo_title: "How wolf spider grooming changed in captivity"
 description: Marie Trabalon tracked movement and grooming in 50 adult wolf spiders (Pardosa saltans) over their first two weeks in captivity.
-category: Behaviour & cognition
+category: Behavior & cognition
 posted_date: 2026-12-26
 last_modified_at: 2026-12-26
 source_date: 2022-01-27
 guide_companion: true
 summary: "A spider can be quite busy without going anywhere. When a researcher followed 50 wolf spiders over two weeks, she found they moved around less in their terraria but groomed more often."
-why_it_matters: "If all you look at is how far a spider travelled, you’ll miss quite a bit of what it did along the way."
+why_it_matters: "If all you look at is how far a spider traveled, you’ll miss quite a bit of what it did along the way."
 source_url: https://doi.org/10.3390/insects13020135
 source_name: Insects
 social_image: "/assets/research/wolf-spider-grooming-and-exploration.webp"
@@ -19,7 +19,7 @@ related_links:
     note: "See which other movements the zoo team counted alongside grooming."
   - title: "Grooming and cleaning"
     url: "/spider-behaviour.html#grooming"
-    note: "I’ve included my grooming clip in the behaviour guide."
+    note: "I’ve included my grooming clip in the behavior guide."
   - title: "How spiders sense their surroundings"
     url: "/spider-anatomy.html#senses"
     note: "Take a closer look at the sensory structures on a spider’s legs."
@@ -29,7 +29,7 @@ related_links:
 ---
 
 <figure class="article-feature-photo article-inset-photo">
-  <img src="/assets/learn/behaviour/wolf-spider-grooming-frame.webp" alt="Close view of a wolf spider with one leg bent over its head towards the mouthparts." width="404" height="303" decoding="async">
+  <img src="/assets/learn/behaviour/wolf-spider-grooming-frame.webp" alt="Close view of a wolf spider with one leg bent over its head toward the mouthparts." width="404" height="303" decoding="async">
   <figcaption>A frame from my <a href="https://www.youtube.com/shorts/meypxfefYzM">wolf spider grooming clip</a>. The one I filmed is probably <em>Acantholycosa lignaria</em>.</figcaption>
 </figure>
 

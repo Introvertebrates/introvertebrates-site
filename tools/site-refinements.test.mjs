@@ -19,11 +19,12 @@ test('the five footer routes are present once without scripts on English content
   }
 });
 
-test('the two names for moulting keep the old link target and visible British spelling', () => {
-  assert.match(read('learn.html'), /Moulting, growth and regeneration/);
+test('American spelling keeps original links and both search spellings', () => {
+  assert.match(read('learn.html'), /Molting, growth and regeneration/);
   assert.match(read('spider-anatomy.html'), /id="molting"/);
   assert.match(read('assets/site-search.js'), /moult moults moulting molt molts molting/);
-  assert.doesNotMatch(read('assets/data/codex-public.json'), /"Recorded molts"/);
+  assert.match(read('assets/data/codex-public.json'), /"Recorded molts"/);
+  assert.doesNotMatch(read('assets/data/codex-public.json'), /"Recorded moults"/);
 });
 
 test('the Norwegian guide links to breathing, feeding, moulting and real footage', () => {

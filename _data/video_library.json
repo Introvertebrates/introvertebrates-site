@@ -4,7 +4,7 @@
     "silk": "Silk & webs",
     "burrows": "Burrows & trapdoors",
     "anatomy": "Anatomy & senses",
-    "behaviour": "Behaviour",
+    "behaviour": "Behavior",
     "enclosures": "Builds & rehousing",
     "care": "Care & life cycles",
     "animals": "Meet the animals",
@@ -536,7 +536,7 @@
       "image": "assets/species/siuzi-theraphosa-apophysis/siuzi-habitat.jpg"
     },
     "f3f4iNm1e7k": {
-      "title": "When I found mould on Siuzi",
+      "title": "When I found mold on Siuzi",
       "summary": "I went through what I noticed on Siuzi and how things developed in her case.",
       "topics": [
         "care"
@@ -927,12 +927,12 @@
       "image": "assets/anatomy/brachypelma-auratum-molting.jpg",
       "guide": {
         "url": "spider-anatomy.html#molting",
-        "label": "Moulting"
+        "label": "Molting"
       }
     },
     "KwdpiGIfqQA": {
       "title": "Why are so many tarantulas blue?",
-      "summary": "There’s more than one way to produce a colour. In this case it has quite a bit to do with the structure of the hairs.",
+      "summary": "There’s more than one way to produce a color. In this case it has quite a bit to do with the structure of the hairs.",
       "topics": [
         "anatomy"
       ],
@@ -944,7 +944,7 @@
       "image": "assets/species/elvira-chilobrachys-natanicharum/elvira-blue-detail.jpg",
       "guide": {
         "url": "learn.html#path-evolution",
-        "label": "How spiders get their colours"
+        "label": "How spiders get their colors"
       }
     },
     "nKWWqV85Vbg": {
@@ -1051,7 +1051,7 @@
       }
     },
     "9JT_HjQs2tY": {
-      "title": "What is haemolymph?",
+      "title": "What is hemolymph?",
       "summary": "The fluid circulating inside a spider does more than one job. For one thing, it helps the spider extend its legs.",
       "topics": [
         "anatomy"
@@ -1095,7 +1095,7 @@
       "keywords": "defence hiding camouflage crab spiders",
       "guide": {
         "url": "spider-behaviour.html#defence",
-        "label": "Defence & escape"
+        "label": "Defense & escape"
       }
     }
   }

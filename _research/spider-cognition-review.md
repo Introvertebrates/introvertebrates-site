@@ -1,7 +1,7 @@
 ---
 title: What do spiders learn and remember?
-description: A review of spider cognition brings together experiments on perception, experience and flexible behaviour.
-category: Behaviour & cognition
+description: A review of spider cognition brings together experiments on perception, experience and flexible behavior.
+category: Behavior & cognition
 posted_date: 2026-12-25
 source_date: 2025-05-30
 guide_companion: true
@@ -17,7 +17,7 @@ related_links:
     note: "See how researchers tested a different kind of problem in a web-building spider."
   - title: "Learning, memory and problem-solving"
     url: "/spider-behaviour.html#cognition"
-    note: "Return to the Spider Behaviour guide."
+    note: "Return to the Spider Behavior guide."
 ---
 
 <h2>Start with the cues a spider can use</h2>

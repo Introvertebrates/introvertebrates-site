@@ -43,6 +43,12 @@ class EnglishHomepageSyncTest(unittest.TestCase):
         self.output.write_text(json.dumps(data), encoding='utf-8')
         return self.output.read_bytes()
 
+    def test_english_date_uses_oslo_day_in_month_first_order(self):
+        item = {**self.public, 'published': '2025-12-31T23:45:00+00:00'}
+        result = sync.homepage_items([item], [], {})[0]
+        self.assertEqual(result['date_label'], 'January 1, 2026')
+        self.assertEqual(result['published'], item['published'])
+
     def test_unknown_new_upload_becomes_newest_without_editing_catalog(self):
         self.write_cache()
         newest = {**self.public, 'id': '12345678902', 'title': 'Newly posted video',

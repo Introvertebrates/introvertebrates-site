@@ -11,7 +11,7 @@ source_date: 2026-03-18
 summary: "Two pieces of amber, one from the Baltic and one from Rovno, held a male harvestman and what may be a female of the same species. At roughly 34–38 million years old, Balticolasma wunderlichi gives us the first fossil record of this group of harvestmen, the Ortholasmatinae."
 why_it_matters: The fossils add a missing piece to harvestman evolutionary history and show that a lineage now absent from Europe lived there during the Eocene.
 social_image: "/assets/research/amber-harvestman-specimens.webp"
-social_image_alt: "Two stylised amber pieces. The Baltic amber specimen is the male used to describe Balticolasma wunderlichi. The Rovno amber specimen is a female likely to belong to the same species."
+social_image_alt: "Two stylized amber pieces. The Baltic amber specimen is the male used to describe Balticolasma wunderlichi. The Rovno amber specimen is a female likely to belong to the same species."
 source_url: https://doi.org/10.4202/app.01283.2025
 source_name: Acta Palaeontologica Polonica
 related_links:
@@ -26,7 +26,7 @@ related_links:
 <p>The discovery represents the first known fossil member of Ortholasmatinae, a harvestman subfamily with no living representatives in Europe today.</p>
 
 <figure class="article-feature-photo article-diagram">
-  <img src="/assets/research/amber-harvestman-specimens.webp" alt="Two stylised amber pieces. The Baltic amber specimen is the male used to describe Balticolasma wunderlichi. The Rovno amber specimen is a female likely to belong to the same species." width="1200" height="650" loading="lazy" decoding="async">
+  <img src="/assets/research/amber-harvestman-specimens.webp" alt="Two stylized amber pieces. The Baltic amber specimen is the male used to describe Balticolasma wunderlichi. The Rovno amber specimen is a female likely to belong to the same species." width="1200" height="650" loading="lazy" decoding="async">
   <figcaption>The researchers described <em>Balticolasma wunderlichi</em> from the male in Baltic amber. They tentatively assigned the Rovno amber female to the same species. The drawings are schematic. <a href="/assets/research/amber-harvestman-specimens.webp">View the full-size illustration</a>.</figcaption>
 </figure>
 

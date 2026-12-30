@@ -48,6 +48,7 @@ test("generated profile pages match their canonical renderer", () => {
   assert.equal(Object.keys(profiles).length, 19);
   for (const key of Object.keys(profiles)) {
     const { html } = capture(key);
+    assert.doesNotMatch(html, /\bundefined\b|\[object Object\]/, key + ": incomplete profile text");
     const page = read(`species/${key}.html`);
     const actual = page.match(/<div data-current-profile data-static-profile>\n([\s\S]*?)\n  <\/div>\n  <script/)[1];
     const expected = html.trim().replace(/[ \t]+$/gm, "").split("\n").map((line) => line ? `    ${line}` : "").join("\n");

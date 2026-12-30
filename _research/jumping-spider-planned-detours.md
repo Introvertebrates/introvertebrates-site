@@ -1,11 +1,11 @@
 ---
 title: Jumping spiders find a route after losing sight of prey
-description: A two-route experiment tested how 15 species of spider-eating jumping spiders navigate towards prey they saw before setting off.
-category: Behaviour & cognition
+description: A two-route experiment tested how 15 species of spider-eating jumping spiders navigate toward prey they saw before setting off.
+category: Behavior & cognition
 posted_date: 2026-12-25
 source_date: 2016-01-18
 guide_companion: true
-summary: From a tower, spider-eating jumping spiders had a clear view of two walkways and the boxes they led to. Researchers removed the prey display as soon as each spider climbed down. In all 15 species, spiders that chose a walkway favoured the one leading to the box that had held prey.
+summary: From a tower, spider-eating jumping spiders had a clear view of two walkways and the boxes they led to. Researchers removed the prey display as soon as each spider climbed down. In all 15 species, spiders that chose a walkway favored the one leading to the box that had held prey.
 why_it_matters: The test separates seeing the prey from choosing a route. It offers a way to ask what information a tiny predator carries forward once its target is out of sight.
 source_url: https://doi.org/10.1002/jeab.189
 source_name: Journal of the Experimental Analysis of Behavior
@@ -17,7 +17,7 @@ related_links:
     note: "See how detour tests fit into the wider research on spider cognition."
   - title: "Learning, memory and problem-solving"
     url: "/spider-behaviour.html#cognition"
-    note: "Return to the Spider Behaviour guide."
+    note: "Return to the Spider Behavior guide."
 ---
 
 <h2>To get closer, first walk away</h2>

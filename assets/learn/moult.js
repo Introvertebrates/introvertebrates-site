@@ -610,13 +610,13 @@ const image=$('.em-main'),inset=$('.em-detail'),clock=$('.em-time'),time=$('inpu
 const player=$('.em-play'),speed=$('.em-rate'),chapters=all('[data-em-stage]'),modes=all('[data-em-mode]');
 const entries=all('.em-step'),orientation=$('.em-orientation span');
 const labels=chapters.map(e=>e.querySelector('span').textContent);
-const focusNames={both:'Natural colours',new:'Spider highlighted in turquoise',old:'Old shell highlighted in amber'};
+const focusNames={both:'Natural colors',new:'Spider highlighted in turquoise',old:'Old shell highlighted in amber'};
 const states=[
- ['The tarantula before the moult, seen from above.','A folded new cuticle forms under the old cuticle.'],
+ ['The tarantula before the molt, seen from above.','A folded new cuticle forms under the old cuticle.'],
  ['The tarantula has turned onto its back. The old carapace separates.','A side view of the old carapace lifting away.'],
  ['The tarantula emerges to the right, drawing its legs out of the old exoskeleton.','A single leg slides out of its hollow covering.'],
- ['The spider stretches out beside its empty moult.','The folds in the new cuticle open out.'],
- ['The tarantula recovers. The empty moult is on the left.','The pale new fang gradually darkens.']
+ ['The spider stretches out beside its empty molt.','The folds in the new cuticle open out.'],
+ ['The tarantula recovers. The empty molt is on the left.','The pale new fang gradually darkens.']
 ];
 const starts=[0,.151,.33,.645,.815],seek=[0,.306,.485,.745,.968],duration=24000;
 let t=0,mode='both',index=-1,previous='',art,playing=false,last=0,request=0,slow=false,ready=false;
@@ -646,11 +646,11 @@ function render(){
  $('.em-rail span').style.width=(100*t)+'%';
  const stamp='0:'+String(Math.floor(t*24)).padStart(2,'0')+' / 0:24';
  if(clock.textContent!==stamp)clock.textContent=stamp;
- const view=t<.151?'Before the moult':t<.855?'On its back':'After the moult';
+ const view=t<.151?'Before the molt':t<.855?'On its back':'After the molt';
  if(view!==orientation.textContent)orientation.textContent=view;
  const action=playing?'Pause':t>=1?'Replay':'Play';
  if(player.dataset.action!==action){
-   player.setAttribute('aria-label',action+' moult');player.title=action+' moult';player.dataset.action=action
+   player.setAttribute('aria-label',action+' molt');player.title=action+' molt';player.dataset.action=action
  }
 }
 function resize(){

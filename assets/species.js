@@ -47,7 +47,7 @@
 
       const count = profile.sampleSize;
       const updated = data.generatedAt
-        ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric" }).format(new Date(data.generatedAt))
+        ? new Intl.DateTimeFormat("en-US", { day: "numeric", month: "long", year: "numeric" }).format(new Date(data.generatedAt))
         : null;
       statusElement.textContent = [
         updated && `Updated ${updated}`,

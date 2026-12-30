@@ -140,7 +140,7 @@ function lungStudio(art){
      label(c,'Lamella',small?652:777,65,teal,small,[x+w*.53,y-18]);
      label(c,'Air space',143,330,sky,small,[405,mid-4]);
      if(v>.65){
-      let [x,y]=sheets[5];label(c,'Haemolymph',675,638,teal,small,[x+149,y+1])
+      let [x,y]=sheets[5];label(c,'Hemolymph',675,638,teal,small,[x+149,y+1])
      }
    }
  }
@@ -187,7 +187,7 @@ function lungStudio(art){
    }
    if(labels){
      label(c,'Air space',500,72,sky,small);
-     label(c,'Haemolymph',500,626,teal,small);
+     label(c,'Hemolymph',500,626,teal,small);
    }
  }
  function paint(c,o={}){
@@ -289,13 +289,13 @@ function activate(art){
       'The blue dots trace the route air can take.','Back','Separate the pages',
       'The view zooms in on the slit beneath one cover. A cutaway shows air reaching the spaces between stacked layers.'],
     ['The lamellae','Why call it a book?',
-      'Each “page” is a hollow layer called a lamella. Haemolymph, the spider’s equivalent of blood, flows inside. There’s air between the pages.',
+      'Each “page” is a hollow layer called a lamella. Hemolymph, the spider’s equivalent of blood, flows inside. There’s air between the pages.',
       'I’ve drawn the layers so you can pull them apart for a closer look. They stay close together in the spider.','Back','Follow the gases',
-      'Six layers are shown in section, with air in the gaps and haemolymph inside each layer. Use the slider to adjust their spacing in the drawing.'],
+      'Six layers are shown in section, with air in the gaps and hemolymph inside each layer. Use the slider to adjust their spacing in the drawing.'],
     ['Across the wall','Where does the oxygen go?',
-      'Oxygen diffuses through the thin wall of each lamella into the haemolymph. Carbon dioxide diffuses the other way.',
+      'Oxygen diffuses through the thin wall of each lamella into the hemolymph. Carbon dioxide diffuses the other way.',
       'Follow the gold pairs for oxygen and the coral trios for carbon dioxide.','Back','Start again',
-      'Oxygen moves from the air above into the haemolymph below. Carbon dioxide moves from the haemolymph into the air.']
+      'Oxygen moves from the air above into the hemolymph below. Carbon dioxide moves from the hemolymph into the air.']
   ];
   const discovered=['View from below','Two pairs of book lungs',
     'Each pale patch is a cover. The little slit along its back edge is where air gets in. There’s a book lung behind each one.',
@@ -347,7 +347,7 @@ function activate(art){
     if(i===3&&view.mode!=='both'){
       const o=view.mode==='o2';
       if(!o)copy[1]='How does carbon dioxide get out?';
-      copy[3]=o?'The gold pairs show oxygen moving from air into the haemolymph.':'The coral trios show carbon dioxide moving from the haemolymph into the air.';
+      copy[3]=o?'The gold pairs show oxygen moving from air into the hemolymph.':'The coral trios show carbon dioxide moving from the hemolymph into the air.';
       copy[6]=copy[3];
     }
     chapter.textContent=copy[0];heading.textContent=copy[1];explain.textContent=copy[2];

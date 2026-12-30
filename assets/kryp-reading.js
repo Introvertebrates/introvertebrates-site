@@ -8,7 +8,7 @@ if (main && !document.querySelector('.kk-reading-bar')) {
   const bar = document.createElement('aside');
   bar.className = 'kk-reading-bar kk-wrap';
   bar.setAttribute('aria-label', 'Lesestøtte');
-  bar.innerHTML = '<div class="kk-reading-options"><span>Les på din måte</span><button type="button" data-reading-size aria-pressed="false"><span aria-hidden="true">Aa</span> Større tekst</button><label>Lesetempo <select data-reading-rate><option value="0.75">Rolig</option><option value="0.9" selected>Vanlig</option><option value="1.1">Raskere</option></select></label></div><p data-reading-availability>Du kan velge større tekst og lytte til forklaringene.</p>';
+  bar.innerHTML = '<div class="kk-reading-options"><span>Les på din måte</span><button type="button" data-reading-size aria-pressed="false"><span aria-hidden="true">Aa</span> Større tekst</button><label>Lesetempo <select autocomplete="off" data-reading-rate><option value="0.75">Rolig</option><option value="0.9" selected>Vanlig</option><option value="1.1">Raskere</option></select></label></div><p data-reading-availability>Du kan velge større tekst og lytte til forklaringene.</p>';
   const film = main.querySelector('.kk-watch');
   if (film) film.after(bar);
   else main.before(bar);
@@ -17,7 +17,6 @@ if (main && !document.querySelector('.kk-reading-bar')) {
     body.classList.toggle('kk-large-text', enlarged);
     sizeButton.setAttribute('aria-pressed', String(enlarged));
   };
-  setSize(getPreference('kk-large-text') === 'true');
   sizeButton.addEventListener('click', () => {
     const enlarged = !body.classList.contains('kk-large-text');
     setSize(enlarged);
@@ -42,8 +41,12 @@ if (main && !document.querySelector('.kk-reading-bar')) {
       reader.controls.hidden = !available(id);
       reader.status.textContent = current && playback.problem ? playback.problem : current && playback.state === 'paused' ? 'På pause.' : '';
     });
-    rate.closest('label').hidden = ![...readers.keys()].some(available);
-    bar.querySelector('[data-reading-availability]').textContent = norwegianVoice(synth?.getVoices()) ? 'Velg «Lytt» ved teksten du vil høre. Du styrer tempoet selv.' : Object.keys(recordings).length ? 'Velg «Lytt» ved tekster som har et lydopptak.' : 'Større tekst er tilgjengelig. Opplesing trenger en norsk stemme på enheten.';
+    const playable = [...readers.keys()].some(available);
+    rate.closest('label').hidden = !playable;
+    const hint = bar.querySelector('[data-reading-availability]');
+    hint.hidden = readers.size === 0;
+    hint.textContent = playable ? 'Velg «Lytt» ved teksten du vil høre. Du styrer tempoet selv.' :
+      'Du kan velge større tekst. For å lytte trenger du en norsk stemme på enheten.';
   };
   const narrator = createNarrator({
     synthesis: synth,
@@ -58,9 +61,14 @@ if (main && !document.querySelector('.kk-reading-bar')) {
     }
   });
   const rate = bar.querySelector('[data-reading-rate]');
-  const savedRate = getPreference('kk-reading-rate');
-  if (['0.75', '0.9', '1.1'].includes(savedRate)) rate.value = savedRate;
-  narrator.setRate(rate.value);
+  function restorePreferences() {
+    setSize(getPreference('kk-large-text') === 'true');
+    const savedRate = getPreference('kk-reading-rate');
+    if (['0.75', '0.9', '1.1'].includes(savedRate)) rate.value = savedRate;
+    narrator.setRate(rate.value);
+  }
+  restorePreferences();
+  window.addEventListener('pageshow', () => setTimeout(restorePreferences, 0));
   rate.addEventListener('change', () => {
     narrator.setRate(rate.value);
     savePreference('kk-reading-rate', rate.value);

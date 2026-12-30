@@ -18,7 +18,7 @@ html {
 
 body.research-index-body,
 body.research-article-body {
-  min-width: 320px;
+  min-width: 0;
   margin: 0;
   background:
     radial-gradient(circle at 72% 8%, rgba(20, 241, 196, 0.08), transparent 25rem),

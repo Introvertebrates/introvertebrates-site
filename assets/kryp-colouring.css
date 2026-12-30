@@ -317,7 +317,21 @@
     background: #fff !important;
   }
 
-  body > *:not(.colouring-print-area) {
+  /* A browser print shortcut has no selected drawing. Print the index,
+     never a stack of empty full-size sheets. */
+  body:not([data-print-sheet]) > *:not(main),
+  body:not([data-print-sheet]) main > :not(.colouring-library),
+  body:not([data-print-sheet]) .colouring-card-art,
+  body:not([data-print-sheet]) .colouring-card :is(button, p, noscript) {
+    display: none !important;
+  }
+  body:not([data-print-sheet]) main * { color: black !important; background: white !important; }
+  body:not([data-print-sheet]) .colouring-card-grid { display: block; columns: 2; }
+  body:not([data-print-sheet]) .colouring-card { break-inside: avoid; }
+  body:not([data-print-sheet]) main::before {
+    content: "Fargeleggingsark · Velg «Skriv ut» under tegningen på introvertebrates.com/kryp-fargelegging.html";
+  }
+  body[data-print-sheet] > *:not(.colouring-print-area) {
     display: none !important;
   }
 

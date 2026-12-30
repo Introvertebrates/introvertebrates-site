@@ -92,7 +92,8 @@
         if (field === -1) { score = 0; break; }
         score += [18, 15, 10, 6, 1][field] + (entry.fields[field].includes(needle + " ") ? 2 : 0);
         if (["animals", "dyr"].includes(entry.section) && field <= 2) score += 8;
-        if (entry.focus.includes(needle + " ")) score += 3;
+        // A specific activity keyword should beat a passing match in a film title.
+        if (entry.focus.includes(needle + " ")) score += entry.section === "kryp" ? 16 : 3;
       }
       if (score) results.push({ entry, score });
     }

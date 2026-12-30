@@ -86,5 +86,15 @@
 
   controls.forEach(button => button.addEventListener('click', () => select(button.dataset.choosePart)));
   explorer.querySelector('.kk-part-options').hidden = false;
-  select('forkropp', false);
+  const linkedPanel = () => panels.find(panel => '#' + panel.id === location.hash);
+  const openPanel = panel => {
+    select(panel.id.slice('part-'.length), false);
+    panel.scrollIntoView({block: 'nearest'});
+  };
+  if (linkedPanel()) openPanel(linkedPanel());
+  else select('forkropp', false);
+  window.addEventListener('hashchange', () => {
+    const target = linkedPanel();
+    if (target) openPanel(target);
+  });
 })();

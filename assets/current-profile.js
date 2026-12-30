@@ -1201,7 +1201,7 @@
     }
   };
 
-  profiles["omothymus-violaceopes"].collectionLabel = "Previously kept - deceased";
+  profiles["omothymus-violaceopes"].collectionLabel = "Previously kept · Deceased";
 
 
   for (const [profileKey, plan] of Object.entries(profileReferencePlans)) {
@@ -1426,6 +1426,71 @@
   const escapeProfileHtml = (value) => String(value)
     .replaceAll("&", "&amp;").replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+
+  const illustrations = {
+    "chilobrachys-kaeng-krachan": [
+      {
+        "href": "../spider-anatomy.html#how-tarantulas-eat",
+        "image": "../assets/learn/discover/feeding.webp?v=552fbb609f",
+        "label": "Interactive illustration",
+        "title": "How does a tarantula eat a roach?"
+      }
+    ],
+    "grammostola-pulchripes": [
+      {
+        "href": "../spider-anatomy.html#how-tarantulas-eat",
+        "image": "../assets/learn/discover/feeding.webp?v=552fbb609f",
+        "label": "Interactive illustration",
+        "title": "How does venom get to the tip of a fang?"
+      }
+    ],
+    "helle-idiothele-mira": [
+      {
+        "href": "../spider-behaviour.html#helle-trapdoor",
+        "image": "../assets/learn/discover/trapdoor.webp?v=1643007123",
+        "label": "Interactive challenge",
+        "title": "Can you find Helle’s trapdoor?"
+      },
+      {
+        "href": "../spider-anatomy.html#how-tarantulas-eat",
+        "image": "../assets/learn/discover/feeding.webp?v=552fbb609f",
+        "label": "Interactive illustration",
+        "title": "Helle’s caught a mealworm. Now what?"
+      }
+    ],
+    "linothele-fallax": [
+      {
+        "href": "../learn.html#linothele-fallax",
+        "image": "../assets/collection/linothele-fallax-portrait-2026.jpg",
+        "label": "Interactive comparison",
+        "title": "Compare <i>Linothele fallax</i> with a zebra jumping spider"
+      }
+    ],
+    "ruby-chromatopelma-cyaneopubescens": [
+      {
+        "href": "../spider-anatomy.html#senses",
+        "image": "../assets/learn/discover/senses.webp?v=e5b7742880",
+        "label": "Animated guide",
+        "title": "What can a spider feel with its legs?"
+      }
+    ],
+    "sabrina-brachypelma-hamorii": [
+      {
+        "href": "../spider-anatomy.html#lineages",
+        "image": "../assets/learn/discover/fangs.webp?v=cc8e75f42d",
+        "label": "Interactive comparison",
+        "title": "Which way do Sabrina’s fangs fold?"
+      }
+    ],
+    "siuzi-theraphosa-apophysis": [
+      {
+        "href": "../research/tarantulas-running-after-leg-loss/#tarantula-gaits",
+        "image": "../assets/learn/discover/stride.webp?v=8022386cdd",
+        "label": "Interactive research",
+        "title": "How does a tarantula run on six legs?"
+      }
+    ]
+  };
 
   const root = document.querySelector("[data-current-profile]");
   const key = document.body.dataset.profile;
@@ -1660,7 +1725,15 @@
           <div class="keeper-story">
             ${story.paragraphs.map((paragraph) => `<p>${paragraph}</p>`).join("\n            ")}
           </div>
-          ${gallery.length > 0 ? `
+${illustrations[key] ? `
+          <div class="ivg-entry ivg-profile">
+            ${illustrations[key].map((card) => `<a class="ivg-item" href="${card.href}">
+              <img alt="" src="${card.image}" width="94" height="66" decoding="async" loading="lazy">
+              <span><span class="ivg-mini">${card.label}</span><span class="ivg-text">${card.title}</span></span>
+              <svg class="ivg-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12H20m-7-7 7 7-7 7"/></svg>
+            </a>`).join("\n            ")}
+          </div>
+` : ""}          ${gallery.length > 0 ? `
             <div class="photo-gallery" aria-label="Photographs of ${title}">
               ${gallery.map((photo) => `
                 <figure class="photo-card">

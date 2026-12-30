@@ -15,19 +15,25 @@
     });
   };
 
+  let preparing = false;
   sheetButtons.forEach((button) => {
     button.addEventListener("click", async () => {
+      if (preparing) return;
       resetPrintTarget();
       const sheetId = button.dataset.printSheet;
       const sheet = sheetId ? document.getElementById(sheetId) : null;
       if (!sheet) return;
 
+      preparing = true;
       button.disabled = true;
       button.setAttribute('aria-busy', 'true');
       button.parentElement.querySelector('[data-print-error]')?.remove();
       try {
-        // Hidden print images may not have decoded yet on a slow connection.
-        await Promise.all([...sheet.querySelectorAll('img')].map(image => image.decode()));
+        // Request the original only for this sheet. Wait for both the art and logo.
+        await Promise.all([...sheet.querySelectorAll('img')].map(image => {
+          if (image.dataset.printSrc) image.src = image.dataset.printSrc;
+          return image.decode();
+        }));
         if (document.fonts) await document.fonts.ready;
         document.body.dataset.printSheet = sheetId;
         sheet.classList.add("is-print-target");
@@ -40,6 +46,7 @@
         message.textContent = 'Arket kunne ikke lastes helt inn. Sjekk nettforbindelsen og prøv igjen.';
         button.parentElement.append(message);
       } finally {
+        preparing = false;
         button.disabled = false;
         button.removeAttribute('aria-busy');
       }

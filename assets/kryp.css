@@ -1255,7 +1255,7 @@ button.kryp-button {
   left: 14px;
   width: 74px;
   height: 74px;
-  background: url("../Tina – No background.png") center / contain no-repeat;
+  background: url("/assets/tina/tina-utfordrer.webp") center / contain no-repeat;
   filter: drop-shadow(0 10px 12px rgba(0, 0, 0, 0.28));
   transform: translateY(-50%);
 }

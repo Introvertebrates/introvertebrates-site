@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="no">
+<html lang="nb">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -81,7 +81,7 @@
         <nav class="kryp-weekly-breadcrumbs" aria-label="Brødsmuler"><a href="{{ '/kryp-og-krabater.html' | relative_url }}">Kryp &amp; Krabater</a><span aria-hidden="true">/</span><a href="{{ '/kryp-ukearkiv.html' | relative_url }}">Ukas dyr</a><span aria-hidden="true">/</span><span>{{ page.title }}</span></nav>
         <div class="kryp-weekly-article-grid">
           <figure class="kryp-weekly-article-media"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}" width="{{ page.image_width | default: 1600 }}" height="{{ page.image_height | default: 900 }}" fetchpriority="high"><figcaption>{{ page.image_caption | default: page.image_alt }}</figcaption></figure>
-          <div><p class="kryp-eyebrow">{{ page.date_label }}</p><h1>{{ page.title }}</h1><p>{{ page.intro }}</p><div class="kryp-weekly-question"><img src="{{ '/Tina – No background.png' | relative_url }}" alt="" width="2500" height="2500"><p><strong>Tina spør:</strong> {{ page.question }}</p></div></div>
+          <div><p class="kryp-eyebrow">{{ page.date_label }}</p><h1>{{ page.title }}</h1><p>{{ page.intro }}</p><div class="kryp-weekly-question"><img src="{{ '/assets/tina/tina-sporr.webp' | relative_url }}" alt="" width="128" height="128"><p><strong>Tina spør:</strong> {{ page.question }}</p></div></div>
         </div>
       </div>
     </header>
@@ -116,7 +116,7 @@
             {% assign colouring_preview_height = page.colouring_image_height | default: 1026 %}
           {% endif %}
           <div class="kryp-weekly-colouring">
-            <img {% if page.colouring_image contains 'huggorm-weekly' %}class="weekly-huggorm-art"{% endif %} src="{{ page.colouring_image | relative_url }}" alt="{{ page.colouring_image_alt | escape }}" width="{{ colouring_preview_width }}" height="{{ colouring_preview_height }}" loading="lazy" decoding="async">
+            <img {% if page.colouring_image contains 'huggorm-weekly' %}class="weekly-huggorm-art"{% endif %} src="{{ page.colouring_image | replace: '/colouring/', '/colouring/previews/' | replace: '.png', '.webp' | relative_url }}" alt="{{ page.colouring_image_alt | escape }}" width="{{ colouring_preview_width }}" height="{{ colouring_preview_height }}" loading="lazy" decoding="async">
             <div><p class="kryp-eyebrow">Ekstra aktivitet</p><h3>Fargelegg ukas dyr</h3><p>{{ page.colouring_description | default: 'En forenklet strekillustrasjon basert på et Introvertebrates-fotografi.' | escape }}</p><a class="kryp-button" href="{{ page.colouring_url | relative_url }}">{{ page.colouring_label | default: 'Åpne fargeleggingsarket' }} <span aria-hidden="true">→</span></a></div>
           </div>
           {% endif %}
@@ -128,7 +128,7 @@
 
 <footer class="kk-footer kk-wrap"><a class="kk-brand" href="/kryp-og-krabater.html">Kryp <i>&amp;</i> Krabater</a><span>Ekte dyr. Rom for nysgjerrighet. · <a href="/image-use.html#ownership-no">Bilder og film</a></span><a href="/index.html">Til Introvertebrates ↗</a></footer>
 <script src="/assets/tina-guide.js?v=20261017a" defer></script>
-<script type="module" src="/assets/kryp-reading.js?v=20261020a"></script>
+<script type="module" src="/assets/kryp-reading.js?v=dec30a"></script>
 </body>
 </html>
 

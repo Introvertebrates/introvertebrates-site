@@ -21,7 +21,7 @@ html {
 }
 
 body {
-  min-width: 320px;
+  min-width: 0;
   margin: 0;
   background:
     radial-gradient(circle at 76% 6%, rgba(20, 241, 196, 0.08), transparent 28rem),

@@ -58,7 +58,10 @@ test("evergreen results use unique public paths, real illustration files and exa
   assert.equal(new Set(directory.map(item => item.url)).size, directory.length);
   for (const row of directory) {
     const [path, anchor] = row.url.slice(1).split("#");
-    const html = read(path);
+    const post = path.match(/^research\/([a-z0-9-]+)\/$/);
+    const html = post
+      ? read(`_research/${post[1]}.md`).replace(/{%\s*include\s+([\w.-]+\.html)\s*%}/g, (_, name) => read(`_includes/${name}`))
+      : read(path);
     assert.ok(row.title && row.section, path);
     assert.doesNotMatch(html, /name="robots" content="noindex/);
     if (anchor) assert.ok(html.includes('id="' + anchor + '"'), row.url);
@@ -126,4 +129,18 @@ test("Kryp & Krabater searches stay in Norwegian and only surface published chan
   for (const unsafe of [{ ...films, channelId: "other" }, { ...films, items: [future] }]) {
     assert.ok(!buildIndex(data, unsafe, true).some(item => item.external));
   }
+});
+
+test("children can find the activity itself, not just the overview", () => {
+  const kids = buildIndex(data, films, true);
+  const gallery = "/kryp-edderkopper-i-aksjon.html";
+  const activities = directory.filter(row => row.url.startsWith(gallery + "#"));
+  assert.equal(activities.length, 8);
+  for (const row of activities) assert.equal(search(kids, row.title)[0]?.url, row.url, row.title);
+  for (const [q, fragment] of Object.entries({
+    "hvordan puster en edderkopp": "pusten", "boklunger": "pusten", "luka": "luka",
+    "skifte hud": "hudskifte", "hamskifte": "hudskifte", "hvordan spiser en edderkopp": "maten",
+    "åtte bein": "beina", "sansehår": "sanser", "giftklør": "giftkloer", "organer": "inni"
+  })) assert.equal(search(kids,q)[0]?.url, gallery + "#" + fragment, q);
+  assert.equal(search(kids, "edderkopper i aksjon")[0].url, gallery);
 });

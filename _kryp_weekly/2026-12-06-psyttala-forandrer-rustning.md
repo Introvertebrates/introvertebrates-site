@@ -46,6 +46,8 @@ Sugesnabelen kan også brukes til forsvar, og et stikk kan være smertefullt. De
 
 Jeg har holdt rovtegene mine i flere år. Med en hel koloni får jeg se både små nymfer og voksne dyr, og følge med på hvordan de forandrer seg mens de vokser.
 
+[Sammenlign bildene av nymfer og voksne rovteger](/kryp-artsprofiler.html#psyttala-nymfer-title). Du kan også [se en tegning av hele livssyklusen](/kryp-artsprofiler.html#psyttala-livssyklus-title), fra egg til voksen.
+
 ## Prøv selv
 
 Tegn en ung rovtege og en voksen. Hva har den voksne fått etter det siste hamskiftet?

@@ -9,8 +9,8 @@ question: "Hvor tror du skorpionen er tryggest – i en smal fjellsprekk eller p
 image: "/assets/kryp/hadogenes-paucidens.jpg"
 image_width: 2000
 image_height: 2000
-image_alt: "Hadogenes paucidens sett skrått fra siden på en stein"
-image_caption: "Steinskorpion · tentativt identifisert som Hadogenes paucidens"
+image_alt: "En steinskorpion i slekta Hadogenes på en stein"
+image_caption: "Steinskorpion · Hadogenes sp."
 link_url: "/kryp-spor-krypenes-verden.html"
 link_label: "Utforsk krypenes verden"
 colouring_url: "/kryp-fargelegging.html#colouring-steinskorpion"
@@ -38,9 +38,13 @@ Selv om de ser veldig forskjellige ut, har de altså samme evolusjonære opphav.
 
 Mellom steiner kan en skorpion få beskyttelse mot vær og større dyr. Formen gjør også at den kan holde kroppen tett mot underlaget. Den trenger ikke et stort rom når en smal sprekk gir riktig beskyttelse.
 
-## Et navn med forbehold
+## Hvilken art er det?
 
-Dette fotografiet har tidligere vært merket *Hadogenes paucidens*. Slekten har vært gjennom taksonomiske endringer, og sikker artsbestemmelse kan kreve detaljer som ikke kan bekreftes fra ett bilde. Tilpasningene som beskrives her gjelder derfor først og fremst slekten *Hadogenes*.
+Jeg vet at denne skorpionen hører til slekta *Hadogenes*. Men akkurat hvilken art det er, kan jeg ikke si sikkert ut fra bildet alene. Derfor har jeg skrevet *Hadogenes* sp. under bildet. «Sp.» betyr at jeg har latt artsnavnet stå åpent.
+
+**Til voksne**
+
+Bildet var tidligere merket *Hadogenes paucidens*. Inndelingen av artene i denne slekta har blitt endret. For å bestemme arten sikkert kan vi trenge detaljer som bildet ikke viser. Derfor beskriver jeg her trekk ved slekta.
 
 ## Prøv selv
 

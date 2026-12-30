@@ -279,3 +279,7 @@ html:not(.ka-ready) .ka-site main:has(.ka-activity:target)>#alle{display:none}
  .ka-site .ivg .ivg-card:nth-child(n+3) .ivg-media :is(img,video){object-fit:cover}
  .ka-bigger .ka-site .ivg .ivg-card h3{font-size:1.24rem}
 }
+
+.ka-site .ka-speed:not([hidden]) { display: inline-flex; align-items: center; gap: .5rem; font-size: .9rem; }
+.ka-site .ka-speed select { font: inherit; color-scheme: dark; }
+.ka-site .ka-speed[hidden] { display: none; }

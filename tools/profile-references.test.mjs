@@ -74,3 +74,36 @@ test("all four approved local clips survive canonical rendering and static gener
     assert.ok(page.includes('href="../assets/species-clips.css"'), key);
   }
 });
+
+test("profile rebuilds keep all eight illustration links and their stylesheet", () => {
+  const expected = {
+    "chilobrachys-kaeng-krachan": [
+      "../spider-anatomy.html#how-tarantulas-eat"
+    ],
+    "grammostola-pulchripes": [
+      "../spider-anatomy.html#how-tarantulas-eat"
+    ],
+    "helle-idiothele-mira": [
+      "../spider-behaviour.html#helle-trapdoor",
+      "../spider-anatomy.html#how-tarantulas-eat"
+    ],
+    "linothele-fallax": [
+      "../learn.html#linothele-fallax"
+    ],
+    "ruby-chromatopelma-cyaneopubescens": [
+      "../spider-anatomy.html#senses"
+    ],
+    "sabrina-brachypelma-hamorii": [
+      "../spider-anatomy.html#lineages"
+    ],
+    "siuzi-theraphosa-apophysis": [
+      "../research/tarantulas-running-after-leg-loss/#tarantula-gaits"
+    ]
+  };
+  for (const [key, hrefs] of Object.entries(expected)) {
+    for (const text of [capture(key).html, read(`species/${key}.html`)]) {
+      assert.deepEqual([...text.matchAll(/<a class="ivg-item" href="([^"]+)"/g)].map(m => m[1]), hrefs, key);
+    }
+    assert.match(read(`species/${key}.html`), /learn\/discover\/gallery\.css/);
+  }
+});

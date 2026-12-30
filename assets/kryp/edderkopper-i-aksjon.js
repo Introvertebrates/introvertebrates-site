@@ -3908,17 +3908,39 @@ document.querySelectorAll('[data-iv-compare]').forEach(mount);
   };
   const s=window.speechSynthesis,readers=[...document.querySelectorAll('.ka-listen')];
   let voice=null,speaking=null,last=null,token=0;
+  const saved = key => { try { return localStorage.getItem(key); } catch { return null; } };
+  const save = (key,value) => { try { localStorage.setItem(key,value); } catch { /* Session only */ } };
+  const rates=['0.75','0.9','1.1'];
+  let rate='0.9';
+  const speeds=readers.map(b=>{
+    const label=document.createElement('label');
+    label.hidden=true;
+    label.className='ka-speed';
+    label.innerHTML='Lesetempo <select class="ka-pill" autocomplete="off" data-reading-rate><option value="0.75">Rolig</option><option value="0.9">Vanlig</option><option value="1.1">Raskere</option></select>';
+    b.after(label);
+    const select=label.querySelector('select');
+    select.addEventListener('change',()=>{
+      setRate(select.value);
+      save('kk-reading-rate',rate);
+    });
+    return select;
+  });
+  function setRate(value){
+    rate=rates.includes(value)?value:'0.9';
+    speeds.forEach(select=>select.value=rate);
+  }
   function voices(){
     if(!s || !window.SpeechSynthesisUtterance)return;
     // Show this option only for Norwegian voices installed on the device.
     const local=s.getVoices().filter(v=>v.localService && /^(nb|no)(-|_|$)/i.test(v.lang));
     voice=local.find(v=>v.default)||local[0]||null;
-    readers.forEach(el=>{el.hidden=!voice});
+    readers.forEach((el,i)=>{el.hidden=!voice;speeds[i].parentElement.hidden=!voice});
+    if(!voice)stopReading();
   }
   function stopReading(){
     if(!speaking)return;
     token++;const b=speaking;speaking=null;
-    b.textContent='Les høyt';b.setAttribute('aria-pressed','false');
+    b.textContent='Lytt';b.setAttribute('aria-pressed','false');
     s.cancel()
   }
   readers.forEach(b=>b.addEventListener('click',()=>{
@@ -3932,7 +3954,7 @@ document.querySelectorAll('[data-iv-compare]').forEach(mount);
       if(token!==id)return;
       const sentence=text.shift();if(!sentence){stopReading();return}
       const u=new SpeechSynthesisUtterance(sentence);
-      u.lang=voice.lang;u.voice=voice;u.rate=.90;
+      u.lang=voice.lang;u.voice=voice;u.rate=Number(rate);
       u.onend=say;u.onerror=()=>{if(id===token)stopReading()};
       s.speak(u);
     };
@@ -3952,12 +3974,23 @@ document.querySelectorAll('[data-iv-compare]').forEach(mount);
     })
   });
   const enlarge=document.querySelectorAll('.ka-size');
+  function setSize(yes){
+    document.documentElement.classList.toggle('ka-bigger',yes);
+    enlarge.forEach(b=>{b.setAttribute('aria-pressed',String(yes));b.textContent=yes?'Vanlig tekst':'Større tekst'});
+  }
+  function restorePreferences(){
+    setSize(saved('kk-large-text')==='true');
+    setRate(saved('kk-reading-rate'));
+  }
+  restorePreferences();
+  addEventListener('pageshow',()=>setTimeout(restorePreferences,0));
   enlarge.forEach(el=>{
     el.hidden=false;
     el.addEventListener('click',()=>{
-      const yes=document.documentElement.classList.toggle('ka-bigger');
-      enlarge.forEach(b=>{b.setAttribute('aria-pressed',String(yes));b.textContent=yes?'Vanlig tekst':'Større tekst'})
-    })
+      const yes=!document.documentElement.classList.contains('ka-bigger');
+      setSize(yes);
+      save('kk-large-text',String(yes));
+    });
   });
   const show=(first=false)=>{
     const id=location.hash.slice(1);

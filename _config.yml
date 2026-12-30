@@ -22,3 +22,10 @@ defaults:
       type: kryp_weekly
     values:
       layout: kryp_weekly_article
+
+exclude:
+  - docs
+  - tools
+  - assets/README.md
+  - _research_queue
+  - _kryp_weekly_queue

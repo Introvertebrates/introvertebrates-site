@@ -9,11 +9,18 @@ const script = read('assets/anatomy.js');
 const main = page.split('<main ')[1].split('</main>')[0];
 
 test('each anatomy photograph and comparison plate opens the original image without scripts', () => {
-  const images = [...main.matchAll(/<img src="([^"]+)" alt="([^"]+)"/g)];
-  const links = [...main.matchAll(/<a class="macro-link" href="([^"]+)"[^>]*aria-label="[^"]+"[^>]*data-look="[^"]+"[^>]*><img src="([^"]+)"[^>]*><\/a>\s*<figcaption>/g)];
-  assert.ok(images.length >= 13);
-  assert.deepEqual(links.map(m => m[1]), images.map(m => m[1]));
-  for (const [, href, src] of links) assert.equal(href, src);
+  const attr = (tag, key) => tag.match(new RegExp(`\\b${key}="([^"]*)"`))?.[1];
+  const images = [...main.matchAll(/<img\b[^>]*>/g)].map(m=>m[0]);
+  const links = [...main.matchAll(/(<a\b[^>]*>)\s*(<img\b[^>]*>)\s*<\/a>/g)];
+  const photos = links.filter(([,tag])=>attr(tag,'class')==='macro-link');
+  assert.equal(photos.length, 12);
+  for (const [, tag, image] of photos) {
+    assert.ok(attr(tag, 'aria-label') && attr(tag, 'data-look'));
+    assert.ok(attr(image, 'alt'));
+    assert.equal(attr(tag,'href'), attr(image,'src'));
+  }
+  assert.ok(links.some(([,a,i])=>attr(a,'href')==='assets/learn/spider-comparison.webp' && attr(a,'href')===attr(i,'src')));
+  assert.deepEqual(images.filter(img=>!links.some(m=>m[2]===img)).map(img=>attr(img,'class')), ['em-poster']);
 });
 
 test('the tarantula body map and all three example eye patterns have eight eyes', () => {
@@ -96,7 +103,12 @@ test('book lung labels, clickable regions and explanations stay in sync', () => 
 });
 
 test('the clips wait for play and half speed works before playback and independently', () => {
-  const videos = main.match(/<video [^>]+>/g);
+  const motion = main.match(/<section class="anatomy-motion"[^>]*>([\s\S]*?)<\/section>/)[1];
+  const videos = motion.match(/<video [^>]+>/g);
+  for (const player of main.match(/<video [^>]+>/g)) {
+    assert.match(player, /preload="none"/);
+    assert.doesNotMatch(player, /autoplay/);
+  }
   assert.equal(videos.length, 2);
   for (const video of videos) {
     assert.match(video, /controls playsinline preload="none"/);

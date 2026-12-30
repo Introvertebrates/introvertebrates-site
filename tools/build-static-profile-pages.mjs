@@ -117,7 +117,7 @@ for (const [key, profile] of profileEntries) {
   <link rel="stylesheet" href="../assets/species.css?v=20261226stories">
   <script src="../assets/profile-photos.js?v=20261226stories" defer></script>${profile.localVideo ? '\n  <link rel="stylesheet" href="../assets/species-clips.css">' : ""}
   <link rel="stylesheet" href="/assets/site-search.css">
-  <script src="/assets/site-search.js" defer></script>
+  <script src="/assets/site-search.js" defer></script>${renderedHtml.includes('class="ivg-entry ivg-profile"') ? '\n  <link rel="stylesheet" href="../assets/learn/discover/gallery.css?v=370691bad6">' : ""}
 </head>
 <body data-profile="${key}">
   <a class="skip-link" href="#main-content">Skip to profile</a>

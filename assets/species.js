@@ -45,14 +45,15 @@
       metricsElement.replaceChildren(...profile.metrics.map(renderMetric));
       metricsElement.hidden = false;
 
-      const sampleText = `${profile.sampleSize} Codex record${profile.sampleSize === 1 ? "" : "s"}`;
+      const count = profile.sampleSize;
       const updated = data.generatedAt
-        ? new Intl.DateTimeFormat("en", { day: "numeric", month: "long", year: "numeric" }).format(new Date(data.generatedAt))
+        ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric" }).format(new Date(data.generatedAt))
         : null;
-
-      statusElement.textContent = updated
-        ? `Privacy-reviewed snapshot · ${sampleText} · updated ${updated}.`
-        : `Privacy-reviewed snapshot · ${sampleText}.`;
+      statusElement.textContent = [
+        updated && `Updated ${updated}`,
+        count > 1 && `Figures for ${count} animals in my collection`
+      ].filter(Boolean).join(" · ");
+      statusElement.hidden = !statusElement.textContent;
     })
     .catch(() => {
       // Keep the honest, useful fallback already present in the HTML.

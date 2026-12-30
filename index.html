@@ -432,29 +432,12 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="assets/homepage.css?v=20261205-videos">
+  <link rel="stylesheet" href="assets/homepage.css?v=20261230a">
   <link rel="stylesheet" href="assets/learn.css">
   <link rel="stylesheet" href="assets/community.css">
   <link rel="stylesheet" href="assets/pet-photo.css">
   <style>
-    .codex-recruitment-link {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px 24px;
-      margin-top: 24px;
-      padding: 18px 24px;
-      border: 1px solid rgba(20, 241, 196, 0.3);
-      border-radius: 18px;
-      background: rgba(20, 241, 196, 0.06);
-      color: var(--home-text);
-      font-size: 0.9rem;
-      line-height: 1.6;
-      text-decoration: none;
-    }
-    .codex-recruitment-link strong { color: var(--home-teal); }
-    .codex-recruitment-link:hover { border-color: var(--home-teal); }
+    .codex-recruitment-link { display: inline-block; margin-top: 20px; color: var(--home-teal); font-size: .92rem; text-underline-offset: 4px; }
     .codex-recruitment .codex-panel {
       grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
       align-items: start;
@@ -487,6 +470,7 @@
   <link rel="stylesheet" href="/assets/site-search.css">
   <script src="/assets/site-search.js" defer></script>
   <link rel="stylesheet" href="assets/learn/discover/gallery.css?v=3c3f62aa56">
+  <meta name="homepage-analytics" content="56d99abbd5d04401b4331601f500e928">
 </head>
 <body>
 
@@ -512,17 +496,12 @@
 
 <main class="page" id="main-content">
 
-  <a class="codex-recruitment-link shell" href="#codex">
-    <span><strong>Introvertebrates Codex · Beta testers wanted</strong><br>A field log for the animals in your care. Android &amp; iOS keepers welcome.</span>
-    <span>Help me shape the app <span aria-hidden="true">→</span></span>
-  </a>
-
   <section class="home-hero shell" aria-labelledby="hero-title">
     <div class="hero-copy">
       <p class="eyebrow">Animals worth a closer look</p>
       <h1 id="hero-title">Most people have never really looked at a spider.</h1>
       <p class="hero-intro">
-        I film and photograph the spiders and other animals I keep. Here I share what I notice while caring for them, the research I find interesting, and the tools I use to keep track of it all.
+        I’m Erlend. I film and photograph the animals I keep, write about spider research and spend a fair bit of time waiting for Helle to open her front door.
       </p>
 
       <div class="hero-actions">
@@ -543,6 +522,8 @@
         </a>
         <a class="ivg-browse" href="learn.html#spider-illustrations">Explore all eight illustrations <span aria-hidden="true">→</span></a>
       </div>
+
+      <a class="codex-recruitment-link" href="#codex">Want to try the Codex beta?</a>
 
       <ul class="hero-facts" aria-label="Collection highlights">
         <li data-home-active-count>Current collection tracked in Codex</li>
@@ -603,10 +584,10 @@
     <header class="home-latest-heading">
       <div>
         <p class="eyebrow">Latest from Introvertebrates</p>
-        <h2 id="home-latest-title">New reasons to look closer.</h2>
+        <h2 id="home-latest-title">What’s new?</h2>
       </div>
       <div class="home-latest-heading-copy">
-        <p>Fresh research, Sunday animal stories, new videos, and meaningful additions to the living collection.</p>
+        <p>Here’s what I’ve been filming, reading and writing about lately.</p>
         <a href="updates.html">See all updates <span aria-hidden="true">→</span></a>
       </div>
     </header>
@@ -652,8 +633,8 @@
           </figure>
           <div class="home-latest-card-copy">
             <p class="home-latest-meta"><span>Ukas dyr</span><time datetime="{{ latest_kryp.date | date: '%Y-%m-%d' }}">{{ latest_kryp.date | date: "%-d %B %Y" }}</time></p>
-            <h3 lang="no">{{ latest_kryp.title | escape }}</h3>
-            <p lang="no">{{ latest_kryp.intro | escape }}</p>
+            <h3 lang="nb">{{ latest_kryp.title | escape }}</h3>
+            <p lang="nb">{{ latest_kryp.intro | escape }}</p>
             <span class="home-latest-card-cta">Les ukas dyr <span aria-hidden="true">→</span></span>
           </div>
         </a>
@@ -944,7 +925,7 @@
       </div>
       <div class="community-section-actions">
         <a class="home-button home-button-primary" href="community.html">Explore records or submit an animal <span aria-hidden="true">→</span></a>
-        <p>Your own Codex data stays private unless you deliberately prepare and share a public-safe submission.</p>
+        <p>You decide which details from your Codex to share with me.</p>
       </div>
     </div>
   </section>
@@ -961,7 +942,7 @@
           <a class="instagram-slide" data-instagram-slide data-label="Siuzi · a refurbished home" href="https://www.instagram.com/introvertebrates_yt/reel/Dbdsn8EIBbS/" target="_blank" rel="noopener noreferrer" aria-hidden="true" inert><img src="assets/collection/siuzi-theraphosa-apophysis.jpg" alt="Siuzi, a Theraphosa apophysis tarantula" width="1600" height="898" loading="lazy" decoding="async"><span class="instagram-slide-type">Instagram reel · Play ↗</span><span class="instagram-slide-copy"><strong>Siuzi · a refurbished home</strong><small>Exploring the renewed enclosure</small></span></a>
           <a class="instagram-slide" data-instagram-slide data-label="Alma · Brazilian white-knee" href="https://www.instagram.com/introvertebrates_yt/p/DU3Lw6xAlFJ/" target="_blank" rel="noopener noreferrer" aria-hidden="true" inert><img src="assets/collection/alma-acanthoscurria-geniculata.jpg" alt="Close portrait of Alma, an Acanthoscurria geniculata tarantula" width="1600" height="898" loading="lazy" decoding="async"><span class="instagram-slide-type">Instagram photo</span><span class="instagram-slide-copy"><strong>Alma · Brazilian white-knee</strong><small>Fast growth and a bold feeding response</small></span></a>
           <a class="instagram-slide" data-instagram-slide data-label="Kaeng Krachan · vibration detector" href="https://www.instagram.com/introvertebrates_yt/p/DVlrIkJgry2/" target="_blank" rel="noopener noreferrer" aria-hidden="true" inert><img src="assets/collection/chilobrachys-kaeng-krachan-portrait-2026.jpg" alt="Close portrait of Chilobrachys sp. Kaeng Krachan showing its eyes and warm brown carapace against silk webbing" width="1024" height="758" loading="lazy" decoding="async"><span class="instagram-slide-type">Instagram photo</span><span class="instagram-slide-copy"><strong>A living motion detector</strong><small>Across a network of silk</small></span></a>
-          <a class="instagram-slide" data-instagram-slide data-label="Recovery: Sabrina after molting" href="https://www.instagram.com/introvertebrates_yt/p/DUf_HsDAiQ-/" target="_blank" rel="noopener noreferrer" aria-hidden="true" inert><img src="assets/collection/sabrina-brachypelma-hamorii.jpg" alt="Sabrina, my Brachypelma hamorii, after a moult" width="1600" height="898" loading="lazy" decoding="async"><span class="instagram-slide-type">Instagram photo</span><span class="instagram-slide-copy"><strong>Recovery: Sabrina after moulting</strong><small>Resting while the new exoskeleton hardens</small></span></a>
+          <a class="instagram-slide" data-instagram-slide data-label="Recovery: Sabrina after moulting" href="https://www.instagram.com/introvertebrates_yt/p/DUf_HsDAiQ-/" target="_blank" rel="noopener noreferrer" aria-hidden="true" inert><img src="assets/collection/sabrina-brachypelma-hamorii.jpg" alt="Sabrina, my Brachypelma hamorii, after a moult" width="1600" height="898" loading="lazy" decoding="async"><span class="instagram-slide-type">Instagram photo</span><span class="instagram-slide-copy"><strong>Recovery: Sabrina after moulting</strong><small>Resting while the new exoskeleton hardens</small></span></a>
           <a class="instagram-slide" data-instagram-slide data-label="The Chaco golden-knee" href="https://www.instagram.com/introvertebrates_yt/reel/DRxUp1JAoTn/" target="_blank" rel="noopener noreferrer" aria-hidden="true" inert><img src="assets/collection/runa-dorsal-portrait-2026.jpg" alt="Dorsal portrait of Runa, a Grammostola pulchripes, showing the carapace, golden leg bands and dense setae" width="1600" height="1445" loading="lazy" decoding="async"><span class="instagram-slide-type">Instagram reel · Play ↗</span><span class="instagram-slide-copy"><strong>The Chaco golden-knee</strong><small>A short species introduction</small></span></a>
         </div>
         <button class="instagram-slide-arrow instagram-slide-prev" type="button" data-instagram-prev aria-label="Previous Instagram item">←</button>
@@ -1034,16 +1015,12 @@
       <a href="conservation.html">Conservation</a>
       <a href="research.html">Research</a>
       <a href="community.html">Community</a>
-      <a href="videos.html">Videos</a>
-      <a href="updates.html">Updates</a>
       <a href="kryp-og-krabater.html">Kryp &amp; Krabater</a>
-      <a href="image-use.html">Photos &amp; video</a>
       <a href="https://www.youtube.com/@Introvertebrates" target="_blank" rel="noopener noreferrer">YouTube</a>
       <a href="https://www.instagram.com/introvertebrates_yt/" target="_blank" rel="noopener noreferrer">Instagram</a>
       <a href="https://www.threads.com/@introvertebrates_yt" target="_blank" rel="noopener noreferrer">Threads</a>
       <a href="#codex">Codex</a>
-      <a href="mailto:erlend@introvertebrates.com">Contact</a>
-    </nav>
+        <a href="/videos.html">Videos</a><a href="/updates.html">Updates</a><a href="/image-use.html#ownership">Photos &amp; video</a><a href="/privacy.html">Privacy</a><a href="mailto:erlend@introvertebrates.com">Contact</a></nav>
   </div>
 </footer>
 
@@ -1057,6 +1034,6 @@
 <script src="assets/pet-photo.js" defer></script>
 <script src="assets/community.js" defer></script>
 <script src="assets/homepage.js?v=20261225rotation" defer></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "56d99abbd5d04401b4331601f500e928"}'></script><!-- End Cloudflare Web Analytics -->
+
 </body>
 </html>

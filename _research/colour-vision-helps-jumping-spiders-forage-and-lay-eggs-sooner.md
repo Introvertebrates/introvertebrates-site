@@ -19,7 +19,7 @@ related_links:
     url: "/research/spider-eye-arrangements-hunting-ecology/"
     note: "Research on hunting ecology and the evolution of spider eyes."
 ---
-<h2>What was found</h2>
+<h2>What if the red prey tastes awful?</h2>
 
 <p>
   Researchers worked with mated adult female <em>Habronattus pyrrithrix</em>, a jumping spider with three-colour vision. The spiders were trained to associate red with bitter, unpalatable prey while prey brightness was varied separately.

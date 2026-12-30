@@ -18,7 +18,7 @@ related_links:
     url: "/research/invasive-brown-widow-egg-sacs-escape-parasitoid-wasps/"
     note: "This time they were looking for signs of tiny wasps."
 ---
-<h2>What was found</h2>
+<h2>Will a wolf spider carry another female’s egg sac?</h2>
 
 <p>Researchers removed egg sacs from fertilised female <em>Pardosa lugubris</em> and offered them unrelated sacs of the same age. Across the tested one-, two-, and three-day-old sacs, every deprived female adopted the foreign sac.</p>
 

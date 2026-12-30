@@ -23,7 +23,7 @@ related_links:
     url: "/research/scorpion-sexual-stings/"
     note: "Courtship gets rather peculiar in other arachnids as well."
 ---
-<h2>What was found</h2>
+<h2>How is the redback’s mating somersault inherited?</h2>
 
 <p>
   Male Australian redback spiders (<em>Latrodectus hasselti</em>) perform one of the stranger mating behaviours known in spiders. During copulation, the male somersaults his abdomen toward the female's fangs, actively placing himself in a position where she can begin to eat him. The behaviour is often described as self-sacrifice because being cannibalized can increase the male's reproductive success.

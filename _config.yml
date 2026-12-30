@@ -27,5 +27,6 @@ exclude:
   - docs
   - tools
   - assets/README.md
+  - assets/tina-guide-sprite.webp
   - _research_queue
   - _kryp_weekly_queue

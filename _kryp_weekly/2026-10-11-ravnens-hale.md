@@ -3,7 +3,7 @@ date: 2026-10-11 10:00:00 +0200
 date_label: "Uke 41 · 11. oktober 2026"
 colouring_release: "ravn"
 video_url: "/assets/kryp/video/raven-winter.mp4"
-video_title: "Ravn i flukt"
+video_title: "Ravn i flukt. Du kan høre fuglekvitter i bakgrunnen."
 title: "Ravnens hale peker ut arten"
 description: "Lær å se etter ravnens store kropp, kraftige nebb og kileformede hale når den flyr."
 intro: "En ravn kan ligne andre svarte kråkefugler på avstand. I flukt blir formen på halen et nyttig spor."

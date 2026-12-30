@@ -18,7 +18,7 @@ related_links:
     url: "/research/mauritian-tidal-trapdoor-spider/"
     note: "This spider lives where the tide can cover its front door."
 ---
-<h2>What was found</h2>
+<h2>What’s living in the cracks in the wall?</h2>
 
 <p>Researchers described <em>Pikelinia floydmuraria</em>, a synanthropic crevice weaver from Tolima, Colombia. Its name combines a tribute to Pink Floyd with the spider's habit of living in wall crevices—a small arachnological riff on “Another Brick in the Wall.”</p>
 

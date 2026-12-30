@@ -66,7 +66,7 @@
     </header>
     <div class="updates-list">
       {% for post in weekly_updates limit: 8 %}
-      <article class="updates-list-card" lang="no">
+      <article class="updates-list-card" lang="nb">
         <p class="home-latest-meta"><span>Ukas dyr</span><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date_label | escape }}</time></p>
         <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
         <p>{{ post.description | escape }}</p>
@@ -96,7 +96,8 @@
 <footer class="site-footer">
   <div class="footer-inner shell">
     <span>© 2026 Introvertebrates</span>
-    <nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="collection.html">Collection</a><a href="learn.html">Learn</a><a href="conservation.html">Conservation</a><a href="research.html">Research</a><a href="kryp-og-krabater.html">Kryp &amp; Krabater</a><a href="mailto:erlend@introvertebrates.com">Contact</a><a href="/image-use.html#ownership">Photos &amp; video</a></nav>
+    <nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="collection.html">Collection</a><a href="learn.html">Learn</a><a href="conservation.html">Conservation</a><a href="research.html">Research</a><a href="kryp-og-krabater.html">Kryp &amp; Krabater</a>
+        <a href="/videos.html">Videos</a><a href="/updates.html">Updates</a><a href="/image-use.html#ownership">Photos &amp; video</a><a href="/privacy.html">Privacy</a><a href="mailto:erlend@introvertebrates.com">Contact</a></nav>
   </div>
 </footer>
 <script src="assets/analytics.js" defer></script>

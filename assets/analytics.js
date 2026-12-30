@@ -19,7 +19,7 @@
         localStorage.removeItem(CONSENT_KEY);
         return null;
       }
-      return parsed.choice;
+      return parsed;
     } catch {
       return null;
     }
@@ -27,7 +27,7 @@
 
   const saveConsent = (choice) => {
     try {
-      localStorage.setItem(CONSENT_KEY, JSON.stringify({ choice, savedAt: Date.now() }));
+      localStorage.setItem(CONSENT_KEY, JSON.stringify({ choice, homepageAnalytics: choice === "granted", savedAt: Date.now() }));
     } catch {
       // Consent still works for the current page if storage is unavailable.
     }
@@ -46,9 +46,22 @@
     });
   };
 
-  const startAnalytics = () => {
+  let homepageBeacon;
+  const startAnalytics = (includeHomepage = false) => {
+    // Earlier choices only covered Google Analytics. Keep those choices scoped.
+    const token = document.querySelector('meta[name="homepage-analytics"]')?.content;
+    if (token && includeHomepage && !homepageBeacon) {
+      homepageBeacon = document.createElement("script");
+      homepageBeacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+      homepageBeacon.dataset.cfBeacon = JSON.stringify({token});
+      homepageBeacon.defer = true;
+      document.head.appendChild(homepageBeacon);
+    }
     window[GA_DISABLE_KEY] = false;
-    if (window.__introvertebratesGa4Loaded) return;
+    if (window.__introvertebratesGa4Loaded) {
+      window.gtag("consent", "update", { analytics_storage: "granted" });
+      return;
+    }
     window.__introvertebratesGa4Loaded = true;
 
     window.dataLayer = window.dataLayer || [];
@@ -85,6 +98,13 @@
       });
     }
     clearGoogleAnalyticsCookies();
+    // A loaded beacon can register page lifetime listeners. Start a fresh
+    // document after withdrawal so none remain for further interactions.
+    if (homepageBeacon) {
+      homepageBeacon.remove();
+      homepageBeacon = null;
+      window.location.reload();
+    }
   };
 
   const injectStyles = () => {
@@ -128,7 +148,7 @@
         color: #14f1c4; outline: none; text-decoration: none;
       }
       @media (max-width: 520px) {
-        .iv-analytics-panel { right: 10px; bottom: 10px; width: calc(100vw - 20px); padding: 16px; }
+        .iv-analytics-panel { max-height: 70vh; overflow: auto; right: 10px; bottom: 10px; width: calc(100vw - 20px); padding: 16px; }
       }
     `;
     document.head.appendChild(style);
@@ -147,10 +167,10 @@
     panel.setAttribute("aria-modal", "false");
     panel.setAttribute("aria-labelledby", "iv-analytics-title");
 
-    const current = readConsent();
+    const current = readConsent()?.choice;
     panel.innerHTML = `
       <h2 id="iv-analytics-title">${isSettings ? "Analytics settings" : "Optional analytics"}</h2>
-      <p>Introvertebrates uses Google Analytics to understand which pages people find and how the site is used. Google Analytics stays off unless you allow it. Advertising signals and ad personalisation are disabled. <a href="/privacy.html">Privacy details</a>.</p>
+      <p>May I use Google Analytics and, on the homepage, Cloudflare Web Analytics to see how people use the site? <a href="/privacy.html">Privacy details</a>.</p>
       ${isSettings && current ? `<p>Your current choice: <strong>${current === "granted" ? "analytics allowed" : "analytics off"}</strong>.</p>` : ""}
       <div class="iv-analytics-actions">
         <button type="button" class="iv-analytics-button" data-analytics-choice="granted">Allow analytics</button>
@@ -164,7 +184,7 @@
       if (choiceButton) {
         const choice = choiceButton.dataset.analyticsChoice;
         saveConsent(choice);
-        if (choice === "granted") startAnalytics();
+        if (choice === "granted") startAnalytics(true);
         else stopAnalytics();
         closePanel();
         return;
@@ -173,7 +193,7 @@
     });
 
     document.body.appendChild(panel);
-    panel.querySelector("button")?.focus({ preventScroll: true });
+    if (isSettings) panel.querySelector("button")?.focus({ preventScroll: true });
   };
 
   const addSettingsButton = () => {
@@ -214,8 +234,8 @@
   const init = () => {
     addSettingsButton();
     const consent = readConsent();
-    if (consent === "granted") startAnalytics();
-    else if (consent === "denied") stopAnalytics();
+    if (consent?.choice === "granted") startAnalytics(consent.homepageAnalytics === true);
+    else if (consent?.choice === "denied") stopAnalytics();
     else showPanel(false);
   };
 

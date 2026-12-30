@@ -23,7 +23,7 @@ related_links:
     url: "/species/siuzi-theraphosa-apophysis.html"
     note: "Natural history and photographs of another New World tarantula."
 ---
-<h2>What was found</h2>
+<h2>Can a tarantula keep ants away with its hairs?</h2>
 
 <p>Researchers placed New World tarantulas in controlled encounters with ants and recorded the spiders deliberately directing urticating setae toward the attackers. The hairs interfered with the ants and helped protect vulnerable areas of the spiders' bodies.</p>
 

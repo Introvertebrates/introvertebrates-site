@@ -22,7 +22,7 @@ related_links:
     url: "/research/pink-floyd-spider/"
     note: "From jumping spiders in India to a spider living in a crack in a wall in Colombia."
 ---
-<h2>What was found</h2>
+<h2>Which jumping spiders did the team find in India?</h2>
 
 <p>Researchers described two new jumping spiders from western India: <em>Mogrus shushka</em> and <em>Mogrus pune</em>. The same study reports <em>Mogrus larisae</em> from India for the first time and provides the first formal description of the male of <em>Mogrus rajasthanensis</em>.</p>
 

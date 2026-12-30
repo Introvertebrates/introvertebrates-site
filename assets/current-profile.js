@@ -528,7 +528,7 @@
     },
     "belinda-monocentropus-balfouri": {
       lifestyle: "A terrestrial, burrow- and web-associated tarantula from the island of Socotra. Silk can connect the retreat, substrate, and nearby structures into a broad working area.",
-      standout: "The blue-and-cream colour pattern is shared at species level, but posture, web placement, feeding, and molt history remain individual. That is why Belinda has her own page.",
+      standout: "The blue-and-cream colour pattern is shared at species level, but posture, web placement, feeding, and moult history remain individual. That is why Belinda has her own page.",
       inCare: "I filmed the <a href=\"#watch-ghR2QufL78U\">vivarium build for Belinda</a>."
     },
     "omothymus-violaceopes": {
@@ -968,7 +968,7 @@
     "video": null,
     "hideInstagram": true,
     "conservationReview": "Taxonomy and linked literature reviewed 18 October 2026. A Red List category and international trade status are not asserted here without a verified assessment or listing.",
-    "codexFallback": "No public care metrics have been published for this resident yet."
+    "codexFallback": "I haven’t shared any figures here yet."
   },
   "helle-idiothele-mira": {
     "seoTitle": "Idiothele mira – Trapdoor Tarantula | Introvertebrates",
@@ -1012,7 +1012,7 @@
     "video": null,
     "hideInstagram": true,
     "conservationReview": "Taxonomy and linked literature reviewed 18 October 2026. A Red List category and international trade status are not asserted here without a verified assessment or listing.",
-    "codexFallback": "No public care metrics have been published for this resident yet."
+    "codexFallback": "I haven’t shared any figures here yet."
   },
   "lasiodora-klugi": {
     "seoTitle": "Lasiodora klugi – Brazilian Tarantula | Introvertebrates",
@@ -1056,7 +1056,7 @@
     "video": null,
     "hideInstagram": true,
     "conservationReview": "Taxonomy and linked literature reviewed 18 October 2026. A Red List category and international trade status are not asserted here without a verified assessment or listing.",
-    "codexFallback": "No public care metrics have been published for this resident yet."
+    "codexFallback": "I haven’t shared any figures here yet."
   }
 });
   Object.assign(fieldGuides, {
@@ -1874,7 +1874,7 @@ ${illustrations[key] ? `
             <span class="codex-label">Introvertebrates Codex</span>
             <h3>${profile.resident} · ${isFormerResident ? "archived care history" : "care history"}</h3>
             <p class="codex-intro">${isFormerResident ? "Orion is no longer with me. You can still see him in the photographs and video above." : `I use the Codex to keep track of ${namedResident ? profile.resident : profile.species}. Any figures here come from my own collection.`}</p>
-            <p class="codex-status" data-codex-status>${isFormerResident ? "No active public Codex record is shown for former residents." : profile.codexFallback || "Collection records are not available here yet."}</p>
+            <p class="codex-status" data-codex-status>${isFormerResident ? "I’ve kept this page in memory of Orion." : profile.codexFallback || "No figures to show at the moment."}</p>
             <div class="codex-metrics" data-codex-metrics hidden></div>
             <p class="codex-privacy">Private notes and identifying details are kept off the website.</p>
           </div>
@@ -1898,13 +1898,13 @@ ${illustrations[key] ? `
             <a class="button" href="../research.html">Browse research updates</a>
             <a class="button" href="../learn.html">Visit the Learn hub</a>
             <a class="button" href="../community.html#submit">Submit a community record</a>
-            ${norwegianProfileAnchor ? `<a class="button" href="../kryp-artsprofiler.html#${norwegianProfileAnchor}" lang="no">Les profilen på norsk</a>` : ""}
+            ${norwegianProfileAnchor ? `<a class="button" href="../kryp-artsprofiler.html#${norwegianProfileAnchor}" lang="nb">Les profilen på norsk</a>` : ""}
             ${isSpider ? `<a class="button" href="../spider-anatomy.html">Spider anatomy</a><a class="button" href="../spider-facts.html">Amazing spider facts</a><a class="button" href="../spider-health.html">Health &amp; husbandry</a>` : ""}
           </div>
           ${norwegianWeeklyStory ? `
             <div class="profile-norwegian-story">
               <p class="profile-norwegian-story-label">Also in Norwegian · Kryp &amp; Krabater</p>
-              <p><a href="../kryp/ukas-dyr/${norwegianWeeklyStory.slug}/" lang="no" hreflang="no">${escapeProfileHtml(norwegianWeeklyStory.title)} <span aria-hidden="true">→</span></a></p>
+              <p><a href="../kryp/ukas-dyr/${norwegianWeeklyStory.slug}/" lang="nb" hreflang="nb">${escapeProfileHtml(norwegianWeeklyStory.title)} <span aria-hidden="true">→</span></a></p>
               <p>A short illustrated animal story with an observation activity for children.</p>
             </div>
           ` : ""}
@@ -1917,8 +1917,8 @@ ${illustrations[key] ? `
       <div class="footer-inner species-shell">
         <span>© 2026 Introvertebrates</span>
         <nav class="footer-links" aria-label="Footer navigation">
-          <a href="../index.html">Home</a><a href="../collection.html">Collection</a><a href="../learn.html">Learn</a><a href="../conservation.html">Conservation</a><a href="../research.html">Research</a><a href="../community.html">Community</a><a href="../kryp-og-krabater.html">Kryp &amp; Krabater</a><a href="https://www.youtube.com/@Introvertebrates" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.instagram.com/introvertebrates_yt/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="mailto:erlend@introvertebrates.com">Contact</a>
-        <a href="../image-use.html#ownership">Photos &amp; video</a></nav>
+          <a href="../index.html">Home</a><a href="../collection.html">Collection</a><a href="../learn.html">Learn</a><a href="../conservation.html">Conservation</a><a href="../research.html">Research</a><a href="../community.html">Community</a><a href="../kryp-og-krabater.html">Kryp &amp; Krabater</a><a href="https://www.youtube.com/@Introvertebrates" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.instagram.com/introvertebrates_yt/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="/videos.html">Videos</a><a href="/updates.html">Updates</a><a href="/image-use.html#ownership">Photos &amp; video</a><a href="/privacy.html">Privacy</a><a href="mailto:erlend@introvertebrates.com">Contact</a></nav>
       </div>
     </footer>
   `;
@@ -1948,9 +1948,15 @@ ${illustrations[key] ? `
         if (!codexProfile || codexProfile.status !== "ready" || !Array.isArray(codexProfile.metrics) || codexProfile.metrics.length === 0) return;
         metricsElement.replaceChildren(...codexProfile.metrics.map(renderMetric));
         metricsElement.hidden = false;
-        const sampleText = `${codexProfile.sampleSize} Codex record${codexProfile.sampleSize === 1 ? "" : "s"}`;
-        const updated = data.generatedAt ? new Intl.DateTimeFormat("en", { day: "numeric", month: "long", year: "numeric" }).format(new Date(data.generatedAt)) : null;
-        statusElement.textContent = updated ? `Collection records · ${sampleText} · updated ${updated}.` : `Collection records · ${sampleText}.`;
+        const count = codexProfile.sampleSize;
+        const updated = data.generatedAt
+          ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric" }).format(new Date(data.generatedAt))
+          : null;
+        statusElement.textContent = [
+          updated && `Updated ${updated}`,
+          count > 1 && `Figures for ${count} animals in my collection`
+        ].filter(Boolean).join(" · ");
+        statusElement.hidden = !statusElement.textContent;
       })
       .catch(() => {
         // Keep the honest fallback already present in the page.

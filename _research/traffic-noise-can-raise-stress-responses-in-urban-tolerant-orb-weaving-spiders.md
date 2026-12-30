@@ -16,7 +16,7 @@ related_links:
     url: "/research/urbanization-reduces-lynx-spider-genetic-diversity/"
     note: "This study looked for differences in DNA across sites in Taiwan."
 ---
-<h2>What was found</h2>
+<h2>What happens to a spider’s heart rate when the traffic starts?</h2>
 
 <p>Researchers monitored cardiac activity in two urban-tolerant orb weavers, the Jorō spider (<em>Trichonephila clavata</em>) and the golden silk spider (<em>Trichonephila clavipes</em>), while exposing them to traffic noise.</p>
 

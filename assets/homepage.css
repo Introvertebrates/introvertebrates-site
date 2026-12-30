@@ -1428,3 +1428,11 @@ button {
     font-size: 0.7rem;
   }
 }
+
+@media (max-width: 540px) {
+  .home-hero { padding-block: 30px 56px; }
+  .home-hero .eyebrow { margin-bottom: 12px; }
+  .home-hero h1 { font-size: clamp(2rem, 10.5vw, 3.25rem); line-height: 1.04; }
+  .home-hero .hero-intro { margin-top: 16px; line-height: 1.55; }
+  .home-hero .hero-actions { margin-top: 18px; }
+}

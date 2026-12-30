@@ -124,7 +124,7 @@ for (const [key, profile] of profileEntries) {
   <div data-current-profile data-static-profile>
 ${renderedHtml.split("\n").map((line) => line ? `    ${line}` : "").join("\n")}
   </div>
-  <script src="../assets/species.js?v=20261225compare" defer></script>
+  <script src="../assets/species.js?v=20261230b" defer></script>
 </body>
 </html>
 `;

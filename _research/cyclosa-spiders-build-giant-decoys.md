@@ -19,7 +19,7 @@ related_links:
     url: "/spider-behaviour.html#silk"
     note: "How a spider uses silk around its retreat."
 ---
-<h2>What was found</h2>
+<h2>How do you build a bigger spider?</h2>
 
 <p>Researchers documented two tropical <em>Cyclosa</em> orb weavers arranging silk, plant fragments, and the remains of prey into shapes resembling spiders far larger than the builders themselves. The observations involved <em>Cyclosa longicauda</em> in Peru and a <em>Cyclosa</em> species in the Philippines.</p>
 

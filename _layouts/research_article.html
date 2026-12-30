@@ -288,6 +288,7 @@
 </script>
   <link rel="stylesheet" href="/assets/site-search.css">
   <script src="/assets/site-search.js" defer></script>
+  <link rel="icon" href="/favicon.ico">
 </head>
 <body class="research-article-body">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -335,13 +336,19 @@
 
     <div class="article-layout">
       <article class="article-content">
-        {{ content }}
+        {% assign source_href = 'href="' | append: page.source_url | append: '"' %}
+        {% assign inline_reference = source_href | append: ' id="paper-reference"' %}
+        {{ content | replace_first: source_href, inline_reference }}
       </article>
 
       <aside class="article-sidebar" aria-label="Article information">
         <section class="article-source" aria-labelledby="source-title">
           <h2 id="source-title">Original source</h2>
+          {% if content contains source_href %}
+          <p><a href="#paper-reference">{{ page.source_name }} · See full citation</a></p>
+          {% else %}
           <p><a href="{{ page.source_url }}" target="_blank" rel="noopener noreferrer">{{ page.source_name }} <span aria-hidden="true">↗</span></a></p>
+          {% endif %}
         </section>
         {% if page.related_links %}
         <section class="article-related" aria-labelledby="related-reading-title">
@@ -374,8 +381,7 @@
         <a href="{{ '/kryp-og-krabater.html' | relative_url }}">Kryp &amp; Krabater</a>
         <a href="https://www.youtube.com/@Introvertebrates" target="_blank" rel="noopener noreferrer">YouTube</a>
         <a href="https://www.instagram.com/introvertebrates_yt/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="mailto:erlend@introvertebrates.com">Contact</a>
-      <a href="/image-use.html#ownership">Photos &amp; video</a></nav>
+        <a href="/videos.html">Videos</a><a href="/updates.html">Updates</a><a href="/image-use.html#ownership">Photos &amp; video</a><a href="/privacy.html">Privacy</a><a href="mailto:erlend@introvertebrates.com">Contact</a></nav>
     </div>
   </footer>
   <script src="{{ '/assets/analytics.js' | relative_url }}" defer></script>

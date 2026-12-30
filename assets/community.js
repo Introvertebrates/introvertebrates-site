@@ -96,7 +96,7 @@
 
     recordRoots.forEach(function (root) {
       if (records.length === 0) {
-        setEmpty(root, 'No titleholder yet.', 'The first reviewed measurements will appear here. Every published result will show how it was checked.');
+        setEmpty(root, 'No measurements yet.', 'When I add a measurement, I’ll include how it was taken.');
         return;
       }
       var homepageSection = root.closest('.homepage-community');
@@ -109,7 +109,7 @@
 
     spotlightRoots.forEach(function (root) {
       if (spotlights.length === 0) {
-        setEmpty(root, 'Your animal could be the first spotlight.', 'Submit a photograph and a short story for consideration. Records are not required.');
+        setEmpty(root, 'Your animal could be the first one here.', 'A photo and a few words about what happened are plenty.');
         return;
       }
       root.replaceChildren();

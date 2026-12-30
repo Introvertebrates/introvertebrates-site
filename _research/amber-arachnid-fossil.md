@@ -19,7 +19,7 @@ related_links:
     url: "/research/harvestmen-parental-care-citizen-science/"
     note: "Compare those two tiny fossils with what a photograph of a living harvestman can tell us."
 ---
-<h2>What was found</h2>
+<h2>What did the two pieces of amber preserve?</h2>
 
 <p>Researchers described <em>Balticolasma wunderlichi</em> from two Eocene amber fossils: a male preserved in Baltic amber and a likely conspecific female from Rovno amber in northwestern Ukraine. The specimens are roughly 34–38 million years old.</p>
 

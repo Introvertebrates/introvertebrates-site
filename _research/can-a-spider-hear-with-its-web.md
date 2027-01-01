@@ -1,5 +1,4 @@
 ---
-approved: true
 title: Can a spider hear with its web?
 description: A tiny loudspeaker, an orb web and a spider that ducked. How researchers tested whether an orb-weaver can pick up sound through silk.
 category: Behavior & cognition

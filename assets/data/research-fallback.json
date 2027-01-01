@@ -573,6 +573,23 @@
     "has_body": true
   },
   {
+    "title": "Can a spider hear with its web?",
+    "description": "A tiny loudspeaker, an orb web and a spider that ducked. How researchers tested whether an orb-weaver can pick up sound through silk.",
+    "category": "Behavior & cognition",
+    "additional_topics": [
+      "Silk & biomaterials"
+    ],
+    "posted_date": "January 1, 2027",
+    "source_date": "March 29, 2022",
+    "summary": "If a fly gets caught in a spider’s web, I’d expect the spider to feel it. But what if the fly never touches the web?",
+    "why_it_matters": "Sound can move the silk. An orb-weaver sitting in the middle of its web can pick up that movement through its legs.",
+    "source_url": "https://doi.org/10.1073/pnas.2122789119",
+    "source_name": "PNAS",
+    "slug": "can-a-spider-hear-with-its-web",
+    "url": "research/can-a-spider-hear-with-its-web/",
+    "has_body": true
+  },
+  {
     "title": "What’s a wolf spider doing when it stops walking?",
     "description": "Marie Trabalon tracked movement and grooming in 50 adult wolf spiders (Pardosa saltans) over their first two weeks in captivity.",
     "category": "Behavior & cognition",

@@ -1,7 +1,7 @@
 ---
 title: "Hvorfor har Gunnar et horn?"
-description: "Møt Gunnar, en fugleedderkopp med horn på ryggen. Bli kjent med en slektning som har et mykt horn, og lag din egen hypotese om hva hornet brukes til."
-intro: "Gunnar er en av fugleedderkoppene mine. Hvis du lurer på hva i all verden en edderkopp skal med et horn, så er vi to."
+description: "Møt Gunnar, en tarantell med horn på ryggen. Bli kjent med en slektning som har et mykt horn, og lag din egen hypotese om hva hornet brukes til."
+intro: "Gunnar er en av tarantellene mine. Hvis du lurer på hva i all verden en edderkopp skal med et horn, så er vi to."
 question: "Hvis jeg ba deg tegne et dyr med horn, hvor mange bein ville du ha tegnet?"
 image: "/assets/collection/ceratogyrus-darlingi.jpg"
 image_width: 1600
